@@ -1,32 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8D3780245"></script>
   <script src="/assets/js/ga4.js"></script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Signal Audit Security & Architecture</title>
-  <link rel="stylesheet" href="../assets/css/site.css">
-  <link rel="stylesheet" href="../assets/css/security.css">
-  <meta name="description" content="Learn how Signal Audit receives authenticated operational telemetry, remains downstream of production systems, preserves system authority, and delivers operational intelligence without becoming another control plane.">
-  <link rel="canonical" href="https://signal-audit.com/security">
+  <!-- Google tag (gtag.js) -->
+
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Security &amp; Architecture | Signal Audit</title>
+  <meta name="description" content="Review the Signal Audit architecture, authenticated integrations, operational boundaries and staged deployment approach.">
+
+
+
+
+
+
+<link rel="canonical" href="https://signal-audit.com/security">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4.css">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4-functional.css">
+<link rel="stylesheet" href="/assets/css/security-commercial-v1.css">
   <link rel="icon" type="image/png" href="/assets/images/favicon-light-mode.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="/assets/images/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/css/contact-modal-global.css">
 </head>
 <body>
 
 <header class="site-header" data-site-header>
   <div class="site-header__inner">
     <a class="site-header__brand" href="/" aria-label="Signal Audit home">
-      <img
-        class="site-header__logo"
-        src="/assets/images/signal-audit-logo.png"
-        alt=""
-        width="512"
-        height="512"
-        aria-hidden="true"
-      >
+      <img class="site-header__logo" src="/assets/images/signal-audit-app-brand.png" alt="" width="512" height="512" aria-hidden="true">
       <span class="site-header__brand-name">Signal Audit</span>
     </a>
 
@@ -66,576 +71,32 @@
     </nav>
   </div>
 </header>
-
-<main>
-<!-- ======================================================
-     SIGNAL AUDIT — SECURITY & ARCHITECTURE
-     WCAG 2.2 AA-ORIENTED
-======================================================= -->
-
-<section
-  class="sa-security-page"
-  aria-labelledby="sa-security-title"
->
-  <div class="sa-security-page__inner">
-
-    <!-- HERO -->
-
-    <header class="sa-security-hero">
-
-      <p class="sa-security-eyebrow">
-        Security &amp; Architecture
-      </p>
-
-      <h1 id="sa-security-title">
-        Operational intelligence without becoming another control plane.
-      </h1>
-
-      <p class="sa-security-hero__lede">
-        Signal Audit is designed to sit downstream of your production systems.
-        It receives operational telemetry through controlled integrations,
-        interprets what those signals mean, and delivers structured intelligence
-        into the workflows your team already uses.
-      </p>
-
-      <p class="sa-security-hero__statement">
-        Your production systems and observability platforms remain authoritative.
-      </p>
-
-    </header>
-
-
-    <!-- ARCHITECTURE -->
-
-    <section
-      class="sa-security-section"
-      aria-labelledby="sa-security-architecture-title"
-    >
-
-      <div class="sa-security-section__heading">
-
-        <p class="sa-security-eyebrow">
-          Architecture
-        </p>
-
-        <h2 id="sa-security-architecture-title">
-          Signal Audit sits downstream of the systems you already trust.
-        </h2>
-
-        <p>
-          Signal Audit consumes operational signals rather than replacing the
-          systems that generate, monitor, or control your production environment.
-        </p>
-
-      </div>
-
-      <ol class="sa-security-flow">
-
-        <li class="sa-security-flow__node">
-
-          <span class="sa-security-flow__number">
-            01
-          </span>
-
-          <p class="sa-security-flow__label">
-            Authoritative systems
-          </p>
-
-          <h3>
-            Production + Observability
-          </h3>
-
-          <p>
-            Your applications and monitoring platforms remain the source of
-            operational truth.
-          </p>
-
-        </li>
-
-        <li
-          class="
-            sa-security-flow__node
-            sa-security-flow__node--active
-          "
-        >
-
-          <span class="sa-security-flow__number">
-            02
-          </span>
-
-          <p class="sa-security-flow__label">
-            Interpretation layer
-          </p>
-
-          <h3>
-            Signal Audit
-          </h3>
-
-          <p>
-            Telemetry is received, normalized, interpreted, classified, and
-            converted into operational guidance.
-          </p>
-
-        </li>
-
-        <li class="sa-security-flow__node">
-
-          <span class="sa-security-flow__number">
-            03
-          </span>
-
-          <p class="sa-security-flow__label">
-            Delivery
-          </p>
-
-          <h3>
-            Your Workflow
-          </h3>
-
-          <p>
-            Structured operational intelligence is delivered to supported
-            destinations such as Slack.
-          </p>
-
-        </li>
-
-      </ol>
-
-    </section>
-
-
-    <!-- PLATFORM ARCHITECTURE -->
-    <section
-      class="sa-security-section"
-      aria-labelledby="sa-security-platform-title"
-    >
-      <div class="sa-security-section__heading">
-        <p class="sa-security-eyebrow">
-          Technology
-        </p>
-        <h2 id="sa-security-platform-title">
-          Platform Architecture
-        </h2>
-        <p>
-          Signal Audit is a Node.js/Express-based operational intelligence
-          platform with a lightweight, framework-independent JavaScript
-          frontend, designed for API-driven integrations and AI-powered
-          signal interpretation.
-        </p>
-      </div>
-    </section>
-
-
-    <!-- OPERATING PRINCIPLES -->
-
-    <section
-      class="sa-security-section"
-      aria-labelledby="sa-security-principles-title"
-    >
-
-      <div class="sa-security-section__heading">
-
-        <p class="sa-security-eyebrow">
-          Operating Principles
-        </p>
-
-        <h2 id="sa-security-principles-title">
-          Clear boundaries by design.
-        </h2>
-
-        <p>
-          Signal Audit is designed as an interpretation layer between
-          operational telemetry and the workflows where engineering teams
-          make decisions.
-        </p>
-
-      </div>
-
-      <div class="sa-security-principles">
-
-        <article class="sa-security-principle">
-
-          <span class="sa-security-principle__number">
-            01
-          </span>
-
-          <h3>
-            Authenticated ingestion
-          </h3>
-
-          <p>
-            Supported telemetry sources send signals through authenticated
-            integration endpoints rather than an unrestricted public intake.
-          </p>
-
-        </article>
-
-        <article class="sa-security-principle">
-
-          <span class="sa-security-principle__number">
-            02
-          </span>
-
-          <h3>
-            No infrastructure control plane
-          </h3>
-
-          <p>
-            Signal Audit interprets operational telemetry. It does not need
-            to become the system responsible for controlling your production
-            infrastructure.
-          </p>
-
-        </article>
-
-        <article class="sa-security-principle">
-
-          <span class="sa-security-principle__number">
-            03
-          </span>
-
-          <h3>
-            Existing systems remain authoritative
-          </h3>
-
-          <p>
-            Grafana, Datadog, OpenTelemetry sources, production applications,
-            and other originating systems remain authoritative for the data
-            and events they produce.
-          </p>
-
-        </article>
-
-        <article class="sa-security-principle">
-
-          <span class="sa-security-principle__number">
-            04
-          </span>
-
-          <h3>
-            Workflow delivery
-          </h3>
-
-          <p>
-            Signal Audit delivers interpretation into supported destinations
-            such as Slack instead of requiring teams to move operational
-            response into another monitoring console.
-          </p>
-
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- SYSTEM BOUNDARIES -->
-
-    <section
-      class="sa-security-section"
-      aria-labelledby="sa-security-boundaries-title"
-    >
-
-      <div class="sa-security-section__heading">
-
-        <p class="sa-security-eyebrow">
-          System Boundaries
-        </p>
-
-        <h2 id="sa-security-boundaries-title">
-          What Signal Audit does—and what it does not need to do.
-        </h2>
-
-        <p>
-          The distinction matters because Signal Audit is designed to interpret
-          operational information without replacing the systems responsible
-          for running or monitoring your environment.
-        </p>
-
-      </div>
-
-      <div class="sa-security-boundaries">
-
-        <article class="sa-security-boundary">
-
-          <h3>
-            Signal Audit does
-          </h3>
-
-          <ul>
-            <li>
-              Receive supported operational telemetry.
-            </li>
-
-            <li>
-              Normalize incoming signal data.
-            </li>
-
-            <li>
-              Interpret operational significance with AI.
-            </li>
-
-            <li>
-              Preserve signal lifecycle context.
-            </li>
-
-            <li>
-              Generate structured operational guidance.
-            </li>
-
-            <li>
-              Deliver intelligence into supported workflows.
-            </li>
-          </ul>
-
-        </article>
-
-
-        <article
-          class="
-            sa-security-boundary
-            sa-security-boundary--dark
-          "
-        >
-
-          <h3>
-            Signal Audit does not need to
-          </h3>
-
-          <ul>
-            <li>
-              Replace your observability platform.
-            </li>
-
-            <li>
-              Become your production control plane.
-            </li>
-
-            <li>
-              Own the authoritative production state.
-            </li>
-
-            <li>
-              Replace your incident-response workflow.
-            </li>
-
-            <li>
-              Take control of the systems generating telemetry.
-            </li>
-
-            <li>
-              Become another monitoring destination.
-            </li>
-          </ul>
-
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- DEPLOYMENT -->
-
-    <section
-      class="sa-security-section"
-      aria-labelledby="sa-security-deployment-title"
-    >
-
-      <div class="sa-security-section__heading">
-
-        <p class="sa-security-eyebrow">
-          Deployment Approach
-        </p>
-
-        <h2 id="sa-security-deployment-title">
-          Validate the integration before exposing production data.
-        </h2>
-
-        <p>
-          Signal Audit integrations can be validated in staging or sandbox
-          environments before production use. When appropriate, test data can
-          be masked or obfuscated so integration behavior can be verified while
-          keeping production environments isolated during implementation.
-        </p>
-
-      </div>
-
-      <ol class="sa-security-deployment-flow">
-
-        <li>
-
-          <span class="sa-security-deployment-flow__number">
-            01
-          </span>
-
-          <h3>
-            Sandbox / Staging
-          </h3>
-
-          <p>
-            Integration validation
-          </p>
-
-        </li>
-
-        <li>
-
-          <span class="sa-security-deployment-flow__number">
-            02
-          </span>
-
-          <h3>
-            Payload Validation
-          </h3>
-
-          <p>
-            Schema and authentication
-          </p>
-
-        </li>
-
-        <li>
-
-          <span class="sa-security-deployment-flow__number">
-            03
-          </span>
-
-          <h3>
-            Operational Validation
-          </h3>
-
-          <p>
-            Signal interpretation
-          </p>
-
-        </li>
-
-        <li>
-
-          <span class="sa-security-deployment-flow__number">
-            04
-          </span>
-
-          <h3>
-            Production
-          </h3>
-
-          <p>
-            After validation
-          </p>
-
-        </li>
-
-      </ol>
-
-    </section>
-
-
-    <!-- SHARED RESPONSIBILITY -->
-
-    <section
-      class="sa-security-section"
-      aria-labelledby="sa-security-responsibility-title"
-    >
-
-      <div class="sa-security-section__heading">
-
-        <p class="sa-security-eyebrow">
-          Shared Responsibility
-        </p>
-
-        <h2 id="sa-security-responsibility-title">
-          Customers remain in control of what they send.
-        </h2>
-
-        <p>
-          Signal Audit processes telemetry supplied through configured
-          integrations. Customers remain responsible for determining which
-          operational data is appropriate and authorized for transmission
-          from their environment.
-        </p>
-
-      </div>
-
-      <dl class="sa-security-responsibility">
-
-        <div>
-
-          <dt>
-            Customer
-          </dt>
-
-          <dd>
-            Controls the source environment and determines which telemetry
-            is supplied to Signal Audit.
-          </dd>
-
-        </div>
-
-        <div>
-
-          <dt>
-            Signal Audit
-          </dt>
-
-          <dd>
-            Receives, interprets, preserves, and delivers supported
-            operational signals.
-          </dd>
-
-        </div>
-
-      </dl>
-
-    </section>
-
-
-    <!-- REVIEW CTA -->
-
-    <section
-      class="sa-security-contact"
-      aria-labelledby="sa-security-contact-title"
-    >
-
-      <div>
-
-        <p class="sa-security-contact__eyebrow">
-          Security Review
-        </p>
-
-        <h2 id="sa-security-contact-title">
-          Evaluating Signal Audit for your environment?
-        </h2>
-
-        <p>
-          We can review integration architecture, telemetry boundaries,
-          deployment requirements, and environment-isolation options with
-          your technical team before implementation.
-        </p>
-
-      </div>
-
-      <a
-        class="sa-security-contact__cta"
-        href="https://www.minimalism.agency/#contact"
-        data-cta="discuss_security_architecture"
-       target="_blank" rel="noopener noreferrer">
-        Discuss Security &amp; Architecture
-        <span aria-hidden="true">
-          →
-        </span>
-      </a>
-
-    </section>
-
-  </div>
-</section>
-
-<!-- END SIGNAL AUDIT — SECURITY & ARCHITECTURE -->
+<!-- SIGNAL AUDIT PAGE -->
+<main class="signal-audit-page sa7-page sa7-security" id="main-content">
+<section class="sa7-hero" aria-labelledby="security-title"><div class="sa7-shell sa7-hero-grid"><div class="sa7-hero-copy"><p class="sa7-eyebrow">Signal Audit / Security &amp; architecture</p><h1 id="security-title">Intelligence.<br><span>Not control.</span></h1><p class="sa7-lead">Signal Audit sits downstream of your production systems, interpreting operational signals without becoming another infrastructure control plane.</p><p class="sa7-body">Your source systems remain authoritative. Your team controls what is sent and how it responds.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="https://www.minimalism.agency/#contact" data-cta="security_hero_contact" target="_blank" rel="noopener noreferrer">Discuss security &amp; architecture <span aria-hidden="true">↗</span></a><a class="sa7-button sa7-secondary" href="#architecture" data-cta="security_hero_architecture">Explore architecture <span aria-hidden="true">→</span></a></div></div><div class="sa7-hero-visual"><div class="sa7-arch-window"><div class="sa7-ui-top"><span><i></i> Logical architecture</span><span>Conceptual data flow</span></div><div class="sa7-arch-graphic"><div class="sa7-arch-group"><p class="sa7-label">Customer environment / Authoritative</p><h3>Production &amp; observability</h3><div class="sa7-arch-nodes"><span>Applications</span><span>Grafana</span><span>Datadog</span></div></div><div class="sa7-arch-connector"><i class="sa7-arch-arrow" aria-hidden="true"></i> Configured integration / Authenticated intake</div><div class="sa7-arch-group sa7-arch-engine"><p class="sa7-label">Interpretation layer</p><h3>Signal Audit</h3><div class="sa7-arch-nodes"><span>Normalize</span><span>Interpret</span><span>Preserve</span></div></div><div class="sa7-arch-connector"><i class="sa7-arch-arrow" aria-hidden="true"></i> Structured guidance</div><div class="sa7-arch-group"><p class="sa7-label">Configured workflows</p><h3>Engineering team</h3><div class="sa7-arch-nodes"><span>Slack</span><span>Signal History</span><span>Human decision</span></div></div></div><p class="sa7-arch-footnote">Logical flow only · No infrastructure control path is required.</p></div></div></div></section>
+<section class="sa7-section sa7-workflow" id="architecture"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">System boundaries</p><h2>Your systems remain authoritative.</h2></div><p>Signal Audit adds a downstream interpretation layer, not an additional control plane that must own your production environment.</p></div><div class="sa7-boundaries"><article><p class="sa7-label">Signal Audit does</p><h3>Interpret operational signals.</h3><ul><li>Receive supported operational events through configured integrations.</li><li>Normalize signal information and interpret its significance.</li><li>Retain lifecycle context and generate structured guidance.</li><li>Route intelligence to supported workflows.</li></ul></article><article><p class="sa7-label">Signal Audit does not need to</p><h3>Take over your environment.</h3><ul><li>Replace the systems that monitor and run your environment.</li><li>Become the authoritative source of production state.</li><li>Require control of your infrastructure.</li><li>Make remediation decisions on behalf of the responding team.</li></ul></article></div></div></section>
+<section class="sa7-section sa7-integrations" id="platform"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Platform architecture</p><h2>Designed for controlled integrations.</h2></div><p>Clear separation of ingestion, interpretation and delivery helps technical teams review the application and its interfaces.</p></div><div class="sa7-platform"><article><svg viewBox="0 0 110 75" aria-hidden="true"><rect x="12" y="25" width="27" height="25" rx="3"/><rect x="65" y="25" width="27" height="25" rx="3"/><path d="M39 37H65M55 30L65 37 55 44M23 25V18A6 6 0 0 1 35 18V25"/></svg><p class="sa7-label">Authenticated ingestion</p><h3>Controlled intake.</h3><p>Supported sources transmit events through configured, authenticated integration endpoints.</p></article><article><svg viewBox="0 0 110 75" aria-hidden="true"><rect x="12" y="12" width="80" height="50" rx="4"/><path d="M22 47L34 34 44 42 58 19 70 36 82 27"/><circle cx="58" cy="19" r="4"/></svg><p class="sa7-label">Interpretation platform</p><h3>Separate intelligence layer.</h3><p>An API-driven application normalizes incoming events, supports AI-assisted interpretation, and preserves lifecycle information.</p></article><article><svg viewBox="0 0 110 75" aria-hidden="true"><rect x="9" y="13" width="88" height="48" rx="5"/><path d="M20 25H84M20 36H68M20 48H77M27 61V70L44 61"/></svg><p class="sa7-label">Workflow delivery</p><h3>Guidance, not control.</h3><p>Supported destinations such as Slack receive the resulting interpretation. Engineers retain responsibility for verification and response.</p></article></div><div class="sa7-stack-info"><p class="sa7-label">Platform technology</p><span>Node.js</span><span>Express</span><span>Lightweight JavaScript frontend</span><span>API-driven integrations</span></div></div></section>
+<section class="sa7-section sa7-commercial" id="deployment"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Deployment approach</p><h2>Validate before production.</h2></div><p>A staged integration gives teams a way to verify the interface and behavior before sending authorized production data.</p></div><div class="sa7-flow"><article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="11" y="12" width="98" height="56" rx="4"/><path d="M11 28H109M20 20H26M32 20H38M24 40H53M24 52H72"/></svg></div><p class="sa7-step-index">01 / Sandbox / staging</p><h3>Establish a test environment.</h3><p>Start with a non-production integration before exposing production telemetry.</p></article><article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="30" y="10" width="60" height="63" rx="4"/><path d="M41 23H79M41 36H79M41 49H66M41 61L48 67 61 54"/></svg></div><p class="sa7-step-index">02 / Payload validation</p><h3>Confirm the interface.</h3><p>Review event structure, authentication and which fields are appropriate for transmission.</p></article><article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M10 58L24 48 40 53 56 24 68 39 82 29 106 44"/><circle cx="56" cy="24" r="5"/><path d="M82 67L89 73 105 58"/></svg></div><p class="sa7-step-index">03 / Operational validation</p><h3>Review the interpretation.</h3><p>Evaluate representative signals, generated guidance and delivery behavior with the technical team.</p></article><article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="11" y="17" width="42" height="45" rx="4"/><rect x="67" y="17" width="42" height="45" rx="4"/><path d="M53 39H67M60 32L67 39 60 46M78 41L85 48 99 32"/></svg></div><p class="sa7-step-index">04 / Production</p><h3>Proceed after approval.</h3><p>Advance to production only after the relevant integration and deployment requirements have been reviewed.</p></article></div><p class="sa7-deployment-note">Where appropriate, use masked, obfuscated or synthetic test data during integration validation.</p></div></section>
+<section class="sa7-section sa7-evidence" id="review"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Shared responsibility &amp; technical diligence</p><h2>Know where responsibility sits.</h2></div><p>Choose appropriate integration and data boundaries together before implementation.</p></div><div class="sa7-review"><div class="sa7-responsibility"><article><p class="sa7-label">Customer</p><h3>Control the source.</h3><p>Authorize and select the telemetry supplied from your environment. Retain authority over production systems and remediation decisions.</p></article><article><p class="sa7-label">Signal Audit</p><h3>Interpret the signal.</h3><p>Receive, normalize, interpret, retain lifecycle context and deliver supported signals through the configured workflow.</p></article></div><article class="sa7-review-panel"><p class="sa7-label">Pre-implementation review</p><h3>Questions to resolve together.</h3><ul><li><span><strong>Data boundaries.</strong> Which telemetry fields are approved for transmission?</span></li><li><span><strong>Access and tenancy.</strong> What identity, access and isolation requirements apply?</span></li><li><span><strong>Data handling.</strong> What retention, deletion, residency and processing requirements apply?</span></li><li><span><strong>Security requirements.</strong> What documentation, testing evidence and compliance requirements must be reviewed?</span></li><li><span><strong>Operational readiness.</strong> What delivery, incident and recovery expectations should be agreed?</span></li></ul><p class="sa7-note">These are diligence topics, not assertions of certifications, guaranteed service levels or specific contractual controls.</p></article></div></div></section>
+<section class="sa7-section sa7-close" aria-labelledby="security-close"><div class="sa7-shell sa7-close-grid"><div><p class="sa7-eyebrow">Security review</p><h2 id="security-close">Evaluate Signal Audit in your environment.</h2></div><div class="sa7-close-copy"><p>Review the integration architecture, telemetry boundaries and deployment requirements directly with Minimalism before implementation.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="https://www.minimalism.agency/#contact" data-cta="security_close_contact" target="_blank" rel="noopener noreferrer">Discuss security &amp; architecture <span aria-hidden="true">↗</span></a><a class="sa7-button sa7-secondary" href="/integrations" data-cta="security_close_integrations">Explore integrations <span aria-hidden="true">→</span></a></div></div></div></section>
 </main>
 
-<footer class="site-footer">
+<dialog id="signal-interpreter-modal" class="sa7-interpreter-dialog" aria-label="Signal Interpreter">
+  <div class="sa7-interpreter-header"><strong>Signal Interpreter</strong><button type="button" class="sa7-interpreter-close" data-si-modal-close aria-label="Close Signal Interpreter">×</button></div>
+  <iframe class="sa7-interpreter-frame" title="Signal Interpreter" data-src="/signal-interpreter?embed=1"></iframe>
+</dialog>
+
+
+
+<!-- SIGNAL INTERPRETER MODAL -->
+
+
+
+
+
+
+
+  <footer class="site-footer">
   <div class="site-footer__inner">
 
     <div class="site-footer__brand">
@@ -713,12 +174,16 @@
   </div>
 </footer>
 
-<script src="../assets/js/site-header.js"></script>
 
-  <script src="/assets/js/ga4-cta-click-tracking.js"></script>
-<!-- Elfsight AI Chatbot | Signal Audit AI Chatbot -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-420e717d-b80e-4828-9c8f-0255ebc057f0" data-elfsight-app-lazy></div>
 
+
+
+
+
+
+
+
+<script src="/assets/js/home-commercial-v4.js"></script>
+<script src="/assets/js/ga4-cta-click-tracking.js"></script><script src="/assets/js/contact-modal-global.js" defer></script>
 </body>
 </html>

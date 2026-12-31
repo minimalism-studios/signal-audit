@@ -4,31 +4,34 @@
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8D3780245"></script>
   <script src="/assets/js/ga4.js"></script>
+  <!-- Google tag (gtag.js) -->
+
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>Inside A Signal Audit | Signal Audit</title>
-  <meta name="description" content="Production systems are constantly speaking. Most teams only hear alerts. Inside A Signal Audit reveals how telemetry, observability, and operational signals become engineering decisions across complex distributed systems.">
-  <link rel="canonical" href="https://signal-audit.com/inside-a-signal-audit">
+  <title>Inside a Signal Audit | Signal Audit</title>
+  <meta name="description" content="See how Signal Audit interprets production telemetry, identifies meaningful signals and turns evidence into actionable engineering guidance.">
 
-  <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/inside-a-signal-audit.css">
+
+
+
+
+
+<link rel="canonical" href="https://signal-audit.com/inside-a-signal-audit">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4.css">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4-functional.css">
+<link rel="stylesheet" href="/assets/css/inside-audit-commercial-v1.css">
   <link rel="icon" type="image/png" href="/assets/images/favicon-light-mode.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="/assets/images/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/css/contact-modal-global.css">
 </head>
 <body>
 
 <header class="site-header" data-site-header>
   <div class="site-header__inner">
     <a class="site-header__brand" href="/" aria-label="Signal Audit home">
-      <img
-        class="site-header__logo"
-        src="/assets/images/signal-audit-logo.png"
-        alt=""
-        width="512"
-        height="512"
-        aria-hidden="true"
-      >
+      <img class="site-header__logo" src="/assets/images/signal-audit-app-brand.png" alt="" width="512" height="512" aria-hidden="true">
       <span class="site-header__brand-name">Signal Audit</span>
     </a>
 
@@ -68,426 +71,32 @@
     </nav>
   </div>
 </header>
+<!-- SIGNAL AUDIT PAGE -->
+<main class="signal-audit-page sa7-page sa7-inside" id="main-content">
+<section class="sa7-hero" aria-labelledby="inside-title"><div class="sa7-shell sa7-hero-grid"><div class="sa7-hero-copy"><p class="sa7-eyebrow">Signal Audit / Inside the intelligence</p><h1 id="inside-title">Inside a<br><span>Signal Audit.</span></h1><p class="sa7-lead">Production systems are constantly speaking. See how Signal Audit turns telemetry into operational understanding.</p><p class="sa7-body">Move beyond isolated alerts and discover the patterns, evidence and recommended next steps that give engineers room to solve problems.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="#signal-breakdown" data-cta="inside_hero_breakdown">View signal breakdown <span aria-hidden="true">→</span></a><a class="sa7-button sa7-secondary" href="/pricing" data-cta="inside_hero_pricing">View pricing <span aria-hidden="true">→</span></a></div></div><div class="sa7-hero-visual"><div class="sa7-signal-window"><div class="sa7-ui-top"><span><i></i> Operational signal analysis</span><span>Illustrative telemetry</span></div><div class="sa7-signal-plot"><svg viewBox="0 0 540 260" role="img" aria-label="Illustrative latency, retry and error traces increase in the same time window"><defs><linearGradient id="inside-zone"><stop stop-color="#67e4ec" stop-opacity="0"/><stop offset="1" stop-color="#67e4ec" stop-opacity=".13"/></linearGradient></defs><rect x="292" y="23" width="234" height="216" fill="url(#inside-zone)"/><path d="M76 40H526M76 66H526M76 93H526M76 120H526M76 148H526M76 175H526M76 203H526M76 230H526M150 23V239M221 23V239M292 23V239M363 23V239M434 23V239M505 23V239" stroke="#2a3942" fill="none"/><path d="M292 20V239" stroke="#67e4ec" stroke-dasharray="4 5" opacity=".8"/><g fill="#aebbc3" font-size="12" font-family="Arial"><text x="5" y="65">Latency</text><text x="5" y="137">Retries</text><text x="5" y="210">Errors</text><text x="312" y="15" fill="#67e4ec">Shared change window</text><text x="76" y="255">Earlier</text><text x="487" y="255">Later</text></g><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path stroke="#67e4ec" d="M76 75L94 72 112 76 130 70 148 74 166 69 184 73 202 70 220 75 238 68 256 72 274 67 292 53 310 57 328 36 346 48 364 31 382 40 400 24 418 35 436 29 454 40 472 25 490 36 508 27 526 31"/><path stroke="#a8c7d4" d="M76 159L94 155 112 160 130 154 148 158 166 155 184 160 202 153 220 158 238 151 256 155 274 154 292 139 310 144 328 126 346 137 364 118 382 129 400 112 418 121 436 114 454 123 472 107 490 115 508 110 526 116"/><path stroke="#eab78a" d="M76 224L94 222 112 225 130 220 148 223 166 220 184 225 202 221 220 223 238 218 256 222 274 219 292 214 310 218 328 204 346 210 364 194 382 205 400 190 418 197 436 185 454 199 472 182 490 190 508 186 526 188"/></g></svg><div class="sa7-signal-find"><p class="sa7-label">Example interpretation</p><strong>Persistent degradation.</strong><p>Several indicators move together. Investigate the shared service and dependency context rather than treating every change as a separate incident.</p></div></div><div class="sa7-ui-bottom"><span>Evidence</span><span>→</span><span>Meaning</span><span>→</span><span>Action</span></div></div></div></div></section>
+<section class="sa7-section sa7-workflow" id="classification"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Signal classification</p><h2>Every system leaves patterns.</h2></div><p>A change is not automatically an incident. Context helps distinguish ordinary behavior from potentially important degradation.</p></div><div class="sa7-pattern-grid"><article class="sa7-pattern"><svg viewBox="0 0 150 76" aria-hidden="true"><path d="M0 19H150M0 38H150M0 57H150M38 0V76M75 0V76M112 0V76" stroke="#28383f" fill="none"/><path class="trace" d="M5 45L15 49 25 41 35 52 45 42 55 48 65 43 75 50 85 42 95 49 105 43 115 50 125 44 135 46 145 42"/></svg><h3>Noise</h3><p>Low-value fluctuations without a coherent operational pattern.</p></article><article class="sa7-pattern"><svg viewBox="0 0 150 76" aria-hidden="true"><path d="M0 19H150M0 38H150M0 57H150M38 0V76M75 0V76M112 0V76" stroke="#28383f" fill="none"/><path class="trace" d="M5 46L20 45 35 47 50 44 65 46 80 43 95 46 110 44 125 45 145 43"/></svg><h3>Baseline</h3><p>Expected behavior within a stable operating range.</p></article><article class="sa7-pattern"><svg viewBox="0 0 150 76" aria-hidden="true"><path d="M0 19H150M0 38H150M0 57H150M38 0V76M75 0V76M112 0V76" stroke="#28383f" fill="none"/><path class="trace" d="M5 55L25 54 45 56 60 51 72 10 84 52 105 55 125 53 145 55"/></svg><h3>Spiky signals</h3><p>Brief anomalies associated with an event or transient change.</p></article><article class="sa7-pattern"><svg viewBox="0 0 150 76" aria-hidden="true"><path d="M0 19H150M0 38H150M0 57H150M38 0V76M75 0V76M112 0V76" stroke="#28383f" fill="none"/><path class="trace" d="M5 60L20 58 35 60 50 51 65 48 80 44 95 40 110 30 125 24 145 16"/></svg><h3>Persistent degradation</h3><p>Gradual or sustained deterioration that warrants investigation.</p></article><article class="sa7-pattern"><svg viewBox="0 0 150 76" aria-hidden="true"><path d="M0 19H150M0 38H150M0 57H150M38 0V76M75 0V76M112 0V76" stroke="#28383f" fill="none"/><path class="trace" d="M5 60L20 60 35 59 50 60 65 58 75 12 90 14 105 9 120 12 145 8"/></svg><h3>Critical signals</h3><p>Potentially urgent conditions that require immediate assessment.</p></article></div><p class="sa7-pattern-note">Conceptual patterns, not measured telemetry or automated severity guarantees.</p></div></section>
+<section class="sa7-section sa7-integrations" id="inside-workflow"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Inside the audit</p><h2>How intelligence is created.</h2></div><p>Signal Audit adds an interpretation layer to monitoring and alert delivery. It does not replace your observability platform.</p></div><div class="sa7-flow"><article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M9 18H100M9 40H100M9 62H100"/><rect x="22" y="10" width="28" height="16" rx="3"/><rect x="62" y="32" width="30" height="16" rx="3"/><rect x="38" y="54" width="22" height="16" rx="3"/></svg></div><p class="sa7-step-index">01 / Normalize</p><h3>Build a consistent signal.</h3><p>Bring relevant source fields and service context into a consistent signal.</p></article><article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M9 54L23 44 38 49 52 20 68 39 80 25 101 43"/><circle cx="52" cy="20" r="5"/><circle cx="68" cy="39" r="4"/></svg></div><p class="sa7-step-index">02 / Interpret</p><h3>Establish what changed.</h3><p>Assess the pattern, available evidence and operational significance.</p></article><article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M11 20H100M11 40H100M11 60H100"/><circle cx="31" cy="20" r="5"/><circle cx="76" cy="40" r="5"/><circle cx="47" cy="60" r="5"/></svg></div><p class="sa7-step-index">03 / Prioritize</p><h3>Separate signal from noise.</h3><p>Surface what deserves attention and what may be less relevant.</p></article><article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="10" y="12" width="100" height="52" rx="5"/><path d="M22 27H91M22 40H70M22 52H94M30 64V75L47 64"/></svg></div><p class="sa7-step-index">04 / Deliver</p><h3>Give the team a next step.</h3><p>Share structured guidance and maintain the signal lifecycle.</p></article></div></div></section>
+<section class="sa7-section sa7-commercial" id="signal-breakdown"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Example finding</p><h2>What a Signal Audit tells you.</h2></div><p>Follow a hypothetical production event from raw observations to an actionable finding. This is an illustration, not a customer incident.</p></div><div class="sa7-breakdown"><article><p class="sa7-label">Input / Example</p><h3>The observed signal.</h3><dl><div><dt>Affected service</dt><dd>payments-api · production</dd></div><div><dt>Observed behavior</dt><dd>Latency, retry volume and error rate increase in the same window.</dd></div><div><dt>Context</dt><dd>Recent release; downstream dependency behavior merits review.</dd></div><div><dt>Uncertainty</dt><dd>The signal does not establish root cause.</dd></div></dl><p>Telemetry provides observations, but does not independently establish the impact or cause.</p></article><article class="sa7-example-result"><p class="sa7-label">Output / Example</p><h3>The operational interpretation.</h3><dl><div><dt>Pattern</dt><dd>Persistent degradation</dd></div><div><dt>What matters</dt><dd>The correlated changes suggest a sustained service issue rather than an isolated metric spike.</dd></div><div><dt>What to de-emphasize</dt><dd>Unrelated short-lived fluctuations outside the affected service and time window.</dd></div><div><dt>Recommended investigation</dt><dd>Check recent changes, dependency health, retries and timeouts before choosing a remediation.</dd></div></dl><p>The engineer validates the evidence and decides the response.</p></article></div><div class="sa7-walk-link"><div><p class="sa7-label">See the actual workflow design</p><h3>Follow a signal from alert to Slack.</h3></div><div class="sa7-actions"><a class="sa7-button sa7-secondary" href="/product-walkthrough/grafana-alert-to-slack" data-cta="inside_grafana">Grafana walkthrough <span aria-hidden="true">→</span></a><a class="sa7-button sa7-secondary" href="/product-walkthrough/datadog-monitor-to-slack" data-cta="inside_datadog">Datadog walkthrough <span aria-hidden="true">→</span></a></div></div></div></section>
+<section class="sa7-section sa7-evidence" id="case-studies"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Case studies</p><h2>Operational intelligence in practice.</h2></div><p>Explore the engineering experience and research behind the approach. These studies provide context; they are not presented as verified commercial product outcomes.</p></div><div class="sa7-evidence-grid"><article class="sa7-case-card"><p class="sa7-label">Performance &amp; reliability</p><h3>Production throttling detection during OCP migration</h3><p>Examining throttling and performance risk in a migration context.</p><a class="sa7-button sa7-secondary" href="/case-studies/production-throttling-detection-during-ocp-migration" data-cta="inside_case_production-throttling-detection-during-ocp-migration">Read case study <span aria-hidden="true">→</span></a></article><article class="sa7-case-card"><p class="sa7-label">Migration &amp; validation</p><h3>OCP migration dark mode testing</h3><p>Examining readiness before a production cutover.</p><a class="sa7-button sa7-secondary" href="/case-studies/ocp-migration-dark-mode-testing" data-cta="inside_case_ocp-migration-dark-mode-testing">Read case study <span aria-hidden="true">→</span></a></article><article class="sa7-case-card"><p class="sa7-label">Incident management</p><h3>Incident response and operational ownership</h3><p>Exploring clarity of responsibility during response.</p><a class="sa7-button sa7-secondary" href="/case-studies/incident-response-and-operational-ownership" data-cta="inside_case_incident-response-and-operational-ownership">Read case study <span aria-hidden="true">→</span></a></article><article class="sa7-case-card"><p class="sa7-label">Observability</p><h3>Alert fatigue reduction through signal classification</h3><p>Separating meaningful alerts from repetitive noise.</p><a class="sa7-button sa7-secondary" href="/case-studies/alert-fatigue-reduction-through-signal-classification" data-cta="inside_case_alert-fatigue-reduction-through-signal-classification">Read case study <span aria-hidden="true">→</span></a></article><article class="sa7-case-card"><p class="sa7-label">AI reliability</p><h3>AI fails silently: a systems perspective</h3><p>Considering verification and visibility into unnoticed failure.</p><a class="sa7-button sa7-secondary" href="/case-studies/ai-fails-silently-a-systems-perspective" data-cta="inside_case_ai-fails-silently-a-systems-perspective">Read case study <span aria-hidden="true">→</span></a></article><article class="sa7-case-card"><p class="sa7-label">Anomaly detection</p><h3>Splunk MLTK / BIRCH</h3><p>Exploring clustering for operational signal interpretation.</p><a class="sa7-button sa7-secondary" href="/case-studies/splunk-mltk-birch-signal-audit" data-cta="inside_case_splunk-mltk-birch-signal-audit">Read case study <span aria-hidden="true">→</span></a></article></div><div class="sa7-section-footer"><a class="sa7-button sa7-secondary" href="/case-studies" data-cta="inside_all_cases">View all case studies <span aria-hidden="true">→</span></a></div></div></section>
+<section class="sa7-section sa7-close" aria-labelledby="inside-close"><div class="sa7-shell sa7-close-grid"><div><p class="sa7-eyebrow">Signal over noise</p><h2 id="inside-close">Give engineers room to solve hard problems.</h2></div><div class="sa7-close-copy"><p>Explore Signal Audit for yourself, or choose the commercial path that fits your team.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="/pricing" data-cta="inside_close_pricing">View plans and pricing <span aria-hidden="true">→</span></a><a class="sa7-button sa7-secondary" href="/signal-interpreter" data-cta="inside_close_experience" data-si-modal-open>Experience Signal Audit <span aria-hidden="true">→</span></a></div></div></div></section>
+</main>
 
-<!-- INSIDE A SIGNAL AUDIT -->
+<dialog id="signal-interpreter-modal" class="sa7-interpreter-dialog" aria-label="Signal Interpreter">
+  <div class="sa7-interpreter-header"><strong>Signal Interpreter</strong><button type="button" class="sa7-interpreter-close" data-si-modal-close aria-label="Close Signal Interpreter">×</button></div>
+  <iframe class="sa7-interpreter-frame" title="Signal Interpreter" data-src="/signal-interpreter?embed=1"></iframe>
+</dialog>
 
-<div class="isa-page">
 
-  <!-- HERO -->
-  <section class="isa-hero">
-    <div class="isa-grid-overlay" aria-hidden="true"></div>
-    <div class="isa-signal-line" aria-hidden="true"></div>
-    <div class="isa-signal-line" aria-hidden="true"></div>
 
-    <div class="isa-container">
-      <div class="isa-hero-content">
+<!-- SIGNAL INTERPRETER MODAL -->
 
-        <div class="isa-label">
-          SIGNAL OVER NOISE
-        </div>
 
-        <h1 class="isa-hero-title">
-          Inside A<br>
-          Signal Audit
-        </h1>
 
-        <p class="isa-hero-subtitle">
-          Production systems are constantly speaking.<br>
-          Most teams only hear alerts.<br>
-          We interpret the signal underneath.
-        </p>
 
-        <div class="isa-buttons">
-          <a
-            href="#signal-breakdown"
-            class="isa-btn isa-btn-primary"
-            data-cta="view_signal_breakdown"
-          >
-            View Signal Breakdown
-          </a>
 
-          <a
-            href="/pricing"
-            class="isa-btn isa-btn-secondary"
-            data-cta="inside_signal_audit_view_pricing"
-          >
-            View Signal Audit Pricing →
-          </a>
-        </div>
 
-        <p class="isa-supporting">
-          A behind-the-scenes look at how noisy telemetry becomes operational clarity.
-        </p>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- PROBLEM -->
-  <section class="isa-section">
-    <div class="isa-container">
-
-      <div class="isa-label">
-        THE PROBLEM
-      </div>
-
-      <h2 class="isa-title">
-        Dashboards show symptoms.<br>
-        Signals reveal behavior.
-      </h2>
-
-      <div class="isa-grid">
-
-        <div class="isa-card">
-          <h3>
-            Traditional monitoring misses operational context
-          </h3>
-
-          <p>
-            Most observability stacks generate overwhelming volumes of telemetry,
-            alerts, and fragmented system data without interpreting what the
-            behavior actually means.
-          </p>
-
-          <p>
-            Systems rarely fail instantly. They degrade gradually through
-            hidden dependencies, retry storms, latency drift, and silent
-            operational instability.
-          </p>
-        </div>
-
-        <div class="isa-alert-stream" aria-hidden="true">
-          <div class="isa-alert-line"></div>
-          <div class="isa-alert-line"></div>
-          <div class="isa-alert-line"></div>
-          <div class="isa-alert-line"></div>
-          <div class="isa-alert-line"></div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- SIGNAL CLASSIFICATION -->
-  <section class="isa-section" id="signal-breakdown">
-    <div class="isa-container">
-
-      <div class="isa-label">
-        SIGNAL CLASSIFICATION
-      </div>
-
-      <h2 class="isa-title">
-        Every production system leaves patterns.
-      </h2>
-
-      <div class="isa-signals">
-
-        <div class="isa-signal-card">
-          <div class="isa-wave" aria-hidden="true"></div>
-          <h4>Noise</h4>
-          <p>
-            High-volume telemetry with low operational value.
-          </p>
-        </div>
-
-        <div class="isa-signal-card">
-          <div class="isa-wave" aria-hidden="true"></div>
-          <h4>Baseline</h4>
-          <p>
-            Expected steady-state system behavior across services.
-          </p>
-        </div>
-
-        <div class="isa-signal-card">
-          <div class="isa-wave" aria-hidden="true"></div>
-          <h4>Spiky Signals</h4>
-          <p>
-            Burst anomalies tied to deploys, traffic, or instability.
-          </p>
-        </div>
-
-        <div class="isa-signal-card">
-          <div class="isa-wave" aria-hidden="true"></div>
-          <h4>Persistent Degradation</h4>
-          <p>
-            Slow operational drift before visible incidents occur.
-          </p>
-        </div>
-
-        <div class="isa-signal-card">
-          <div class="isa-wave" aria-hidden="true"></div>
-          <h4>Critical Signals</h4>
-          <p>
-            Immediate operational threats requiring rapid intervention.
-          </p>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- PROCESS -->
-  <section class="isa-section">
-    <div class="isa-container">
-
-      <div class="isa-label">
-        INSIDE THE AUDIT
-      </div>
-
-      <h2 class="isa-title">
-        What a Signal Audit actually does.
-      </h2>
-
-      <div class="isa-steps">
-
-        <div class="isa-step">
-          <div class="isa-step-number" aria-hidden="true">01</div>
-          <div>
-            <h3>Normalize architecture and dependencies</h3>
-            <p>
-              Map system relationships, critical paths, external dependencies,
-              and operational exposure points.
-            </p>
-          </div>
-        </div>
-
-        <div class="isa-step">
-          <div class="isa-step-number" aria-hidden="true">02</div>
-          <div>
-            <h3>Analyze telemetry patterns</h3>
-            <p>
-              Identify meaningful behavioral patterns hidden beneath raw metrics,
-              logs, traces, and alerts.
-            </p>
-          </div>
-        </div>
-
-        <div class="isa-step">
-          <div class="isa-step-number" aria-hidden="true">03</div>
-          <div>
-            <h3>Detect hidden degradation</h3>
-            <p>
-              Surface operational instability before it escalates into user-visible incidents.
-            </p>
-          </div>
-        </div>
-
-        <div class="isa-step">
-          <div class="isa-step-number" aria-hidden="true">04</div>
-          <div>
-            <h3>Translate findings into operational decisions</h3>
-            <p>
-              Convert telemetry into prioritized engineering action and operational clarity.
-            </p>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- FINDINGS -->
-  <section class="isa-section">
-    <div class="isa-container">
-
-      <div class="isa-label">
-        EXAMPLE FINDINGS
-      </div>
-
-      <h2 class="isa-title">
-        Signals hidden beneath the surface.
-      </h2>
-
-      <div class="isa-findings">
-
-        <div class="isa-finding">
-          <h4>Deployment-related latency amplification</h4>
-          <p>
-            Service latency spikes correlated with deployment windows revealed
-            cold-start dependency behavior and retry amplification.
-          </p>
-        </div>
-
-        <div class="isa-finding">
-          <h4>Silent dependency degradation</h4>
-          <p>
-            External service instability was slowly increasing request duration
-            while remaining below alert thresholds.
-          </p>
-        </div>
-
-        <div class="isa-finding">
-          <h4>Alert fatigue conditions</h4>
-          <p>
-            High-volume alerts were masking critical operational signals and
-            reducing incident response effectiveness.
-          </p>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <!-- CASE STUDIES -->
-  <section class="isa-section isa-case-studies" id="case-studies">
-    <div class="isa-container">
-      <div class="isa-label">CASE STUDIES</div>
-      <h2 class="isa-title">Operational intelligence in practice.</h2>
-      <p class="isa-subtitle">
-        Explore how engineering teams identify hidden system behavior,
-        reduce operational uncertainty, and turn telemetry into actionable decisions.
-      </p>
-
-      <div class="isa-case-studies__grid">
-        <article class="isa-case-card">
-          <span class="isa-case-card__category">Performance &amp; Reliability</span>
-          <h3>Production Throttling Detection During OCP Migration</h3>
-          <p>How production telemetry exposed throttling behavior and performance risks during an OpenShift migration.</p>
-          <a href="/case-studies/production-throttling-detection-during-ocp-migration">
-            Read Case Study <span aria-hidden="true">→</span>
-          </a>
-        </article>
-
-        <article class="isa-case-card">
-          <span class="isa-case-card__category">Migration &amp; Validation</span>
-          <h3>OCP Migration Dark Mode Testing</h3>
-          <p>Using dark mode testing to examine production readiness and identify migration risks before cutover.</p>
-          <a href="/case-studies/ocp-migration-dark-mode-testing">
-            Read Case Study <span aria-hidden="true">→</span>
-          </a>
-        </article>
-
-        <article class="isa-case-card">
-          <span class="isa-case-card__category">Incident Management</span>
-          <h3>Incident Response and Operational Ownership</h3>
-          <p>Examining how operational signals clarify responsibility and support more effective incident response.</p>
-          <a href="/case-studies/incident-response-and-operational-ownership">
-            Read Case Study <span aria-hidden="true">→</span>
-          </a>
-        </article>
-
-        <article class="isa-case-card">
-          <span class="isa-case-card__category">Observability</span>
-          <h3>Alert Fatigue Reduction Through Signal Classification</h3>
-          <p>Separating meaningful operational signals from high-volume alert noise to improve engineering focus.</p>
-          <a href="/case-studies/alert-fatigue-reduction-through-signal-classification">
-            Read Case Study <span aria-hidden="true">→</span>
-          </a>
-        </article>
-
-        <article class="isa-case-card">
-          <span class="isa-case-card__category">AI Reliability</span>
-          <h3>AI Fails Silently: A Systems Perspective</h3>
-          <p>Why AI systems require operational context, verification, and visibility into failures that may go unnoticed.</p>
-          <a href="/case-studies/ai-fails-silently-a-systems-perspective">
-            Read Case Study <span aria-hidden="true">→</span>
-          </a>
-        </article>
-
-        <article class="isa-case-card">
-          <span class="isa-case-card__category">Anomaly Detection</span>
-          <h3>Splunk MLTK / BIRCH</h3>
-          <p>Exploring how machine-learning-based clustering can support operational signal interpretation.</p>
-          <a href="/case-studies/splunk-mltk-birch-signal-audit">
-            Read Case Study <span aria-hidden="true">→</span>
-          </a>
-        </article>
-      </div>
-    </div>
-
-      <div class="isa-case-studies__all">
-        <a href="/case-studies" data-cta="view_all_case_studies">
-          View All Case Studies →
-        </a>
-      </div>
-</section>
-
-  <!-- PHILOSOPHY -->
-  <section class="isa-section isa-philosophy">
-    <div class="isa-container">
-
-      <div class="isa-label">
-        PHILOSOPHY
-      </div>
-
-      <h2 class="isa-title">
-        Most teams already have the data.
-      </h2>
-
-      <p class="isa-subtitle">
-        Very few know what it’s actually saying.<br><br>
-
-        Observability is not the collection of telemetry.<br>
-        It is the interpretation of operational behavior.
-      </p>
-
-    </div>
-  </section>
-
-  <section class="founder-sales-cta">
-    <div class="founder-sales-cta__inner">
-      <p class="founder-sales-cta__eyebrow">Have questions before you buy?</p>
-
-      <h2>Talk directly with the creator of Signal Audit.</h2>
-
-      <p>
-        Tell us about your observability challenges, current tooling, and what you're trying to improve. We'll help determine whether Signal Audit is the right fit for your team.
-      </p>
-
-      <a
-        href="https://www.minimalism.agency/#contact"
-        class="founder-sales-cta__button"
-        data-cta="start_conversation"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Start a Conversation
-      </a>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="isa-section isa-final">
-    <div class="isa-container">
-
-      <div class="isa-label">
-        SIGNAL OVER NOISE
-      </div>
-
-      <h2 class="isa-title">
-        Understand what matters across complex production systems.
-      </h2>
-
-      <div class="isa-audit-next-step">
-
-        <h3>What Happens During A Signal Audit?</h3>
-
-        <ul>
-          <li>Telemetry review</li>
-          <li>Pattern classification</li>
-          <li>Observability gap analysis</li>
-          <li>Risk identification</li>
-          <li>Action plan</li>
-        </ul>
-
-      </div>
-
-      <div class="isa-buttons" style="justify-content:center; margin-top:50px;">
-
-        <a href="/pricing" class="isa-btn isa-btn-primary" data-cta="inside_signal_audit_plans_pricing">
-          See Signal Audit Plans & Pricing →
-        </a>
-
-      </div>
-    </div>
-  </section>
-</div>
-
-<footer class="site-footer">
+  <footer class="site-footer">
   <div class="site-footer__inner">
 
     <div class="site-footer__brand">
@@ -565,12 +174,16 @@
   </div>
 </footer>
 
-<script src="/assets/js/site-header.js"></script>
 
-  <script src="/assets/js/ga4-cta-click-tracking.js"></script>
-<!-- Elfsight AI Chatbot | Signal Audit AI Chatbot -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-420e717d-b80e-4828-9c8f-0255ebc057f0" data-elfsight-app-lazy></div>
 
+
+
+
+
+
+
+
+<script src="/assets/js/home-commercial-v4.js"></script>
+<script src="/assets/js/ga4-cta-click-tracking.js"></script><script src="/assets/js/contact-modal-global.js" defer></script>
 </body>
 </html>

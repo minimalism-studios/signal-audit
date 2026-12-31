@@ -1,32 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8D3780245"></script>
   <script src="/assets/js/ga4.js"></script>
+  <!-- Google tag (gtag.js) -->
+
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Grafana Alert Intelligence Case Study | Product Workflow 001</title>
-  <meta name="description" content="See how Product Workflow 001 uses the Signal Audit Grafana integration to transform production alerts into AI-powered operational intelligence, preserving signal history and delivering actionable recommendations in Slack.">
-  <link rel="canonical" href="https://signal-audit.com/product-walkthrough/grafana-alert-to-slack">
 
-  <link rel="stylesheet" href="../../assets/css/site.css">
-  <link rel="stylesheet" href="../../assets/css/grafana-alert-to-slack.css">
+  <title>Grafana to Slack | Signal Audit Product Walkthrough 001</title>
+  <meta name="description" content="Follow a Grafana alert from production detection through Signal Audit interpretation, lifecycle tracking and Slack delivery.">
+
+
+
+
+
+
+<link rel="canonical" href="https://signal-audit.com/product-walkthrough/grafana-alert-to-slack">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4.css">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4-functional.css">
+<link rel="stylesheet" href="/assets/css/walkthrough-commercial-v1.css">
   <link rel="icon" type="image/png" href="/assets/images/favicon-light-mode.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="/assets/images/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/css/contact-modal-global.css">
 </head>
 <body>
+
 <header class="site-header" data-site-header>
   <div class="site-header__inner">
     <a class="site-header__brand" href="/" aria-label="Signal Audit home">
-      <img
-        class="site-header__logo"
-        src="/assets/images/signal-audit-logo.png"
-        alt=""
-        width="512"
-        height="512"
-        aria-hidden="true"
-      >
+      <img class="site-header__logo" src="/assets/images/signal-audit-app-brand.png" alt="" width="512" height="512" aria-hidden="true">
       <span class="site-header__brand-name">Signal Audit</span>
     </a>
 
@@ -66,460 +71,32 @@
     </nav>
   </div>
 </header>
-
-<main>
-<section class="case-study-page case-study-page--007">
-
-  <div class="case-study-kicker">
-    Product Walkthrough 001 / Automated Signal Intake
-  </div>
-
-  <h1>
-    From Grafana Alert to Operational Decision in Slack
-  </h1>
-
-  <p class="case-study-subhead">
-    How Signal Audit receives a production alert, interprets its operational
-    significance, records its lifecycle, and delivers decision-ready guidance
-    directly into Slack.
-  </p>
-
-  <div class="case-study-inline-cta" id="signal-interpreter-btn">
-    <a href="/signal-audit-slack" class="case-study-cta-button">
-      Explore Slack Integration
-    </a>
-  </div>
-
-  <div class="case-study-meta">
-    <div>
-      <strong>Signal Source</strong>
-      Grafana alert webhook
-    </div>
-
-    <div>
-      <strong>Interpretation Layer</strong>
-      Signal Audit
-    </div>
-
-    <div>
-      <strong>Delivery Workflow</strong>
-      Slack
-    </div>
-  </div>
-
-  <section class="case-study-section">
-    <h2>Overview</h2>
-
-    <p>
-      Grafana is designed to detect production conditions and notify teams when
-      thresholds, behaviors, or service states require attention. But detection
-      alone does not explain the operational meaning of an alert.
-    </p>
-
-    <p>
-      This product walkthrough demonstrates how Signal Audit extends that
-      workflow. A Grafana alert enters Signal Audit automatically, is normalized
-      into a consistent signal format, evaluated for operational significance,
-      recorded through its delivery lifecycle, and routed into Slack with
-      clearer guidance for the responding team.
-    </p>
-  </section>
-
-  <section
-    class="case-study-flow-landscape"
-    aria-label="Grafana to Slack product workflow"
-  >
-    <div class="case-flow-lane">
-
-      <div class="case-flow-node">
-        <span>Detection</span>
-        <strong>Grafana Alert</strong>
-
-        <ul>
-          <li>Latency increase</li>
-          <li>Retry amplification</li>
-          <li>Error-rate movement</li>
-          <li>Service context</li>
-        </ul>
-      </div>
-
-      <div class="case-flow-arrow">→</div>
-
-      <div class="case-flow-node case-flow-node-dark">
-        <span>Interpretation</span>
-        <strong>Signal Audit</strong>
-
-        <ul>
-          <li>Normalize payload</li>
-          <li>Evaluate impact</li>
-          <li>Classify risk</li>
-          <li>Recommend action</li>
-        </ul>
-      </div>
-
-      <div class="case-flow-arrow">→</div>
-
-      <div class="case-flow-node">
-        <span>Operational Guidance</span>
-        <strong>Persistent degradation</strong>
-      </div>
-
-      <div class="case-flow-arrow">→</div>
-
-      <div class="case-flow-node">
-        <span>Delivery</span>
-        <strong>Decision-ready context in Slack</strong>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="case-study-section">
-    <h2>The Observability Gap</h2>
-
-    <p>
-      Monitoring platforms are effective at showing that a production condition
-      exists. They can identify elevated latency, failed requests, unusual
-      resource behavior, or a threshold violation.
-    </p>
-
-    <p>
-      The interpretation burden still falls on engineers. Someone must determine
-      whether the alert represents isolated noise, a developing degradation
-      pattern, a dependency problem, or an incident requiring immediate action.
-    </p>
-  </section>
-
-  <div class="case-study-callout">
-    <p>
-      Detection tells the team that something changed. Interpretation helps the
-      team decide what that change means.
-    </p>
-  </div>
-
-  <section class="case-study-section">
-    <h2>The Automated Workflow</h2>
-
-    <p>
-      Signal Audit receives Grafana alerts through a secure, connection-specific
-      webhook. Each incoming signal is associated with its configured
-      destination so the interpretation can be delivered to the appropriate
-      Slack workflow.
-    </p>
-
-    <p>
-      The incoming payload is normalized before analysis. This separates the
-      operational reasoning layer from Grafana’s original payload structure and
-      creates a repeatable foundation for future signal sources.
-    </p>
-  </section>
-
-  <section class="case-study-section">
-    <h2>Demonstration Signal</h2>
-
-    <p>
-      The following scenario illustrates the type of production condition the
-      integration can process. It is a product demonstration rather than a
-      customer incident.
-    </p>
-
-    <div class="grafana-signal-demo">
-
-      <div class="grafana-signal-demo__header">
-        <span class="grafana-signal-demo__status"></span>
-
-        <div>
-          <small>Grafana Alert</small>
-          <strong>Production latency degradation</strong>
-        </div>
-      </div>
-
-      <div class="grafana-signal-demo__grid">
-        <div>
-          <small>Service</small>
-          <strong>payments-api</strong>
-        </div>
-
-        <div>
-          <small>Environment</small>
-          <strong>production</strong>
-        </div>
-
-        <div>
-          <small>Condition</small>
-          <strong>Latency above threshold</strong>
-        </div>
-
-        <div>
-          <small>Observed Behavior</small>
-          <strong>Retries and errors increasing</strong>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="case-study-section">
-    <h2>Operational Interpretation</h2>
-
-    <p>
-      Rather than repeating the raw alert, Signal Audit converts the incoming
-      signal into a structured operational interpretation.
-    </p>
-
-    <div class="signal-grid signal-grid--four">
-
-      <div class="signal-card">
-        <h3>Pattern</h3>
-        <p>
-          Persistent degradation across latency, retry behavior, and error-rate
-          movement.
-        </p>
-      </div>
-
-      <div class="signal-card">
-        <h3>What Matters</h3>
-        <p>
-          The correlated movement suggests more than an isolated threshold
-          breach.
-        </p>
-      </div>
-
-      <div class="signal-card">
-        <h3>What to Ignore</h3>
-        <p>
-          Short-lived fluctuations outside the affected service window are less
-          operationally significant.
-        </p>
-      </div>
-
-      <div class="signal-card">
-        <h3>Next Action</h3>
-        <p>
-          Review recent deployments, dependency health, timeout policy, and
-          error-rate changes.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <div class="case-study-inline-cta no-border-radius">
-    <h3>Grafana identifies the condition. Signal Audit explains the response.</h3>
-
-    <p>
-      Signal Audit complements the monitoring workflow by translating detected
-      production behavior into clearer operational context.
-    </p>
-
-    <a href="/signal-audit-slack">
-      Explore Slack Integration →
-    </a>
-  </div>
-
-  <section class="case-study-section">
-    <h2>Signal Lifecycle History</h2>
-
-    <p>
-      Each incoming signal is recorded as it progresses through Signal Audit.
-      This introduces operational memory into a workflow that previously ended
-      after an alert notification was sent.
-    </p>
-
-    <div class="case-study-steps">
-
-      <div class="case-study-step">
-        <span>01</span>
-
-        <div>
-          <h3>Received</h3>
-          <p>
-            Signal Audit records that the Grafana payload entered the
-            connection-specific workflow.
-          </p>
-        </div>
-      </div>
-
-      <div class="case-study-step">
-        <span>02</span>
-
-        <div>
-          <h3>Analyzed</h3>
-          <p>
-            The normalized signal is interpreted and the operational guidance
-            is associated with its history record.
-          </p>
-        </div>
-      </div>
-
-      <div class="case-study-step">
-        <span>03</span>
-
-        <div>
-          <h3>Delivered</h3>
-          <p>
-            The completed interpretation is routed to the configured Slack
-            destination.
-          </p>
-        </div>
-      </div>
-
-      <div class="case-study-step">
-        <span>04</span>
-
-        <div>
-          <h3>Failed</h3>
-          <p>
-            When analysis or delivery cannot be completed, the failed state is
-            retained for operational visibility.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="case-study-section">
-    <h2>Slack Delivery</h2>
-
-    <p>
-      The final interpretation arrives where engineering teams already
-      coordinate incident response. The Slack message preserves the alert’s
-      production context while adding a clearer explanation of the pattern,
-      significance, and recommended next action.
-    </p>
-
-    <div class="grafana-slack-demo">
-
-      <div class="grafana-slack-demo__topbar">
-        <span></span>
-        <strong>#signal-audit</strong>
-        <small>Production Intelligence</small>
-      </div>
-
-      <div class="grafana-slack-demo__message">
-        <strong>Audit Complete</strong>
-
-        <div>
-          <small>Pattern</small>
-          <p>
-            Persistent degradation detected across service latency and retry
-            behavior.
-          </p>
-        </div>
-
-        <div>
-          <small>What Matters</small>
-          <p>
-            The strongest signal is correlated movement after a recent
-            deployment, suggesting dependency pressure or downstream
-            saturation.
-          </p>
-        </div>
-
-        <div>
-          <small>Recommended Action</small>
-          <p>
-            Review recent deploys, dependency health, timeout policy, and
-            error-rate changes across the affected window.
-          </p>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <section class="case-study-section">
-    <h2>What This Demonstrates</h2>
-
-    <p>
-      The Grafana integration changes Signal Audit from a workflow initiated
-      only through a Slack command into a platform capable of receiving
-      production signals automatically.
-    </p>
-
-    <p>
-      The monitoring platform continues to perform detection. Signal Audit adds
-      normalization, interpretation, routing, lifecycle tracking, and
-      collaboration-ready delivery.
-    </p>
-  </section>
-
-  <div class="case-study-callout">
-    <p>
-      Signal Audit transforms a production alert from a notification into an
-      operational decision workflow.
-    </p>
-  </div>
-
-  <section class="founder-sales-cta">
-    <div class="founder-sales-cta__inner">
-
-      <p class="founder-sales-cta__eyebrow">
-        Exploring an observability integration?
-      </p>
-
-      <h2>
-        Talk directly with the creator of Signal Audit.
-      </h2>
-
-      <p>
-        Start a conversation about how alerts from your monitoring
-        environment could be interpreted, routed, and delivered inside your
-        existing operational workflow.
-      </p>
-
-      <a
-        href="https://www.minimalism.agency/#contact"
-        class="founder-sales-cta__button"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        Start a Conversation
-      </a>
-
-    </div>
-  </section>
-
-  <section class="case-study-cta no-border-radius">
-
-    <p class="case-study-cta-kicker">
-      Ready to connect monitoring with operational reasoning?
-    </p>
-
-    <h2>
-      Bring interpreted production context into Slack.
-    </h2>
-
-    <p>
-      The Signal Audit + Slack pilot connects signal interpretation with the
-      collaboration workflow where engineering teams already investigate and
-      respond.
-    </p>
-
-    <div class="case-study-cta-buttons">
-
-      <a
-        target="_blank"
-        rel="noopener"
-        href="https://buy.stripe.com/5kQ3cv1SCbGWdm65XN7Zu06"
-        class="primary-btn"
-      >
-        Purchase Slack Pilot
-      </a>
-
-      <a href="/signal-audit-slack" class="secondary-btn">
-        Explore the Integration
-      </a>
-
-    </div>
-
-  </section>
-
-</section>
+<!-- SIGNAL AUDIT PAGE -->
+<main class="signal-audit-page sa7-page sa7-walk" id="main-content">
+<section class="sa7-hero" aria-labelledby="walk-title"><div class="sa7-shell sa7-hero-grid"><div class="sa7-hero-copy"><p class="sa7-eyebrow">Product walkthrough 001 / Grafana</p><h1 id="walk-title">From Grafana alert.<br><span>To decision.</span></h1><p class="sa7-lead">Follow a Grafana alert from production detection through Signal Audit interpretation, lifecycle tracking and Slack delivery.</p><p class="sa7-body">One demonstration signal, followed end to end. See how detection becomes guidance the responding team can use.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="#workflow" data-cta="grafana_walkthrough_workflow">Follow the workflow <span aria-hidden="true">→</span></a><a class="sa7-button sa7-secondary" href="/integrations/grafana" data-cta="grafana_walkthrough_integration">Explore Grafana integration <span aria-hidden="true">→</span></a></div></div><div class="sa7-hero-visual"><div class="sa7-demo-window"><div class="sa7-detail-top"><span><i></i> Signal Audit / Workflow 001</span><span>Illustrative example</span></div><div class="sa7-demo-grid"><div class="sa7-demo-card"><div class="sa7-demo-header"><h3>Grafana · Alert event</h3><p class="sa7-label">Alert active</p></div><p class="sa7-demo-meta">payments-api / production / Latency above threshold</p><svg class="sa7-demo-chart" viewBox="0 0 420 100" preserveAspectRatio="none" role="img" aria-label="Illustrative rising telemetry trace, not measured data"><path d="M0 25H420M0 50H420M0 75H420M70 0V100M140 0V100M210 0V100M280 0V100M350 0V100" stroke="#273840" fill="none"/><path d="M0 52H420" stroke="#f2b67d" stroke-dasharray="4 5" fill="none" opacity=".8"/><path d="M0 81L20 78 40 84 62 73 84 77 100 79 120 67 140 72 160 62 180 65 200 40 220 48 240 28 260 37 280 19 300 35 320 17 340 28 360 14 380 23 400 13 420 24" stroke="#67e4ec" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"/><path d="M0 95L20 93 40 92 62 95 84 90 100 89 120 86 140 90 160 84 180 78 200 75 220 65 240 73 260 52 280 60 300 44 320 48 340 37 360 46 380 35 400 45 420 31" stroke="#91b4c6" stroke-width="1.3" fill="none" vector-effect="non-scaling-stroke" opacity=".65"/></svg></div><div class="sa7-demo-card sa7-demo-result"><p class="sa7-label">Signal Audit interpretation</p><h3>Persistent degradation</h3><p>Concurrent latency and retry increases suggest an ongoing degradation rather than a single threshold breach.</p></div><div class="sa7-demo-route"><span>Grafana</span><b>→</b><span>Signal Audit</span><b>→</b><span>Slack</span></div></div><div class="sa7-detail-bottom"><span>Detect</span><span>→</span><span>Interpret</span><span>→</span><span>Deliver</span></div></div></div></div></section>
+<section class="sa7-section sa7-workflow" id="workflow"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Automated workflow</p><h2>From detection to understanding.</h2></div><p>The monitoring platform detects a change. Signal Audit adds a consistent interpretation and delivery workflow.</p></div><div class="sa7-walk-steps"><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M8 55L24 49 38 54 55 32 65 43 81 15 96 28"/><path opacity=".25" d="M8 65H96M8 35H96M8 5H96"/></svg></div><p class="sa7-label">01 / Receive</p><h3>Receive the signal.</h3><p>Grafana sends the event to the configured connection-specific webhook.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M9 15H35L49 35H76M9 35H49M9 55H35L49 35"/><rect x="76" y="24" width="20" height="22" rx="3"/></svg></div><p class="sa7-label">02 / Validate</p><h3>Validate the signal.</h3><p>Check the connection identity and incoming event before accepting the signal.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M10 12H94M10 35H94M10 58H94"/><rect x="22" y="5" width="28" height="14" rx="2"/><rect x="54" y="28" width="22" height="14" rx="2"/><rect x="32" y="51" width="38" height="14" rx="2"/></svg></div><p class="sa7-label">03 / Normalize</p><h3>Normalize the signal.</h3><p>Convert Grafana-specific fields into the common signal representation.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M10 54L25 41 40 46 56 12 68 37 82 25 96 43"/><circle cx="56" cy="12" r="5"/><circle cx="68" cy="37" r="5"/></svg></div><p class="sa7-label">04 / Analyze</p><h3>Analyze the signal.</h3><p>Interpret the available context and identify the operational significance and next step.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><rect x="8" y="12" width="86" height="42" rx="5"/><path d="M20 25H76M20 36H61M20 46H83M25 54V65L40 54"/></svg></div><p class="sa7-label">05 / Deliver</p><h3>Deliver the signal.</h3><p>Route the structured interpretation into the configured Slack workflow.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M84 23A33 27 0 1 0 84 50M68 22L84 23 86 8M37 34L49 45 69 25"/></svg></div><p class="sa7-label">06 / Track</p><h3>Track the signal.</h3><p>Retain the receipt, analysis and delivery status.</p></article></div></div></section>
+<section class="sa7-section sa7-commercial" id="interpretation"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Demonstration signal</p><h2>An alert is not yet an answer.</h2></div><p>This scenario illustrates the product workflow. It is not a customer incident or a measured production result.</p></div><div class="sa7-detail-output"><article class="sa7-detail-panel"><p class="sa7-label">Incoming event / Example</p><h3>Grafana alert event</h3><dl class="sa7-sample-fields"><div><dt>Source</dt><dd>Grafana</dd></div><div><dt>Service</dt><dd>payments-api</dd></div><div><dt>Environment</dt><dd>production</dd></div><div><dt>Condition</dt><dd>Latency above threshold</dd></div><div><dt>Observed behavior</dt><dd>Latency, retries and errors increased.</dd></div></dl><p>Detection provides the evidence; the responding team still needs to establish what it means.</p></article><article class="sa7-detail-panel sa7-detail-analyzed"><p class="sa7-label">Structured interpretation / Example</p><h3>Decision-ready guidance.</h3><div class="sa7-detail-insights"><div><small>Pattern</small><strong>Persistent degradation</strong></div><div><small>What matters</small><strong>Concurrent latency and retry increases suggest an ongoing degradation rather than a single threshold breach.</strong></div><div><small>What to ignore</small><strong>Transient fluctuations outside the affected service window.</strong></div><div><small>Recommended action</small><strong>Inspect recent deployments, dependency health, timeout policy and error trends.</strong></div></div><p>Engineers verify the available evidence and determine the response.</p></article></div></div></section>
+<section class="sa7-section sa7-integrations" id="slack-delivery"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Slack delivery</p><h2>Guidance where the team responds.</h2></div><p>The interpretation arrives alongside the operational context, without requiring the team to reconstruct the alert from scratch.</p></div><div class="sa7-slack-layout"><div class="sa7-detail-visual"><div class="sa7-detail-top"><span>#signal-audit</span><span>Illustrative message</span></div><div class="sa7-detail-slack"><div class="sa7-detail-message"><span class="sa7-detail-avatar">SA</span><div><strong>Signal Audit</strong> <small>APP</small><p>Grafana alert · Latency above threshold in payments-api.</p><p>Production · Alert active</p></div></div><div class="sa7-detail-thread"><p class="sa7-label">Threaded interpretation</p><h3>Persistent degradation</h3><p>Concurrent latency and retry increases suggest an ongoing degradation rather than a single threshold breach.</p><p><strong>Next action:</strong> Inspect recent deployments, dependency health, timeout policy and error trends.</p><div class="sa7-detail-thread-status"><span>Signal history</span><span>Analysis complete</span></div></div></div></div><aside><div><h3>Preserve the original context.</h3><p>The source event and affected service remain visible.</p></div><div><h3>Separate the finding from the notification.</h3><p>A structured interpretation gives the responding engineer context and an investigation starting point.</p></div><div><h3>Keep the workflow connected.</h3><p>Delivery is associated with the signal record.</p></div><a class="sa7-button sa7-secondary" href="/signal-audit-slack" data-cta="grafana_walkthrough_slack">Explore Slack integration <span aria-hidden="true">→</span></a></aside></div></div></section>
+<section class="sa7-section sa7-commercial" id="signal-history"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Persistent signal history</p><h2>The workflow does not end at delivery.</h2></div><p>Retain the lifecycle so the team can inspect what happened, not just the notification it received.</p></div><div class="sa7-detail-history"><article><span class="sa7-detail-history-dot"></span><p class="sa7-label">Received</p><h3>Event recorded</h3><p>The incoming event is associated with its configured connection.</p></article><article><span class="sa7-detail-history-dot"></span><p class="sa7-label">Analyzed</p><h3>Interpretation saved</h3><p>The structured analysis is retained with the signal.</p></article><article><span class="sa7-detail-history-dot"></span><p class="sa7-label">Delivered</p><h3>Guidance posted</h3><p>The delivery outcome is retained.</p></article><article><span class="sa7-detail-history-dot"></span><p class="sa7-label">Recorded</p><h3>History retained</h3><p>The event, analysis and delivery outcome remain available.</p></article></div><div class="sa7-branch"><strong>Failure path</strong><span>When analysis or delivery fails, retain the failed state for operational visibility rather than recording a successful delivery.</span></div><div class="sa7-related"><div><p class="sa7-label">Product walkthrough 002</p><h3>Datadog → Signal Audit → Slack</h3></div><a class="sa7-button sa7-secondary" href="/product-walkthrough/datadog-monitor-to-slack" data-cta="grafana_walkthrough_other">Explore Datadog walkthrough <span aria-hidden="true">→</span></a></div></div></section>
+<section class="sa7-section sa7-close" aria-labelledby="walk-close"><div class="sa7-shell sa7-close-grid"><div><p class="sa7-eyebrow">Grafana + Signal Audit</p><h2 id="walk-close">Turn detection into a useful decision workflow.</h2></div><div class="sa7-close-copy"><p>Explore how Signal Audit could fit your monitoring environment and operational response process.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="https://www.minimalism.agency/#contact" data-cta="grafana_walkthrough_contact" target="_blank" rel="noopener noreferrer">Start a conversation <span aria-hidden="true">↗</span></a><a class="sa7-button sa7-secondary" href="/integrations/grafana" data-cta="grafana_walkthrough_close">Explore Grafana integration <span aria-hidden="true">→</span></a></div></div></div></section>
 </main>
 
-<footer class="site-footer">
+<dialog id="signal-interpreter-modal" class="sa7-interpreter-dialog" aria-label="Signal Interpreter">
+  <div class="sa7-interpreter-header"><strong>Signal Interpreter</strong><button type="button" class="sa7-interpreter-close" data-si-modal-close aria-label="Close Signal Interpreter">×</button></div>
+  <iframe class="sa7-interpreter-frame" title="Signal Interpreter" data-src="/signal-interpreter?embed=1"></iframe>
+</dialog>
+
+
+
+<!-- SIGNAL INTERPRETER MODAL -->
+
+
+
+
+
+
+
+  <footer class="site-footer">
   <div class="site-footer__inner">
 
     <div class="site-footer__brand">
@@ -597,11 +174,16 @@
   </div>
 </footer>
 
-<script src="../../assets/js/site-header.js"></script>
-  <script src="/assets/js/ga4-cta-click-tracking.js"></script>
-<!-- Elfsight AI Chatbot | Signal Audit AI Chatbot -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-420e717d-b80e-4828-9c8f-0255ebc057f0" data-elfsight-app-lazy></div>
 
+
+
+
+
+
+
+
+
+<script src="/assets/js/home-commercial-v4.js"></script>
+<script src="/assets/js/ga4-cta-click-tracking.js"></script><script src="/assets/js/contact-modal-global.js" defer></script>
 </body>
 </html>

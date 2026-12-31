@@ -17,6 +17,14 @@ const ALLOWED_INTERESTS =
     "enterprise-review",
     "signal-audit",
     "other",
+    "general",
+    "partnership",
+    "oem",
+    "channel",
+    "security",
+    "referral",
+    "pricing",
+    "consulting",
   ]);
 
 function normalizeString(

@@ -1,0 +1,40 @@
+/* Enterprise Operational Review — V4 homepage visual system. */
+.sa7-enterprise .sa7-review-window{border:1px solid #42636b;border-radius:10px;overflow:hidden;background:#0d141a;box-shadow:0 20px 65px #0008;transform:perspective(1600px) rotateY(-3deg)}
+.sa7-enterprise .sa7-review-map{padding:clamp(14px,2.3vw,28px);display:grid;gap:14px}
+.sa7-enterprise .sa7-review-source{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.sa7-enterprise .sa7-review-source span{padding:12px 6px;text-align:center;border:1px solid #37505b;border-radius:5px;background:#131e25;color:var(--sa7-text);font-size:clamp(.68rem,1vw,.83rem)}
+.sa7-enterprise .sa7-review-source span svg{display:block;width:32px;height:27px;margin:0 auto 7px;stroke:var(--sa7-accent);stroke-width:1.4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.sa7-enterprise .sa7-review-funnel{height:38px;width:100%;fill:none;stroke:#67e4ec;stroke-width:1.2;opacity:.65}
+.sa7-enterprise .sa7-review-node{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:12px;padding:clamp(15px,2vw,22px);border:1px solid #40747b;border-radius:6px;background:linear-gradient(135deg,#19343d,#131e25)}
+.sa7-enterprise .sa7-review-node h3{font-size:clamp(1rem,1.7vw,1.43rem);margin:4px 0}
+.sa7-enterprise .sa7-review-node p:not(.sa7-label){font-size:.76rem;color:var(--sa7-muted)}
+.sa7-enterprise .sa7-review-node .sa7-review-mark{color:var(--sa7-accent);font-size:2rem;line-height:1}
+.sa7-enterprise .sa7-review-output{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sa7-enterprise .sa7-review-output div{border:1px solid var(--sa7-line);border-radius:5px;background:#131e25;padding:13px 9px;display:grid;gap:5px;text-align:center}
+.sa7-enterprise .sa7-review-output small{font:600 .6rem/1.4 ui-monospace,monospace;color:var(--sa7-accent);letter-spacing:.035em;text-transform:uppercase}
+.sa7-enterprise .sa7-review-output strong{font-size:clamp(.75rem,1vw,.86rem);line-height:1.35;color:var(--sa7-text)}
+.sa7-enterprise .sa7-audience-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(15px,1.8vw,25px)}
+.sa7-enterprise .sa7-audience-grid article{padding:clamp(22px,3vw,38px);border:1px solid var(--sa7-line);background:var(--sa7-panel);border-radius:8px;display:flex;flex-direction:column;gap:13px}
+.sa7-enterprise .sa7-audience-grid article svg{color:var(--sa7-accent);stroke:currentColor;fill:none;width:100px;height:67px;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.sa7-enterprise .sa7-audience-grid article p{font-size:.94rem}
+.sa7-enterprise .sa7-review-agenda{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(15px,2.6vw,36px);align-items:stretch}
+.sa7-enterprise .sa7-agenda-list{border:1px solid var(--sa7-line);border-radius:8px;overflow:hidden;background:var(--sa7-panel)}
+.sa7-enterprise .sa7-agenda-item{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:clamp(12px,2vw,23px);padding:clamp(19px,2.6vw,33px);border-bottom:1px solid var(--sa7-line)}
+.sa7-enterprise .sa7-agenda-item:last-child{border-bottom:0}
+.sa7-enterprise .sa7-agenda-item>span{color:var(--sa7-accent);font:600 .8rem/1.4 ui-monospace,monospace;border:1px solid #40747b;background:#14272f;border-radius:6px;width:39px;height:39px;display:grid;place-items:center;flex:none}
+.sa7-enterprise .sa7-agenda-item h3{font-size:clamp(1.16rem,1.7vw,1.4rem);margin:2px 0 8px}
+.sa7-enterprise .sa7-agenda-item p{font-size:.91rem}
+.sa7-enterprise .sa7-review-brief{display:flex;flex-direction:column;gap:15px;border:1px solid #40747b;border-radius:8px;padding:clamp(23px,3vw,42px);background:linear-gradient(135deg,#152a32,#11171d)}
+.sa7-enterprise .sa7-review-brief h3{font-size:clamp(1.6rem,2.5vw,2.35rem)}
+.sa7-enterprise .sa7-review-brief dl{margin:0;border:1px solid var(--sa7-line);background:#101a20;padding:3px 16px;border-radius:6px}
+.sa7-enterprise .sa7-review-brief dl div{padding:13px 0;border-bottom:1px solid var(--sa7-line)}
+.sa7-enterprise .sa7-review-brief dl div:last-child{border-bottom:0}
+.sa7-enterprise .sa7-review-brief dt{font:600 .7rem/1.4 ui-monospace,monospace;letter-spacing:.045em;text-transform:uppercase;color:var(--sa7-accent);margin-bottom:5px}
+.sa7-enterprise .sa7-review-brief dd{margin:0;color:var(--sa7-text);font-size:.96rem;line-height:1.45}
+.sa7-enterprise .sa7-review-brief p:not(.sa7-label){font-size:.86rem;margin-top:auto}
+.sa7-enterprise .sa7-fit-note{margin-top:20px;color:var(--sa7-muted);font-size:.86rem}
+.sa7-enterprise .sa7-plan ul{margin:0}
+.sa7-enterprise .sa7-plan .sa7-button{margin-top:auto}
+@media(min-width:961px) and (max-width:1080px){.sa7-enterprise .sa7-hero-grid{grid-template-columns:1fr;gap:40px}.sa7-enterprise .sa7-hero-visual{width:min(100%,750px);margin-inline:auto}}
+@media(max-width:960px){.sa7-enterprise .sa7-review-agenda{grid-template-columns:1fr}}
+@media(max-width:680px){.sa7-enterprise .sa7-review-window{transform:none}.sa7-enterprise .sa7-audience-grid{grid-template-columns:1fr}.sa7-enterprise .sa7-review-output div{padding:11px 5px}.sa7-enterprise .sa7-review-node .sa7-review-mark{font-size:1.5rem}}

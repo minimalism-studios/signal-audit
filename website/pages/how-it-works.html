@@ -1,33 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8D3780245"></script>
   <script src="/assets/js/ga4.js"></script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Why Signal Audits Work | Signal Audit</title>
-  <meta name="description" content="Most teams already have the data. Learn how Signal Audits identify operational patterns hidden in telemetry, reveal observability gaps, and turn production system behavior into actionable engineering decisions.">
-  <link rel="canonical" href="https://signal-audit.com/why-signal-audits-work">
+  <!-- Google tag (gtag.js) -->
 
-  <link rel="stylesheet" href="../assets/css/site.css">
-  <link rel="stylesheet" href="../assets/css/how-it-works.css">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>How Signal Audit Works | Operational Intelligence</title>
+  <meta name="description" content="Learn how Signal Audit interprets incoming production alerts, preserves operational history and delivers actionable guidance to engineering teams.">
+
+
+
+
+
+
+<link rel="canonical" href="https://signal-audit.com/why-signal-audits-work">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4.css">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4-functional.css">
+<link rel="stylesheet" href="/assets/css/product-commercial-v1.css">
   <link rel="icon" type="image/png" href="/assets/images/favicon-light-mode.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="/assets/images/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/css/contact-modal-global.css">
 </head>
 <body>
 
 <header class="site-header" data-site-header>
   <div class="site-header__inner">
     <a class="site-header__brand" href="/" aria-label="Signal Audit home">
-      <img
-        class="site-header__logo"
-        src="/assets/images/signal-audit-logo.png"
-        alt=""
-        width="512"
-        height="512"
-        aria-hidden="true"
-      >
+      <img class="site-header__logo" src="/assets/images/signal-audit-app-brand.png" alt="" width="512" height="512" aria-hidden="true">
       <span class="site-header__brand-name">Signal Audit</span>
     </a>
 
@@ -67,387 +71,106 @@
     </nav>
   </div>
 </header>
-
-<main>
-<!-- ======================================================
-     HOW SIGNAL AUDIT WORKS — PLATFORM WORKFLOW
-======================================================= -->
-
-<section
-  class="hiw-platform"
-  aria-labelledby="hiw-platform-title"
->
-  <div class="hiw-platform__inner">
-
-    <header class="hiw-platform__header">
-      <p class="hiw-platform__eyebrow">
-        How Signal Audit Works
-      </p>
-
-      <h1 id="hiw-platform-title" class="hiw-platform__title">
-        From production signal to operational intelligence.
-      </h1>
-
-      <p class="hiw-platform__intro">
-        Signal Audit connects to the observability platforms that already
-        understand your production environment, analyzes incoming signals,
-        preserves their history, and delivers decision-ready guidance directly
-        into your team's workflow.
-      </p>
-    </header>
-
-    <div
-      class="hiw-platform__workflow"
-      role="list"
-      aria-label="Production environment to Slack operational intelligence workflow"
-    >
-
-      <!-- STEP 01 -->
-
-      <article class="hiw-platform__step hiw-platform__step--production" role="listitem">
-        <div class="hiw-platform__step-header">
-          <span class="hiw-platform__step-number">01</span>
-          <span class="hiw-platform__step-label">Production environment</span>
-        </div>
-
-        <div class="hiw-platform__step-icon" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-        </div>
-
-        <div class="hiw-platform__step-copy">
-          <h3>Your systems generate operational signals.</h3>
-
-          <p>
-            Services, infrastructure, dependencies, deployments, and user
-            activity continuously produce evidence about system behavior.
-          </p>
-        </div>
-
-        <ul class="hiw-platform__tags" aria-label="Production signal examples">
-          <li>Latency</li>
-          <li>Errors</li>
-          <li>Retries</li>
-          <li>Dependencies</li>
-        </ul>
-      </article>
-
-      <div class="hiw-platform__connector" aria-hidden="true">
-        <span class="hiw-platform__connector-line"></span>
-        <span class="hiw-platform__connector-label">
-          Telemetry
-        </span>
-        <span class="hiw-platform__connector-arrow">→</span>
+<!-- SIGNAL AUDIT PAGE -->
+<main class="signal-audit-page sa7-page sa7-product" id="main-content">
+  <!-- HERO -->
+  <section class="sa7-hero" aria-labelledby="sa-product-title">
+    <div class="sa7-shell sa7-hero-grid">
+      <div class="sa7-hero-copy">
+        <p class="sa7-eyebrow">How Signal Audit works</p>
+        <h1 id="sa-product-title">From signal<br><span>to understanding.</span></h1>
+        <p class="sa7-lead">Your observability tools tell you something changed. Signal Audit helps you understand what that change means.</p>
+        <p class="sa7-body">An operational intelligence layer that interprets incoming production alerts, preserves their lifecycle and recommends where engineers should investigate next.</p>
+        <div class="sa7-actions"><a class="sa7-button sa7-primary" href="/signal-interpreter" data-si-modal-open data-cta="product_experience_signal_audit">Experience Signal Audit <span aria-hidden="true">↗</span></a><a class="sa7-button sa7-secondary" href="#product-workflow" data-cta="product_hero_workflow">Explore the workflow <span aria-hidden="true">↓</span></a></div>
       </div>
-
-      <!-- STEP 02 -->
-
-      <article class="hiw-platform__step hiw-platform__step--observability" role="listitem">
-        <div class="hiw-platform__step-header">
-          <span class="hiw-platform__step-number">02</span>
-          <span class="hiw-platform__step-label">Observability platform</span>
-        </div>
-
-        <div class="hiw-platform__source-stack">
-          <div class="hiw-platform__source hiw-platform__source--grafana">
-            <span class="hiw-platform__source-mark" aria-hidden="true">G</span>
-
-            <div>
-              <strong>Grafana</strong>
-              <small>Alert lifecycle</small>
-            </div>
-
-            <span class="hiw-platform__source-status">
-              Connected
-            </span>
+      <div class="sa7-hero-visual">
+        <div class="sa7-product-timeline" role="img" aria-label="Illustrative timeline showing rising latency, increased errors and repeated retry activity following a deployment. Signal Audit identifies a correlated degradation pattern for investigation.">
+          <div class="sa7-product-diagram-head"><span><i></i> Operational context</span><span>Illustrative signal window</span></div>
+          <div class="sa7-product-timeline-body">
+            <div class="sa7-timeline-labels"><span>Before deployment</span><span>After deployment</span></div>
+            <div class="sa7-trace-row"><span>Latency</span><svg viewBox="0 0 270 44" aria-hidden="true"><path class="sa7-trace-grid" d="M0 12H270M0 32H270M115 0V44"/><path class="sa7-trace-line" d="M0 35L20 34 42 36 63 33 86 35 105 32 116 30 127 22 141 12 158 19 174 9 187 16 203 7 222 12 245 8 270 6"/></svg><strong>Rising</strong></div>
+            <div class="sa7-trace-row"><span>Errors</span><svg viewBox="0 0 270 44" aria-hidden="true"><path class="sa7-trace-grid" d="M0 12H270M0 32H270M115 0V44"/><path class="sa7-trace-line" d="M0 38L24 37 48 38 72 37 99 38 115 36 130 35 138 16 148 32 165 11 179 28 191 8 208 28 222 10 238 30 249 7 270 17"/></svg><strong>Elevated</strong></div>
+            <div class="sa7-trace-row"><span>Retries</span><svg viewBox="0 0 270 44" aria-hidden="true"><path class="sa7-trace-grid" d="M0 12H270M0 32H270M115 0V44"/><path class="sa7-trace-line" d="M0 37H114L120 35 130 23 137 33 148 18 159 31 171 12 184 27 197 7 210 24 223 16 235 28 248 11 270 19"/></svg><strong>Repeated</strong></div>
+            <div class="sa7-timeline-finding"><p class="sa7-label">Signal Audit interpretation</p><strong>Persistent degradation</strong><p>Related symptoms followed the deployment. Investigate retry behavior and downstream dependency health.</p></div>
           </div>
-
-          <div class="hiw-platform__source hiw-platform__source--datadog">
-            <span class="hiw-platform__source-mark" aria-hidden="true">D</span>
-
-            <div>
-              <strong>Datadog</strong>
-              <small>Monitor telemetry</small>
-            </div>
-
-            <span class="hiw-platform__source-status">
-              Connected
-            </span>
-          </div>
-        </div>
-
-        <div class="hiw-platform__step-copy">
-          <h3>Your observability tools detect meaningful change.</h3>
-
-          <p>
-            Grafana and Datadog identify abnormal behavior and send the
-            production signal into Signal Audit automatically.
-          </p>
-        </div>
-      </article>
-
-      <div class="hiw-platform__connector" aria-hidden="true">
-        <span class="hiw-platform__connector-line"></span>
-        <span class="hiw-platform__connector-label">
-          Automated ingestion
-        </span>
-        <span class="hiw-platform__connector-arrow">→</span>
-      </div>
-
-      <!-- STEP 03 -->
-
-      <article class="hiw-platform__step hiw-platform__step--audit" role="listitem">
-        <div class="hiw-platform__step-header">
-          <span class="hiw-platform__step-number">03</span>
-          <span class="hiw-platform__step-label">Signal Audit</span>
-        </div>
-
-        <div class="hiw-platform__engine">
-          <div class="hiw-platform__engine-orb" aria-hidden="true">
-            A
-          </div>
-
-          <div class="hiw-platform__engine-status">
-            <span></span>
-            Analyzing production signal
-          </div>
-
-          <div class="hiw-platform__engine-stages">
-            <div>
-              <span>01</span>
-              <strong>Normalize</strong>
-            </div>
-
-            <div>
-              <span>02</span>
-              <strong>Analyze</strong>
-            </div>
-
-            <div>
-              <span>03</span>
-              <strong>Preserve</strong>
-            </div>
-
-            <div>
-              <span>04</span>
-              <strong>Deliver</strong>
-            </div>
-          </div>
-        </div>
-
-        <div class="hiw-platform__step-copy">
-          <h3>Signal Audit determines what the signal means.</h3>
-
-          <p>
-            Vendor-specific telemetry is normalized, analyzed with AI, connected
-            to the signal lifecycle, and stored as persistent operational
-            context.
-          </p>
-        </div>
-      </article>
-
-      <div class="hiw-platform__connector" aria-hidden="true">
-        <span class="hiw-platform__connector-line"></span>
-        <span class="hiw-platform__connector-label">
-          Interpretation
-        </span>
-        <span class="hiw-platform__connector-arrow">→</span>
-      </div>
-
-      <!-- STEP 04 -->
-
-      <article class="hiw-platform__step hiw-platform__step--intelligence" role="listitem">
-        <div class="hiw-platform__step-header">
-          <span class="hiw-platform__step-number">04</span>
-          <span class="hiw-platform__step-label">Operational intelligence</span>
-        </div>
-
-        <div class="hiw-platform__output">
-          <div class="hiw-platform__output-row">
-            <small>Classification</small>
-            <strong>Persistent Degradation</strong>
-          </div>
-
-          <div class="hiw-platform__output-row">
-            <small>What Matters</small>
-            <strong>
-              Latency and retry activity moved together after deployment.
-            </strong>
-          </div>
-
-          <div class="hiw-platform__output-row">
-            <small>What To Ignore</small>
-            <strong>
-              Short-lived fluctuations outside the affected service window.
-            </strong>
-          </div>
-
-          <div class="hiw-platform__output-row hiw-platform__output-row--action">
-            <small>Recommended Action</small>
-            <strong>
-              Review retry policy, downstream health, and timeout configuration.
-            </strong>
-          </div>
-        </div>
-
-        <div class="hiw-platform__step-copy">
-          <h3>Your team receives understanding, not another alert.</h3>
-
-          <p>
-            The output explains significance, identifies risk, removes
-            distractions, and provides a practical next action.
-          </p>
-        </div>
-      </article>
-
-      <div class="hiw-platform__connector" aria-hidden="true">
-        <span class="hiw-platform__connector-line"></span>
-        <span class="hiw-platform__connector-label">
-          Workflow delivery
-        </span>
-        <span class="hiw-platform__connector-arrow">→</span>
-      </div>
-
-      <!-- STEP 05 -->
-
-      <article class="hiw-platform__step hiw-platform__step--slack" role="listitem">
-        <div class="hiw-platform__step-header">
-          <span class="hiw-platform__step-number">05</span>
-          <span class="hiw-platform__step-label">Slack delivery</span>
-        </div>
-
-        <div class="hiw-platform__slack">
-          <div class="hiw-platform__slack-header">
-            <span class="hiw-platform__slack-dot"></span>
-            <span>#signal-audit</span>
-          </div>
-
-          <div class="hiw-platform__slack-message">
-            <div class="hiw-platform__slack-meta">
-              <span class="hiw-platform__slack-avatar">SA</span>
-
-              <div>
-                <strong>Signal Audit</strong>
-                <small>APP</small>
-              </div>
-            </div>
-
-            <p>
-              Elevated latency detected in
-              <strong>payments-api</strong>.
-            </p>
-          </div>
-
-          <div class="hiw-platform__slack-thread">
-            <span>1 reply</span>
-
-            <div>
-              <strong>Audit complete</strong>
-
-              <p>
-                Persistent degradation detected. Review the recent deployment,
-                retry policy, and downstream dependency health.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="hiw-platform__step-copy">
-          <h3>Operational intelligence reaches the team already responding.</h3>
-
-          <p>
-            Slack is the delivery destination—not the source of the signal—so
-            teams receive analysis without leaving their existing workflow.
-          </p>
-        </div>
-      </article>
-
-    </div>
-
-    <div class="hiw-platform__lifecycle">
-      <div class="hiw-platform__lifecycle-header">
-        <p>Persistent Signal History</p>
-
-        <span>
-          The signal does not disappear after delivery.
-        </span>
-      </div>
-
-      <div class="hiw-platform__lifecycle-track">
-        <div class="hiw-platform__lifecycle-item">
-          <span>01</span>
-
-          <div>
-            <strong>Received</strong>
-            <small>Production alert recorded</small>
-          </div>
-        </div>
-
-        <div class="hiw-platform__lifecycle-arrow" aria-hidden="true">→</div>
-
-        <div class="hiw-platform__lifecycle-item">
-          <span>02</span>
-
-          <div>
-            <strong>Analyzed</strong>
-            <small>Operational meaning established</small>
-          </div>
-        </div>
-
-        <div class="hiw-platform__lifecycle-arrow" aria-hidden="true">→</div>
-
-        <div class="hiw-platform__lifecycle-item">
-          <span>03</span>
-
-          <div>
-            <strong>Delivered</strong>
-            <small>Guidance posted to Slack</small>
-          </div>
-        </div>
-
-        <div class="hiw-platform__lifecycle-arrow" aria-hidden="true">→</div>
-
-        <div class="hiw-platform__lifecycle-item">
-          <span>04</span>
-
-          <div>
-            <strong>Resolved</strong>
-            <small>Recovery connected to the original signal</small>
-          </div>
+          <div class="sa7-product-diagram-bottom"><span>Detect</span><span>→</span><span>Interpret</span><span>→</span><span>Investigate</span></div>
         </div>
       </div>
     </div>
+  </section>
 
-    <footer class="hiw-platform__footer">
-      <div>
-        <p class="hiw-platform__footer-eyebrow">
-          The complete workflow
-        </p>
-
-        <h3>
-          Your observability stack detects the signal. Signal Audit explains
-          what it means.
-        </h3>
+  <!-- OBSERVABILITY GAP -->
+  <section class="sa7-section sa7-commercial" aria-labelledby="sa-product-gap">
+    <div class="sa7-shell">
+      <div class="sa7-section-heading"><div><p class="sa7-eyebrow">The observability gap</p><h2 id="sa-product-gap">An alert is evidence.<br>Not an answer.</h2></div><p>Production risk can emerge across several symptoms. Interpreting those signals requires context, not merely another notification.</p></div>
+      <div class="sa7-product-comparison">
+        <article class="sa7-product-panel"><p class="sa7-label">What monitoring detects</p><h3>Production signals.</h3><div class="sa7-product-code"><span>service</span>=payments-api<br><span>event</span>=HTTP_500_SPIKE<br><span>latency_p95</span>=2800ms<br><span>retry_count</span>=17<br><span>recent_change</span>=deployment</div><p>Illustrative alert data. The monitoring platform identifies abnormal behavior; the engineer still needs to assess significance and investigate.</p></article>
+        <article class="sa7-product-panel sa7-product-interpreted"><p class="sa7-label">What Signal Audit adds</p><h3>Operational interpretation.</h3><div class="sa7-product-insights"><div><small>Classification</small><strong>Persistent degradation</strong></div><div><small>Relevant evidence</small><strong>Latency, retries and error activity increased following deployment.</strong></div><div><small>Suggested next step</small><strong>Review timeout configuration, retries and dependency health.</strong></div></div><p>AI-assisted analysis provides a starting point for investigation. It is not proof of root cause or a replacement for human judgment.</p></article>
       </div>
+    </div>
+  </section>
 
-      <a
-        class="hiw-platform__cta"
-        href="/integrations"
-        data-cta="explore_integrations"
-      >
-        Explore integrations
-        <span aria-hidden="true">→</span>
-      </a>
-    </footer>
+  <!-- PRODUCT WORKFLOW -->
+  <section class="sa7-section sa7-workflow" id="product-workflow" aria-labelledby="sa-product-workflow">
+    <div class="sa7-shell">
+      <div class="sa7-section-heading"><div><p class="sa7-eyebrow">The Signal Audit platform</p><h2 id="sa-product-workflow">A consistent intelligence workflow.</h2></div><p>Each supported source connects to the same downstream analysis, operational record and delivery process.</p></div>
+      <div class="sa7-flow" aria-label="Signal Audit processing workflow">
+        <article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M5 17H31L56 40H105M5 40H56M5 63H31L56 40"/><circle cx="6" cy="17" r="4"/><circle cx="6" cy="40" r="4"/><circle cx="6" cy="63" r="4"/><rect x="92" y="28" width="23" height="24" rx="4"/></svg></div><p class="sa7-step-index">01 / Ingest</p><h3>Receive and normalize.</h3><p>Accept supported Grafana and Datadog events through authenticated integration endpoints, retaining the source context.</p></article>
+        <article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><path class="sa7-faint" d="M8 66H112M8 47H112M8 28H112M8 9H112"/><path d="M10 54L25 43 38 48 53 17 67 39 79 26 90 45 109 29"/><circle cx="53" cy="17" r="5"/><circle cx="67" cy="39" r="4"/></svg></div><p class="sa7-step-index">02 / Analyze</p><h3>Interpret the evidence.</h3><p>Classify the event, identify relevant context and recommend a practical investigation step rather than treating every symptom as equally important.</p></article>
+        <article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><ellipse cx="60" cy="17" rx="38" ry="11"/><path d="M22 17V60C22 74 98 74 98 60V17M22 32C22 46 98 46 98 32M22 46C22 60 98 60 98 46"/><path d="M48 18H72"/></svg></div><p class="sa7-step-index">03 / Preserve</p><h3>Record the lifecycle.</h3><p>Keep structured signal and analysis history, including relevant delivery and recovery states.</p></article>
+        <article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="9" y="12" width="103" height="51" rx="5"/><path d="M25 26H72M25 38H96M25 50H62M34 63V75L51 63"/><circle cx="94" cy="25" r="5"/></svg></div><p class="sa7-step-index">04 / Deliver</p><h3>Guide the response.</h3><p>Send operational guidance to the responding team in Slack, or review it in the Signal Audit application.</p></article>
+      </div>
+      <div class="sa7-section-footer"><a class="sa7-button sa7-secondary" href="/integrations" data-cta="product_integrations">View supported integrations <span aria-hidden="true">→</span></a><a class="sa7-text-link" href="/security" data-cta="product_security">Security &amp; architecture <span aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
 
-  </div>
-</section>
+  <!-- PERSISTENT HISTORY -->
+  <section class="sa7-section sa7-integrations" aria-labelledby="sa-product-history">
+    <div class="sa7-shell">
+      <div class="sa7-section-heading"><div><p class="sa7-eyebrow">Persistent Signal History</p><h2 id="sa-product-history">The record outlives the alert.</h2></div><p>An operational signal has a lifecycle. Preserve context after delivery so teams can revisit the original event, interpretation and supported recovery state.</p></div>
+      <div class="sa7-history-flow" aria-label="Illustrative alert lifecycle">
+        <article><span class="sa7-history-dot"></span><p class="sa7-label">Received</p><h3>Alert recorded.</h3><p>Source event and context preserved.</p></article>
+        <article><span class="sa7-history-dot"></span><p class="sa7-label">Analyzed</p><h3>Meaning interpreted.</h3><p>Structured analysis and next steps recorded.</p></article>
+        <article><span class="sa7-history-dot"></span><p class="sa7-label">Delivered</p><h3>Guidance posted.</h3><p>Delivery and applicable failure status tracked.</p></article>
+        <article><span class="sa7-history-dot sa7-history-resolved"></span><p class="sa7-label">Recovered</p><h3>Lifecycle linked.</h3><p>Supported recovery events associated with the original signal.</p></article>
+      </div>
+      <div class="sa7-service-note"><p><strong>Source systems remain authoritative.</strong> Signal Audit retains the structured operational record without becoming another infrastructure control plane.</p></div>
+    </div>
+  </section>
 
-<!-- END HOW SIGNAL AUDIT WORKS -->
+  <!-- WORKFLOW DELIVERY -->
+  <section class="sa7-section sa7-evidence" aria-labelledby="sa-product-delivery">
+    <div class="sa7-shell sa7-split">
+      <div class="sa7-section-copy"><p class="sa7-eyebrow">Workflow delivery</p><h2 id="sa-product-delivery">Intelligence where your team responds.</h2><p>Engineers receive the alert and its analysis together in Slack. They can review the evidence, decide what matters and investigate the recommended next step without surrendering control of their infrastructure.</p><div class="sa7-actions"><a class="sa7-button sa7-secondary" href="/signal-audit-slack" data-cta="product_slack_delivery">Explore Slack delivery <span aria-hidden="true">→</span></a></div><a class="sa7-text-link" href="/product-walkthrough/grafana-alert-to-slack" data-cta="product_walkthrough">View an end-to-end walkthrough <span aria-hidden="true">→</span></a></div>
+      <div class="sa7-slack-illustration"><div class="sa7-product-diagram-head"><span><i></i> #signal-audit</span><span>Illustrative Slack delivery</span></div><div class="sa7-slack-content"><div class="sa7-slack-message"><span class="sa7-slack-avatar">SA</span><div><strong>Signal Audit <small>APP</small></strong><p>Elevated latency detected in payments-api.</p><span class="sa7-label">1 threaded analysis</span></div></div><div class="sa7-slack-thread"><p class="sa7-label">Operational interpretation</p><h3>Persistent degradation.</h3><p>Latency and retries increased after deployment. Evaluate the retry policy, timeout settings and downstream dependencies.</p><div class="sa7-slack-status"><span>Signal History</span><span>Recorded</span></div></div></div></div>
+    </div>
+  </section>
+
+  <!-- CLOSE -->
+  <section class="sa7-section sa7-close" aria-labelledby="sa-product-close">
+    <div class="sa7-shell sa7-close-grid">
+      <div><p class="sa7-eyebrow">Signal over noise.</p><h2 id="sa-product-close">Stop interpreting noise. Start solving problems.</h2></div>
+      <div class="sa7-close-copy"><p>Experience how Signal Audit turns an incoming signal into a structured operational interpretation, or explore the available deployment options.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="/signal-interpreter" data-si-modal-open data-cta="product_closing_experience">Experience Signal Audit <span aria-hidden="true">↗</span></a><a class="sa7-button sa7-secondary" href="/pricing" data-cta="product_view_pricing">View pricing <span aria-hidden="true">→</span></a></div></div>
+    </div>
+  </section>
 </main>
 
-<footer class="site-footer">
+<dialog id="signal-interpreter-modal" class="sa7-interpreter-dialog" aria-label="Signal Interpreter">
+  <div class="sa7-interpreter-header"><strong>Signal Interpreter</strong><button type="button" class="sa7-interpreter-close" data-si-modal-close aria-label="Close Signal Interpreter">×</button></div>
+  <iframe class="sa7-interpreter-frame" title="Signal Interpreter" data-src="/signal-interpreter?embed=1"></iframe>
+</dialog>
+
+
+
+<!-- SIGNAL INTERPRETER MODAL -->
+
+
+
+
+
+
+
+  <footer class="site-footer">
   <div class="site-footer__inner">
 
     <div class="site-footer__brand">
@@ -525,12 +248,16 @@
   </div>
 </footer>
 
-<script src="../assets/js/site-header.js"></script>
 
-  <script src="/assets/js/ga4-cta-click-tracking.js"></script>
-<!-- Elfsight AI Chatbot | Signal Audit AI Chatbot -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-420e717d-b80e-4828-9c8f-0255ebc057f0" data-elfsight-app-lazy></div>
 
+
+
+
+
+
+
+
+<script src="/assets/js/home-commercial-v4.js"></script>
+<script src="/assets/js/ga4-cta-click-tracking.js"></script><script src="/assets/js/contact-modal-global.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,40 @@
+/* Integration-specific assets only; typography, page spacing and components reuse V4. */
+.sa7-connect .sa7-connect-diagram{background:#0d141a;border:1px solid #42636b;border-radius:10px;overflow:hidden;box-shadow:0 20px 65px #0008;transform:perspective(1600px) rotateY(-3deg)}
+.sa7-connect .sa7-connect-diagram-head,.sa7-connect .sa7-connect-diagram-bottom{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:13px 15px;color:var(--sa7-muted);font-size:.7rem;border-bottom:1px solid var(--sa7-line)}
+.sa7-connect .sa7-connect-diagram-head span:first-child{font-size:.86rem;font-weight:700;color:var(--sa7-text)}
+.sa7-connect .sa7-connect-diagram-head i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--sa7-accent);margin-right:5px;box-shadow:0 0 12px var(--sa7-accent)}
+.sa7-connect .sa7-connect-diagram-bottom{border-top:1px solid var(--sa7-line);border-bottom:0;justify-content:space-around}
+.sa7-connect .sa7-connect-diagram-bottom span:nth-child(even){color:var(--sa7-accent)}
+.sa7-connect .sa7-connect-network{display:grid;grid-template-columns:minmax(0,1fr) 8% minmax(0,1.3fr) 8% minmax(0,.85fr);align-items:center;padding:clamp(12px,2.3vw,30px);gap:0}
+.sa7-connect .sa7-connect-sources{display:grid;gap:12px}
+.sa7-connect .sa7-connect-node,.sa7-connect .sa7-connect-engine{min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:clamp(9px,1.5vw,18px);background:#131e25;border:1px solid var(--sa7-line);border-radius:6px}
+.sa7-connect .sa7-connect-node strong{font-size:clamp(.79rem,1.1vw,1.08rem);line-height:1.2}
+.sa7-connect .sa7-connect-node small,.sa7-connect .sa7-connect-engine small{color:var(--sa7-muted);font-size:.68rem;line-height:1.4}
+.sa7-connect .sa7-connect-node .sa7-mark{width:34px;height:34px;border-radius:6px;font-size:1.2rem}
+.sa7-connect .sa7-connect-engine{border-color:#40747b;background:linear-gradient(145deg,#19343d,#131e25);padding:clamp(12px,2vw,24px);gap:10px}
+.sa7-connect .sa7-connect-engine .sa7-label{font-size:.62rem}
+.sa7-connect .sa7-connect-engine strong{font-size:clamp(1.1rem,2.05vw,1.9rem);line-height:1.1;letter-spacing:-.035em}
+.sa7-connect .sa7-connect-engine svg{width:100%;height:auto;stroke:var(--sa7-accent);fill:none}
+.sa7-connect .sa7-connect-wire{position:relative;height:1px;background:#67e4ec70}
+.sa7-connect .sa7-connect-wire::after{content:"";position:absolute;right:0;top:-3px;border-left:5px solid var(--sa7-accent);border-top:3px solid transparent;border-bottom:3px solid transparent}
+.sa7-connect .sa7-connect-wire i{width:6px;height:6px;background:var(--sa7-accent);border-radius:50%;position:absolute;top:-3px;left:0;box-shadow:0 0 10px var(--sa7-accent);animation:sa7-connect-packet 2.2s linear infinite}
+.sa7-connect .sa7-connect-wire-in::before{content:"";position:absolute;top:-41px;width:50%;height:83px;left:0;border-block:1px solid #67e4ec70;border-right:1px solid #67e4ec70}
+@keyframes sa7-connect-packet{to{left:calc(100% - 6px)}}
+.sa7-connect .sa7-connect-card .sa7-integration-head{width:100%;align-items:flex-start}
+.sa7-connect .sa7-connect-card .sa7-integration-head .sa7-label{text-align:right}
+.sa7-connect .sa7-connect-sample{width:100%;margin-block:4px;padding:17px;background:#0b1116;border:1px solid var(--sa7-line);border-radius:6px}
+.sa7-connect .sa7-connect-sample-head{display:flex;justify-content:space-between;gap:8px;font-size:.72rem;color:var(--sa7-muted)}
+.sa7-connect .sa7-state{color:var(--sa7-accent);font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.68rem}
+.sa7-connect .sa7-connect-code{margin-top:12px!important;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.8rem;color:var(--sa7-text)!important;overflow-wrap:anywhere}
+.sa7-connect .sa7-connect-lifecycle{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:5px;margin-top:14px;font-size:.72rem;color:var(--sa7-muted)}
+.sa7-connect .sa7-connect-lifecycle i{font-style:normal;color:var(--sa7-accent)}
+.sa7-connect .sa7-delivery-strip{display:flex;justify-content:space-between;align-items:center;gap:22px;padding:clamp(22px,3vw,35px);border-radius:8px;border:1px solid var(--sa7-line);background:var(--sa7-panel);margin-top:20px}
+.sa7-connect .sa7-delivery-copy{display:flex;align-items:flex-start;gap:17px;min-width:0}
+.sa7-connect .sa7-delivery-copy .sa7-mark{flex:none}
+.sa7-connect .sa7-delivery-copy h3{margin-block:5px}
+.sa7-connect .sa7-delivery-copy p:not(.sa7-label){font-size:.94rem}
+.sa7-connect .sa7-connect-walkthrough-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2.3vw,30px)}
+.sa7-connect .sa7-connect-walkthrough-grid .sa7-evidence-visual{min-height:165px;padding:24px}
+.sa7-connect .sa7-connect-walkthrough-grid .sa7-walkthrough-visual strong{font-size:clamp(.86rem,1.3vw,1.2rem)}
+@media(max-width:680px){.sa7-connect .sa7-connect-diagram{transform:none}.sa7-connect .sa7-connect-network{padding:9px;grid-template-columns:minmax(0,1fr) 6% minmax(0,1.2fr) 6% minmax(0,.85fr)}.sa7-connect .sa7-connect-diagram-bottom{font-size:.58rem;padding:10px}.sa7-connect .sa7-connect-node,.sa7-connect .sa7-connect-engine{padding:8px;gap:5px}.sa7-connect .sa7-connect-node strong{font-size:.72rem}.sa7-connect .sa7-connect-node small,.sa7-connect .sa7-connect-engine small{font-size:.57rem}.sa7-connect .sa7-connect-engine strong{font-size:.95rem}.sa7-connect .sa7-connect-engine .sa7-label{font-size:.53rem}.sa7-connect .sa7-connect-node .sa7-mark{width:27px;height:27px;font-size:1rem}.sa7-connect .sa7-delivery-strip{align-items:stretch;flex-direction:column}.sa7-connect .sa7-connect-walkthrough-grid{grid-template-columns:1fr}.sa7-connect .sa7-connect-walkthrough-grid .sa7-evidence-visual{min-height:145px}}
+@media(prefers-reduced-motion:reduce){.sa7-connect .sa7-connect-wire i{animation:none}}

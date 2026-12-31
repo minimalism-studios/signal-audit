@@ -1,34 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8D3780245"></script>
   <script src="/assets/js/ga4.js"></script>
+  <!-- Google tag (gtag.js) -->
+
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Connect Signal Audit with Grafana, Datadog, and future observability platforms to transform alerts into AI-powered operational intelligence delivered directly into Slack.">
-  <link rel="canonical" href="https://signal-audit.com/integrations">
-  <meta name="description" content="Connect Signal Audit with Grafana, Datadog, and future observability platforms to transform alerts into AI-powered operational intelligence delivered directly into Slack.">
-  <link rel="canonical" href="https://signal-audit.com/integrations">
-  <title>AI Integrations for Signal Audit | Grafana, Datadog & More</title>
 
-  <link rel="stylesheet" href="../../assets/css/site.css">
-  <link rel="stylesheet" href="../../assets/css/integrations.css">
+  <title>Signal Audit Integrations | Grafana, Datadog &amp; Slack</title>
+  <meta name="description" content="Connect Grafana and Datadog production alerts to Signal Audit operational intelligence and deliver decision-ready guidance through Slack.">
+
+
+
+
+
+
+<link rel="canonical" href="https://signal-audit.com/integrations">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4.css">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4-functional.css">
+<link rel="stylesheet" href="/assets/css/integrations-commercial-v1.css">
   <link rel="icon" type="image/png" href="/assets/images/favicon-light-mode.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="/assets/images/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/css/contact-modal-global.css">
 </head>
 <body>
+
 <header class="site-header" data-site-header>
   <div class="site-header__inner">
     <a class="site-header__brand" href="/" aria-label="Signal Audit home">
-      <img
-        class="site-header__logo"
-        src="/assets/images/signal-audit-logo.png"
-        alt=""
-        width="512"
-        height="512"
-        aria-hidden="true"
-      >
+      <img class="site-header__logo" src="/assets/images/signal-audit-app-brand.png" alt="" width="512" height="512" aria-hidden="true">
       <span class="site-header__brand-name">Signal Audit</span>
     </a>
 
@@ -68,627 +71,108 @@
     </nav>
   </div>
 </header>
-
-<main>
-<!-- ======================================================
-     SIGNAL AUDIT INTEGRATIONS PAGE
-======================================================= -->
-
-<main class="integrations-page">
-
+<!-- SIGNAL AUDIT PAGE -->
+<main class="signal-audit-page sa7-page sa7-connect" id="main-content">
   <!-- HERO -->
-
-  <section
-    class="integrations-hero"
-    aria-labelledby="integrations-hero-title"
-  >
-    <div class="integrations-hero__inner">
-
-      <div class="integrations-hero__copy">
-        <p class="integrations-hero__eyebrow">
-          Signal Audit Integrations
-        </p>
-
-        <h1 id="integrations-hero-title">
-          Connect the systems that already understand production.
-        </h1>
-
-        <p class="integrations-hero__intro">
-          Signal Audit receives production alerts from observability platforms,
-          analyzes what matters with AI, preserves signal history, and delivers
-          operational intelligence directly into your team's workflow.
-        </p>
-
-        <div class="integrations-hero__actions">
-          <a
-            class="integrations-button integrations-button--primary"
-            data-cta="explore_integrations"
-            href="#available-integrations"
-          >
-            Explore integrations
-          </a>
-
-          <a
-            class="integrations-button integrations-button--secondary"
-            data-cta="see_how_it_works"
-            href="/why-signal-audits-work"
-          >
-            See how it works
-          </a>
+  <section class="sa7-hero" aria-labelledby="sa-connect-title">
+    <div class="sa7-shell sa7-hero-grid">
+      <div class="sa7-hero-copy">
+        <p class="sa7-eyebrow">Signal Audit integrations</p>
+        <h1 id="sa-connect-title">Your stack.<br><span>More intelligence.</span></h1>
+        <p class="sa7-lead">Get more value from the production signals your observability tools already generate.</p>
+        <p class="sa7-body">Connect Grafana or Datadog, interpret alerts with their operational context, and deliver decision-ready guidance through Slack and Signal Audit.</p>
+        <div class="sa7-actions"><a class="sa7-button sa7-primary" href="#available-integrations" data-cta="integrations_hero_explore">Explore integrations <span aria-hidden="true">↓</span></a><a class="sa7-button sa7-secondary" href="/why-signal-audits-work" data-cta="integrations_hero_product">See how it works <span aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="sa7-hero-visual">
+        <div class="sa7-connect-diagram" role="img" aria-label="Grafana and Datadog send operational signals into Signal Audit, which analyzes, preserves and delivers guidance to Slack.">
+          <div class="sa7-connect-diagram-head"><span><i></i> Integration architecture</span><span>Operational workflow</span></div>
+          <div class="sa7-connect-network">
+            <div class="sa7-connect-sources"><div class="sa7-connect-node"><span class="sa7-mark sa7-grafana">G</span><strong>Grafana</strong><small>Alerts</small></div><div class="sa7-connect-node"><span class="sa7-mark sa7-datadog">D</span><strong>Datadog</strong><small>Monitors</small></div></div>
+            <div class="sa7-connect-wire sa7-connect-wire-in" aria-hidden="true"><i></i></div>
+            <div class="sa7-connect-engine"><span class="sa7-label">Intelligence layer</span><strong>Signal Audit</strong><svg viewBox="0 0 160 55" aria-hidden="true"><path d="M0 44H160M0 24H160M0 4H160" opacity=".17"/><path d="M0 44L19 42 32 47 51 29 62 36 80 11 97 27 114 18 125 9 142 22 160 11" stroke-width="2"/></svg><small>Analyze · Preserve · Deliver</small></div>
+            <div class="sa7-connect-wire" aria-hidden="true"><i></i></div>
+            <div class="sa7-connect-node sa7-connect-output"><span class="sa7-mark sa7-slack">S</span><strong>Slack</strong><small>Guidance</small></div>
+          </div>
+          <div class="sa7-connect-diagram-bottom"><span>Source systems</span><span>→</span><span>Operational context</span><span>→</span><span>Team workflow</span></div>
         </div>
       </div>
-
-      <div
-        class="integrations-hero__architecture"
-        role="group"
-        aria-label="Observability platforms connected to Signal Audit and Slack"
-      >
-        <div class="integrations-hero__sources">
-          <div class="integrations-hero__source integrations-hero__source--grafana">
-            <span class="integrations-hero__source-mark" aria-hidden="true">
-              G
-            </span>
-
-            <div>
-              <strong>Grafana</strong>
-              <small>Alert intelligence</small>
-            </div>
-
-            <span class="integrations-hero__source-status">
-              Connected
-            </span>
-          </div>
-
-          <div class="integrations-hero__source integrations-hero__source--datadog">
-            <span class="integrations-hero__source-mark" aria-hidden="true">
-              D
-            </span>
-
-            <div>
-              <strong>Datadog</strong>
-              <small>Telemetry intelligence</small>
-            </div>
-
-            <span class="integrations-hero__source-status">
-              Connected
-            </span>
-          </div>
-        </div>
-
-        <div class="integrations-hero__connector" aria-hidden="true">
-          <span></span>
-          <strong>→</strong>
-          <span></span>
-        </div>
-
-        <div class="integrations-hero__engine">
-          <div class="integrations-hero__engine-header">
-            <span class="integrations-hero__engine-status"></span>
-            <span>Operational intelligence engine</span>
-          </div>
-
-          <div class="integrations-hero__engine-orb" aria-hidden="true">
-            A
-          </div>
-
-          <strong>Signal Audit</strong>
-
-          <div class="integrations-hero__engine-stages">
-            <span>Ingest</span>
-            <span>Analyze</span>
-            <span>Preserve</span>
-            <span>Deliver</span>
-          </div>
-        </div>
-
-        <div class="integrations-hero__connector" aria-hidden="true">
-          <span></span>
-          <strong>→</strong>
-          <span></span>
-        </div>
-
-        <div class="integrations-hero__destination">
-          <span class="integrations-hero__destination-mark" aria-hidden="true">
-            S
-          </span>
-
-          <div>
-            <strong>Slack</strong>
-            <small>Decision-ready guidance</small>
-          </div>
-        </div>
-      </div>
-
     </div>
   </section>
-
-  <!-- END HERO -->
-
-
-  <!-- PLATFORM STATEMENT -->
-
-  <section class="integrations-platform">
-    <div class="integrations-platform__inner">
-
-      <div class="integrations-platform__heading">
-        <p class="integrations-platform__eyebrow">
-          One intelligence layer
-        </p>
-
-        <h2>
-          The observability platform can change. The Signal Audit workflow
-          remains consistent.
-        </h2>
-      </div>
-
-      <div class="integrations-platform__copy">
-        <p>
-          Every integration follows the same operational pipeline: receive the
-          production signal, normalize vendor-specific context, analyze its
-          significance, preserve its lifecycle, and deliver guidance where the
-          team already works.
-        </p>
-
-        <p>
-          That makes Signal Audit an extensible intelligence layer across your
-          production stack—not a one-off connection to a single monitoring
-          tool.
-        </p>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- END PLATFORM STATEMENT -->
-
 
   <!-- AVAILABLE INTEGRATIONS -->
-
-  <section
-    id="available-integrations"
-    class="integrations-library"
-    aria-labelledby="integrations-library-title"
-  >
-    <div class="integrations-library__inner">
-
-      <header class="integrations-library__header">
-        <p class="integrations-library__eyebrow">
-          Available integrations
-        </p>
-
-        <h2 id="integrations-library-title">
-          Production telemetry in. Operational intelligence out.
-        </h2>
-
-        <p>
-          Connect Signal Audit to the observability systems your team already
-          uses to detect production change.
-        </p>
-      </header>
-
-      <div class="integrations-library__grid">
-
-        <!-- GRAFANA -->
-
-        <article
-          class="integration-card integration-card--grafana"
-          aria-labelledby="integration-grafana-title"
-        >
-          <div class="integration-card__header">
-            <div class="integration-card__identity">
-              <span class="integration-card__mark" aria-hidden="true">
-                G
-              </span>
-
-              <div>
-                <p>Observability integration</p>
-
-                <h3 id="integration-grafana-title">
-                  Grafana
-                </h3>
-              </div>
-            </div>
-
-            <span class="integration-card__availability">
-              Available
-            </span>
-          </div>
-
-          <div class="integration-card__visual">
-            <div class="integration-card__visual-header">
-              <span class="integration-card__status-dot"></span>
-              <span>Production alert received</span>
-              <small>Firing</small>
-            </div>
-
-            <div class="integration-card__signal">
-              <small>Alert</small>
-              <strong>payments-api latency above threshold</strong>
-              <span>Grafana alert lifecycle detected</span>
-            </div>
-
-            <div class="integration-card__workflow">
-              <div>
-                <span>01</span>
-                <strong>Receive</strong>
-              </div>
-
-              <div>
-                <span>02</span>
-                <strong>Analyze</strong>
-              </div>
-
-              <div>
-                <span>03</span>
-                <strong>Deliver</strong>
-              </div>
-
-              <div>
-                <span>04</span>
-                <strong>Resolve</strong>
-              </div>
-            </div>
-          </div>
-
-          <div class="integration-card__content">
-            <p class="integration-card__category">
-              Production alert intelligence
-            </p>
-
-            <h4>
-              Turn Grafana alerts into operational guidance.
-            </h4>
-
-            <p class="integration-card__description">
-              Signal Audit receives Grafana firing and recovery events,
-              interprets their operational significance, preserves the alert
-              lifecycle, and delivers analysis into Slack.
-            </p>
-
-            <ul class="integration-card__features">
-              <li>Alert and recovery handling</li>
-              <li>Vendor-aware AI analysis</li>
-              <li>Persistent signal lifecycle</li>
-              <li>Threaded Slack delivery</li>
-            </ul>
-          </div>
-
-          <div class="integration-card__footer">
-            <a href="/integrations/grafana" data-cta="explore_grafana_integration">
-              Explore Grafana integration
-              <span aria-hidden="true">→</span>
-            </a>
-
-            <small>Grafana → Signal Audit → Slack</small>
-          </div>
+  <section class="sa7-section sa7-commercial" id="available-integrations" aria-labelledby="sa-connect-available">
+    <div class="sa7-shell">
+      <div class="sa7-section-heading"><div><p class="sa7-eyebrow">Available integrations</p><h2 id="sa-connect-available">Production signals in.<br>Operational understanding out.</h2></div><p>Two supported observability sources, one consistent operational intelligence workflow.</p></div>
+      <div class="sa7-commercial-grid">
+        <article class="sa7-plan sa7-connect-card">
+          <div class="sa7-integration-head"><span class="sa7-mark sa7-grafana">G</span><span class="sa7-label">Available · signal source</span></div>
+          <h3>Grafana</h3><p>Interpret firing and recovery events within the context of the same alert lifecycle.</p>
+          <div class="sa7-connect-sample"><div class="sa7-connect-sample-head"><span>Alert received</span><span class="sa7-state">FIRING</span></div><p class="sa7-connect-code">payments-api · latency above threshold</p><div class="sa7-connect-lifecycle"><span>Receive</span><i>→</i><span>Analyze</span><i>→</i><span>Deliver</span><i>→</i><span>Recover</span></div></div>
+          <ul><li>Supported firing and recovery events</li><li>Grafana-aware interpretation</li><li>Preserved alert lifecycle and Slack analysis</li></ul>
+          <a class="sa7-button sa7-primary" href="/integrations/grafana" data-cta="explore_grafana_integration">Explore Grafana <span aria-hidden="true">→</span></a>
         </article>
-
-        <!-- DATADOG -->
-
-        <article
-          class="integration-card integration-card--datadog"
-          aria-labelledby="integration-datadog-title"
-        >
-          <div class="integration-card__header">
-            <div class="integration-card__identity">
-              <span class="integration-card__mark" aria-hidden="true">
-                D
-              </span>
-
-              <div>
-                <p>Observability integration</p>
-
-                <h3 id="integration-datadog-title">
-                  Datadog
-                </h3>
-              </div>
-            </div>
-
-            <span class="integration-card__availability">
-              Available
-            </span>
-          </div>
-
-          <div class="integration-card__visual">
-            <div class="integration-card__visual-header">
-              <span class="integration-card__status-dot"></span>
-              <span>Monitor signal received</span>
-              <small>Alert</small>
-            </div>
-
-            <div class="integration-card__signal">
-              <small>Monitor</small>
-              <strong>Elevated HTTP error rate detected</strong>
-              <span>Datadog telemetry context normalized</span>
-            </div>
-
-            <div class="integration-card__workflow">
-              <div>
-                <span>01</span>
-                <strong>Receive</strong>
-              </div>
-
-              <div>
-                <span>02</span>
-                <strong>Normalize</strong>
-              </div>
-
-              <div>
-                <span>03</span>
-                <strong>Interpret</strong>
-              </div>
-
-              <div>
-                <span>04</span>
-                <strong>Preserve</strong>
-              </div>
-            </div>
-          </div>
-
-          <div class="integration-card__content">
-            <p class="integration-card__category">
-              Production telemetry intelligence
-            </p>
-
-            <h4>
-              Convert Datadog monitor signals into operational understanding.
-            </h4>
-
-            <p class="integration-card__description">
-              Signal Audit normalizes Datadog monitor payloads, evaluates risk
-              and likely impact, stores the signal history, and delivers
-              decision-ready guidance into Slack.
-            </p>
-
-            <ul class="integration-card__features">
-              <li>Monitor alert ingestion</li>
-              <li>Datadog-specific interpretation</li>
-              <li>Recovery-state correlation</li>
-              <li>Delivery and failure tracking</li>
-            </ul>
-          </div>
-
-          <div class="integration-card__footer">
-            <a href="/integrations/datadog" data-cta="explore_datadog_integration">
-              Explore Datadog integration
-              <span aria-hidden="true">→</span>
-            </a>
-
-            <small>Datadog → Signal Audit → Slack</small>
-          </div>
+        <article class="sa7-plan sa7-connect-card">
+          <div class="sa7-integration-head"><span class="sa7-mark sa7-datadog">D</span><span class="sa7-label">Available · signal source</span></div>
+          <h3>Datadog</h3><p>Turn monitor payloads into structured analysis with risk context, recovery awareness and persistent history.</p>
+          <div class="sa7-connect-sample"><div class="sa7-connect-sample-head"><span>Monitor received</span><span class="sa7-state">ALERT</span></div><p class="sa7-connect-code">payments-api · elevated HTTP error rate</p><div class="sa7-connect-lifecycle"><span>Receive</span><i>→</i><span>Normalize</span><i>→</i><span>Interpret</span><i>→</i><span>Preserve</span></div></div>
+          <ul><li>Monitor alert ingestion and normalization</li><li>Datadog-aware interpretation</li><li>Recovery correlation and delivery tracking</li></ul>
+          <a class="sa7-button sa7-primary" href="/integrations/datadog" data-cta="explore_datadog_integration">Explore Datadog <span aria-hidden="true">→</span></a>
         </article>
-
       </div>
-
+      <article class="sa7-delivery-strip"><div class="sa7-delivery-copy"><span class="sa7-mark sa7-slack">S</span><div><p class="sa7-label">Delivery destination</p><h3>Slack</h3><p>Receive a parent alert and focused threaded analysis inside the team’s response workflow.</p></div></div><a class="sa7-button sa7-secondary" href="/signal-audit-slack" data-cta="explore_slack_integration">Explore Slack delivery <span aria-hidden="true">→</span></a></article>
     </div>
   </section>
 
-  <!-- END AVAILABLE INTEGRATIONS -->
-
-
-  <!-- SHARED CAPABILITIES -->
-
-  <section
-    class="integrations-capabilities"
-    aria-labelledby="integrations-capabilities-title"
-  >
-    <div class="integrations-capabilities__inner">
-
-      <header class="integrations-capabilities__header">
-        <p class="integrations-capabilities__eyebrow">
-          Shared architecture
-        </p>
-
-        <h2 id="integrations-capabilities-title">
-          Every integration becomes part of the same operational record.
-        </h2>
-      </header>
-
-      <div class="integrations-capabilities__grid">
-
-        <article class="integrations-capability">
-          <span class="integrations-capability__number">
-            01
-          </span>
-
-          <div class="integrations-capability__icon" aria-hidden="true">
-            ↓
-          </div>
-
-          <h3>
-            Automated ingestion
-          </h3>
-
-          <p>
-            Production alerts enter Signal Audit automatically through
-            authenticated integration endpoints.
-          </p>
-        </article>
-
-        <article class="integrations-capability">
-          <span class="integrations-capability__number">
-            02
-          </span>
-
-          <div class="integrations-capability__icon" aria-hidden="true">
-            A
-          </div>
-
-          <h3>
-            Vendor-aware analysis
-          </h3>
-
-          <p>
-            Each source is normalized and interpreted using context specific to
-            the originating observability platform.
-          </p>
-        </article>
-
-        <article class="integrations-capability">
-          <span class="integrations-capability__number">
-            03
-          </span>
-
-          <div class="integrations-capability__icon" aria-hidden="true">
-            ◌
-          </div>
-
-          <h3>
-            Persistent history
-          </h3>
-
-          <p>
-            Firing, delivery, recovery, and resolution states remain connected
-            as one operational lifecycle.
-          </p>
-        </article>
-
-        <article class="integrations-capability">
-          <span class="integrations-capability__number">
-            04
-          </span>
-
-          <div class="integrations-capability__icon" aria-hidden="true">
-            →
-          </div>
-
-          <h3>
-            Workflow delivery
-          </h3>
-
-          <p>
-            Decision-ready guidance reaches Slack as a parent alert and focused
-            threaded analysis.
-          </p>
-        </article>
-
+  <!-- SHARED ARCHITECTURE -->
+  <section class="sa7-section sa7-workflow" aria-labelledby="sa-connect-architecture">
+    <div class="sa7-shell">
+      <div class="sa7-section-heading"><div><p class="sa7-eyebrow">Shared architecture</p><h2 id="sa-connect-architecture">One intelligence layer.</h2></div><p>Source-specific ingestion connects to a consistent analysis, history and delivery pipeline. Existing monitoring systems remain authoritative.</p></div>
+      <div class="sa7-flow" aria-label="Signal Audit integration process">
+        <article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M5 17H31L56 40H105M5 40H56M5 63H31L56 40"/><circle cx="6" cy="17" r="4"/><circle cx="6" cy="40" r="4"/><circle cx="6" cy="63" r="4"/><rect x="92" y="28" width="23" height="24" rx="4"/></svg></div><p class="sa7-step-index">01 / Ingest</p><h3>Receive production signals.</h3><p>Authenticated endpoints accept supported alert payloads from the source platform.</p></article>
+        <article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><path d="M15 17H100M15 40H100M15 63H100"/><rect x="35" y="9" width="30" height="16" rx="3"/><rect x="65" y="32" width="20" height="16" rx="3"/><rect x="25" y="55" width="17" height="16" rx="3"/></svg></div><p class="sa7-step-index">02 / Analyze</p><h3>Interpret vendor context.</h3><p>Normalize the signal and evaluate its operational significance, evidence and likely next action.</p></article>
+        <article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><ellipse cx="60" cy="17" rx="38" ry="11"/><path d="M22 17V60C22 74 98 74 98 60V17M22 32C22 46 98 46 98 32M22 46C22 60 98 60 98 46"/><path d="M48 18H72"/></svg></div><p class="sa7-step-index">03 / Preserve</p><h3>Maintain the record.</h3><p>Connect alert, recovery and delivery states as part of persistent operational history.</p></article>
+        <article class="sa7-step"><div class="sa7-step-visual"><svg viewBox="0 0 120 80" aria-hidden="true"><rect x="9" y="12" width="103" height="51" rx="5"/><path d="M25 26H72M25 38H96M25 50H62M34 63V75L51 63"/><circle cx="94" cy="25" r="5"/></svg></div><p class="sa7-step-index">04 / Deliver</p><h3>Guide the response.</h3><p>Share context and suggested next steps in Slack or investigate the signal in Signal Audit.</p></article>
       </div>
-
+      <div class="sa7-section-footer"><a class="sa7-button sa7-secondary" href="/security" data-cta="integrations_security">Security &amp; architecture <span aria-hidden="true">→</span></a><a class="sa7-text-link" href="/why-signal-audits-work" data-cta="integrations_how_it_works">Explore the product <span aria-hidden="true">→</span></a></div>
     </div>
   </section>
 
-  <!-- END SHARED CAPABILITIES -->
-
-
-  <!-- EXTENSIBILITY -->
-
-  <section class="integrations-extensibility">
-    <div class="integrations-extensibility__inner">
-
-      <div class="integrations-extensibility__copy">
-        <p class="integrations-extensibility__eyebrow">
-          Built to extend
-        </p>
-
-        <h2>
-          Grafana and Datadog are the beginning, not the boundary.
-        </h2>
-
-        <p>
-          Signal Audit uses a repeatable integration architecture that separates
-          vendor-specific ingestion from the intelligence, history, and
-          delivery layers.
-        </p>
-
-        <p>
-          New production systems can connect to the same operational workflow
-          without rebuilding the product around each vendor.
-        </p>
+  <!-- WALKTHROUGHS -->
+  <section class="sa7-section sa7-evidence" aria-labelledby="sa-connect-walkthroughs">
+    <div class="sa7-shell">
+      <div class="sa7-section-heading"><div><p class="sa7-eyebrow">Product walkthroughs</p><h2 id="sa-connect-walkthroughs">See an integration in action.</h2></div><p>Follow a supported signal through ingestion, analysis and delivery. See how the operational record is preserved.</p></div>
+      <div class="sa7-connect-walkthrough-grid">
+        <article class="sa7-evidence-card"><div class="sa7-evidence-visual sa7-walkthrough-visual" aria-hidden="true"><div><small>Receive</small><strong>Grafana</strong></div><span>→</span><div class="sa7-engine-node"><small>Interpret</small><strong>Signal Audit</strong></div><span>→</span><div><small>Deliver</small><strong>Slack</strong></div></div><div class="sa7-evidence-copy"><p class="sa7-label">Grafana walkthrough</p><h3>From firing alert to operational guidance.</h3><p>Explore how alert context becomes an investigation and how the lifecycle moves through recovery.</p><a class="sa7-text-link" href="/product-walkthrough/grafana-alert-to-slack" data-cta="integrations_grafana_walkthrough">View walkthrough <span aria-hidden="true">→</span></a></div></article>
+        <article class="sa7-evidence-card"><div class="sa7-evidence-visual sa7-walkthrough-visual" aria-hidden="true"><div><small>Receive</small><strong>Datadog</strong></div><span>→</span><div class="sa7-engine-node"><small>Normalize</small><strong>Signal Audit</strong></div><span>→</span><div><small>Deliver</small><strong>Slack</strong></div></div><div class="sa7-evidence-copy"><p class="sa7-label">Datadog walkthrough</p><h3>From monitor alert to actionable context.</h3><p>See how vendor-specific information becomes a structured signal and reaches the response workflow.</p><a class="sa7-text-link" href="/product-walkthrough/datadog-monitor-to-slack" data-cta="integrations_datadog_walkthrough">View walkthrough <span aria-hidden="true">→</span></a></div></article>
       </div>
-
-      <div class="integrations-extensibility__diagram">
-        <div class="integrations-extensibility__sources">
-          <span>Grafana</span>
-          <span>Datadog</span>
-          <span>Future source</span>
-          <span>Custom webhook</span>
-        </div>
-
-        <div class="integrations-extensibility__arrow" aria-hidden="true">
-          ↓
-        </div>
-
-        <div class="integrations-extensibility__layer">
-          <small>Shared intelligence layer</small>
-          <strong>Signal Audit</strong>
-        </div>
-
-        <div class="integrations-extensibility__arrow" aria-hidden="true">
-          ↓
-        </div>
-
-        <div class="integrations-extensibility__outputs">
-          <span>AI Analysis</span>
-          <span>Signal History</span>
-          <span>Slack Delivery</span>
-        </div>
-      </div>
-
     </div>
   </section>
 
-  <!-- END EXTENSIBILITY -->
-
-
-  <!-- FINAL CTA -->
-
-  <section class="integrations-cta">
-    <div class="integrations-cta__inner">
-
-      <p class="integrations-cta__eyebrow">
-        Connect production to operational intelligence
-      </p>
-
-      <h2>
-        Your monitoring stack already knows something changed. Signal Audit
-        helps your team understand what it means.
-      </h2>
-
-      <p>
-        Explore the available integrations or tell us about your current
-        observability and incident-response workflow.
-      </p>
-
-      <div class="integrations-cta__actions">
-        <a
-          class="integrations-button integrations-button--light"
-          data-cta="explore_grafana_integration"
-          href="/integrations/grafana"
-        >
-          Explore Grafana
-        </a>
-
-        <a
-          class="integrations-button integrations-button--outline-light"
-          data-cta="explore_datadog_integration"
-          href="/integrations/datadog"
-        >
-          Explore Datadog
-        </a>
-
-        <a
-          class="integrations-button integrations-button--outline-light"
-          href="https://www.minimalism.agency/#contact"
-          data-cta="start_conversation"
-         target="_blank" rel="noopener noreferrer">
-          Start a Conversation
-          <span class="integrations-sr-only">
-            (opens in a new tab)
-          </span>
-        </a>
-      </div>
-
+  <!-- CLOSE -->
+  <section class="sa7-section sa7-close" aria-labelledby="sa-connect-close">
+    <div class="sa7-shell sa7-close-grid">
+      <div><p class="sa7-eyebrow">Designed to extend</p><h2 id="sa-connect-close">Connect production to operational intelligence.</h2></div>
+      <div class="sa7-close-copy"><p>Starting with Grafana and Datadog, the architecture separates source-specific ingestion from the shared intelligence layer. For another source or a partner integration, let's discuss technical fit.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="https://www.minimalism.agency/#contact" target="_blank" rel="noopener noreferrer" data-cta="integrations_start_conversation">Start a conversation <span aria-hidden="true">↗</span></a><a class="sa7-button sa7-secondary" href="/partners" data-cta="integrations_explore_partners">Explore partnerships <span aria-hidden="true">→</span></a></div></div>
     </div>
   </section>
-
-  <!-- END FINAL CTA -->
-
 </main>
 
-<!-- END SIGNAL AUDIT INTEGRATIONS PAGE -->
-</main>
+<dialog id="signal-interpreter-modal" class="sa7-interpreter-dialog" aria-label="Signal Interpreter">
+  <div class="sa7-interpreter-header"><strong>Signal Interpreter</strong><button type="button" class="sa7-interpreter-close" data-si-modal-close aria-label="Close Signal Interpreter">×</button></div>
+  <iframe class="sa7-interpreter-frame" title="Signal Interpreter" data-src="/signal-interpreter?embed=1"></iframe>
+</dialog>
 
-<footer class="site-footer">
+
+
+<!-- SIGNAL INTERPRETER MODAL -->
+
+
+
+
+
+
+
+  <footer class="site-footer">
   <div class="site-footer__inner">
 
     <div class="site-footer__brand">
@@ -766,11 +250,16 @@
   </div>
 </footer>
 
-<script src="../../assets/js/site-header.js"></script>
-  <script src="/assets/js/ga4-cta-click-tracking.js"></script>
-<!-- Elfsight AI Chatbot | Signal Audit AI Chatbot -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-420e717d-b80e-4828-9c8f-0255ebc057f0" data-elfsight-app-lazy></div>
 
+
+
+
+
+
+
+
+
+<script src="/assets/js/home-commercial-v4.js"></script>
+<script src="/assets/js/ga4-cta-click-tracking.js"></script><script src="/assets/js/contact-modal-global.js" defer></script>
 </body>
 </html>

@@ -4,31 +4,34 @@
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8D3780245"></script>
   <script src="/assets/js/ga4.js"></script>
+  <!-- Google tag (gtag.js) -->
+
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <title>Engineering Case Studies | Signal Audit</title>
-  <meta name="description" content="Explore seven engineering case studies covering observability, platform migration, incident response, AI reliability, and AI governance.">
-  <link rel="canonical" href="https://signal-audit.com/case-studies">
+  <meta name="description" content="Explore the engineering investigations, product walkthroughs and controlled pilot validation behind Signal Audit operational intelligence.">
 
-  <link rel="stylesheet" href="/assets/css/site.css">
-  <link rel="stylesheet" href="/assets/css/case-studies.css">
+
+
+
+
+
+<link rel="canonical" href="https://signal-audit.com/case-studies">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4.css">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4-functional.css">
+<link rel="stylesheet" href="/assets/css/case-studies-commercial-v1.css">
   <link rel="icon" type="image/png" href="/assets/images/favicon-light-mode.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="/assets/images/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/css/contact-modal-global.css">
 </head>
 <body>
 
 <header class="site-header" data-site-header>
   <div class="site-header__inner">
     <a class="site-header__brand" href="/" aria-label="Signal Audit home">
-      <img
-        class="site-header__logo"
-        src="/assets/images/signal-audit-logo.png"
-        alt=""
-        width="512"
-        height="512"
-        aria-hidden="true"
-      >
+      <img class="site-header__logo" src="/assets/images/signal-audit-app-brand.png" alt="" width="512" height="512" aria-hidden="true">
       <span class="site-header__brand-name">Signal Audit</span>
     </a>
 
@@ -68,177 +71,31 @@
     </nav>
   </div>
 </header>
-
-<main class="cs-page">
-  <section class="cs-hero">
-    <div class="cs-container">
-      <p class="cs-eyebrow">SIGNAL AUDIT / ENGINEERING CASE STUDIES</p>
-      <h1>Real systems.<br>Real complexity.<br><span>Clearer decisions.</span></h1>
-      <p class="cs-hero__description">
-        Engineering investigations into production behavior,
-        operational risk, observability, and the signals
-        that help teams understand what matters.
-      </p>
-      <div class="cs-hero__bottom">
-        <span>07 ENGINEERING STUDIES</span>
-        <a href="#studies">Explore the studies <span aria-hidden="true">↓</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="cs-library" id="studies" aria-label="Engineering case studies">
-    <div class="cs-container">
-      
-    <article class="cs-study" id="study-01">
-      <div class="cs-study__meta">
-        <span>01 / 07</span>
-        <span>SIGNAL CLASSIFICATION / MACHINE LEARNING</span>
-      </div>
-
-      <h2>Splunk MLTK BIRCH Signal Audit</h2>
-
-      <div class="cs-study__content">
-        <p class="cs-field"><strong>Challenge.</strong> Production microservices generated substantial telemetry, logs, and alerts, leaving engineers responsible for manually interpreting system behavior and determining which signals required attention.</p><p class="cs-field"><strong>Solution.</strong> Develop a machine-learning approach that classifies operational behavior rather than treating every anomaly as equally important.</p><p class="cs-field"><strong>Implementation.</strong> A cluster-based model was built using Splunk MLTK and the BIRCH algorithm. Telemetry patterns were grouped into five categories: Noise, Baseline, Spiky Signals, Persistent Degradation, and Critical Signals.</p><p class="cs-field"><strong>Findings.</strong> Behavioral clustering provided a way to distinguish routine activity from emerging degradation and clarify engineering escalation priorities. This approach became the technical foundation for Signal Audit.</p>
-      </div>
-
-      <a
-        class="cs-study__link"
-        href="/case-studies/splunk-mltk-birch-signal-audit"
-        data-cta="case_study_01"
-      >Read Full Case Study <span aria-hidden="true">→</span></a>
-    </article>
-    
-    <article class="cs-study" id="study-02">
-      <div class="cs-study__meta">
-        <span>02 / 07</span>
-        <span>PLATFORM MIGRATION / PRODUCTION READINESS</span>
-      </div>
-
-      <h2>OCP Migration Dark Mode Testing</h2>
-
-      <div class="cs-study__content">
-        <p class="cs-field"><strong>Challenge.</strong> Migrating production workloads from PCF to OpenShift introduced potential performance, reliability, and observability risks that might not be apparent from deployment readiness alone.</p><p class="cs-field"><strong>Solution.</strong> Use dark mode testing to examine system behavior before full production cutover.</p><p class="cs-field"><strong>Implementation.</strong> Evaluate production-like traffic patterns, latency, throttling, error behavior, and observability coverage against expected system behavior.</p><p class="cs-field"><strong>Findings.</strong> Dark mode testing provided an opportunity to identify migration risks and monitoring gaps before exposing customers to the new platform.</p>
-      </div>
-
-      <a
-        class="cs-study__link"
-        href="/case-studies/ocp-migration-dark-mode-testing"
-        data-cta="case_study_02"
-      >Read Full Case Study <span aria-hidden="true">→</span></a>
-    </article>
-    
-    <article class="cs-study" id="study-03">
-      <div class="cs-study__meta">
-        <span>03 / 07</span>
-        <span>OBSERVABILITY / ALERT PRIORITIZATION</span>
-      </div>
-
-      <h2>Alert Fatigue Reduction Through Signal Classification</h2>
-
-      <div class="cs-study__content">
-        <p class="cs-field"><strong>Challenge.</strong> High alert volumes made it difficult for engineers to distinguish urgent production problems from routine operational noise.</p><p class="cs-field"><strong>Solution.</strong> Classify alerts according to their operational significance, persistence, urgency, and potential customer impact.</p><p class="cs-field"><strong>Implementation.</strong> Organize production signals into immediate, near-term, persistent, and lower-priority categories to support more appropriate escalation decisions.</p><p class="cs-field"><strong>Findings.</strong> Classification created a clearer framework for prioritizing engineering attention and reducing distraction from low-value alerts.</p>
-      </div>
-
-      <a
-        class="cs-study__link"
-        href="/case-studies/alert-fatigue-reduction-through-signal-classification"
-        data-cta="case_study_03"
-      >Read Full Case Study <span aria-hidden="true">→</span></a>
-    </article>
-    
-    <article class="cs-study" id="study-04">
-      <div class="cs-study__meta">
-        <span>04 / 07</span>
-        <span>PRODUCTION RELIABILITY / HIDDEN DEGRADATION</span>
-      </div>
-
-      <h2>Production Throttling Detection During OCP Migration</h2>
-
-      <div class="cs-study__content">
-        <p class="cs-field"><strong>Challenge.</strong> During an OpenShift migration, subtle throttling, latency changes, and retry behavior could be mistaken for temporary migration noise despite indicating emerging production risk.</p><p class="cs-field"><strong>Solution.</strong> Interpret production telemetry in context to distinguish expected migration behavior from meaningful degradation.</p><p class="cs-field"><strong>Implementation.</strong> Review throttling events, latency patterns, retries, and platform constraints to identify where engineering investigation was warranted.</p><p class="cs-field"><strong>Findings.</strong> The analysis highlighted how production pressure can emerge before a visible outage and helped focus investigation on potentially consequential system behavior.</p>
-      </div>
-
-      <a
-        class="cs-study__link"
-        href="/case-studies/production-throttling-detection-during-ocp-migration"
-        data-cta="case_study_04"
-      >Read Full Case Study <span aria-hidden="true">→</span></a>
-    </article>
-    
-    <article class="cs-study" id="study-05">
-      <div class="cs-study__meta">
-        <span>05 / 07</span>
-        <span>INCIDENT RESPONSE / OPERATIONAL OWNERSHIP</span>
-      </div>
-
-      <h2>Incident Response and Operational Ownership</h2>
-
-      <div class="cs-study__content">
-        <p class="cs-field"><strong>Challenge.</strong> During production incidents, numerous alerts, dashboards, and competing explanations made it difficult to identify responsible teams and determine the next action.</p><p class="cs-field"><strong>Solution.</strong> Interpret operational signals through an ownership and escalation framework.</p><p class="cs-field"><strong>Implementation.</strong> Review service behavior, alert context, escalation paths, and incident history to distinguish meaningful indicators from noise and identify likely areas of responsibility.</p><p class="cs-field"><strong>Findings.</strong> Connecting signals to operational ownership provided a clearer basis for investigation, escalation, and engineering decisions.</p>
-      </div>
-
-      <a
-        class="cs-study__link"
-        href="/case-studies/incident-response-and-operational-ownership"
-        data-cta="case_study_05"
-      >Read Full Case Study <span aria-hidden="true">→</span></a>
-    </article>
-    
-    <article class="cs-study" id="study-06">
-      <div class="cs-study__meta">
-        <span>06 / 07</span>
-        <span>AI RELIABILITY / SYSTEMS THINKING</span>
-      </div>
-
-      <h2>AI Fails Silently: A Systems Perspective</h2>
-
-      <div class="cs-study__content">
-        <p class="cs-field"><strong>Challenge.</strong> AI systems can continue producing responses while delivering incomplete, misleading, or unsupported information, making failures difficult to detect through traditional availability monitoring.</p><p class="cs-field"><strong>Solution.</strong> Evaluate AI reliability through operational context, supporting evidence, and verification rather than trusting model output alone.</p><p class="cs-field"><strong>Implementation.</strong> Examine missing context, false confidence, operational mismatches, and verification gaps to determine when recommendations require additional evidence or human review.</p><p class="cs-field"><strong>Findings.</strong> AI reliability requires attention to the quality and grounding of outputs, not merely whether the underlying service remains operational.</p>
-      </div>
-
-      <a
-        class="cs-study__link"
-        href="/case-studies/ai-fails-silently-a-systems-perspective"
-        data-cta="case_study_06"
-      >Read Full Case Study <span aria-hidden="true">→</span></a>
-    </article>
-    
-      <article class="cs-study" id="study-07">
-        <div class="cs-study__meta">
-          <span>07 / 07</span>
-          <span>AI GOVERNANCE / OPERATIONAL INTELLIGENCE</span>
-        </div>
-        <h2>From Authority to Actionable Intelligence</h2>
-        <div class="cs-study__content">
-          <p class="cs-field"><strong>Challenge.</strong> Governed AI activity must become clear operational and executive intelligence without compromising the underlying authorization decision.</p>
-          <p class="cs-field"><strong>Solution.</strong> Gatekeeper remains authoritative while Signal Audit provides operational interpretation and executive presentation.</p>
-          <p class="cs-field"><strong>Implementation.</strong> A controlled pilot evaluated governed-event integration, receipt durability, and presentation fidelity.</p>
-          <p class="cs-field"><strong>Findings.</strong> All 1,000 receipts were recovered after restart, and final partner review confirmed presentation fidelity across a separate four-case live checkpoint.</p>
-        </div>
-        <a class="cs-study__link" href="/case-studies/oasse-vanguard-pilot" data-cta="case_study_07">Read Full Case Study <span aria-hidden="true">→</span></a>
-      </article>
-
-    </div>
-  </section>
-
-  <section class="cs-closing">
-    <div class="cs-container">
-      <p class="cs-eyebrow">SIGNAL OVER NOISE</p>
-      <h2>What is your telemetry trying to tell you?</h2>
-      <p>
-        Explore how Signal Audit can help your engineering team
-        interpret operational signals and identify emerging risk.
-      </p>
-      <a
-        class="cs-closing__button"
-        href="https://www.minimalism.agency/#contact" target="_blank" rel="noopener noreferrer"
-        data-cta="case_studies_contact"
-      >Start a Conversation <span aria-hidden="true">→</span></a>
-    </div>
-  </section>
+<!-- SIGNAL AUDIT PAGE -->
+<main class="signal-audit-page sa7-page sa7-cases" id="main-content">
+<section class="sa7-hero" aria-labelledby="case-title"><div class="sa7-shell sa7-hero-grid"><div class="sa7-hero-copy"><p class="sa7-eyebrow">Signal Audit / Case studies</p><h1 id="case-title">Real systems.<br><span>Clearer decisions.</span></h1><p class="sa7-lead">Engineering experience, technical investigations and controlled product validation that inform how Signal Audit approaches operational intelligence.</p><p class="sa7-body">Explore the evidence behind the approach, from production reliability to governed AI activity.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="#engineering-studies" data-cta="cases_hero_studies">Explore case studies <span aria-hidden="true">→</span></a><a class="sa7-button sa7-secondary" href="#pilot" data-cta="cases_hero_pilot">View product validation <span aria-hidden="true">→</span></a></div></div><div class="sa7-hero-visual"><div class="sa7-case-window"><div class="sa7-ui-top"><span><i></i> Operational intelligence / Evidence map</span><span>Conceptual diagram</span></div><svg class="sa7-case-map" viewBox="0 0 520 365" role="img" aria-label="Three engineering domains inform a common operational intelligence layer"><defs><pattern id="case-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#67e4ec" stroke-opacity=".09" fill="none"/></pattern><linearGradient id="case-center"><stop stop-color="#1d424b"/><stop offset="1" stop-color="#12232a"/></linearGradient></defs><rect width="520" height="365" fill="url(#case-grid)"/><g stroke="#375761" fill="#131e25"><rect x="19" y="22" width="150" height="111" rx="7"/><rect x="185" y="22" width="150" height="111" rx="7"/><rect x="351" y="22" width="150" height="111" rx="7"/></g><g font-family="Arial" font-size="12" fill="#f1f5f7" text-anchor="middle"><text x="94" y="111">Classification</text><text x="260" y="111">Reliability</text><text x="426" y="111">Governance</text></g><g stroke="#67e4ec" stroke-width="1.5" fill="none"><circle cx="65" cy="56" r="3"/><circle cx="75" cy="62" r="3"/><circle cx="81" cy="48" r="3"/><circle cx="112" cy="75" r="3"/><circle cx="120" cy="59" r="3"/><ellipse cx="73" cy="56" rx="19" ry="16"/><ellipse cx="115" cy="67" rx="18" ry="16"/><path d="M207 79L224 75 240 79 256 55 269 68 287 37 310 51"/><rect x="403" y="37" width="46" height="43" rx="5"/><path d="M415 58L424 67 438 48"/><path d="M94 133V162L260 188M260 133V188M426 133V162L260 188"/><path d="M260 253V282"/></g><rect x="125" y="188" width="270" height="65" rx="7" fill="url(#case-center)" stroke="#67e4ec"/><text x="260" y="216" text-anchor="middle" font-family="Arial" font-size="19" fill="#f1f5f7" font-weight="700">Signal Audit</text><text x="260" y="234" text-anchor="middle" font-family="Arial" font-size="11" fill="#aebbc3">Interpret evidence in context</text><rect x="77" y="282" width="366" height="58" rx="5" fill="#131e25" stroke="#375761"/><g font-family="Arial" font-size="12" text-anchor="middle" fill="#aebbc3"><text x="138" y="316">What matters</text><text x="260" y="316">Why it matters</text><text x="382" y="316">Next action</text></g><path d="M199 296V326M321 296V326" stroke="#375761"/></svg><div class="sa7-ui-bottom"><span>Experience</span><span>→</span><span>Evidence</span><span>→</span><span>Intelligence</span></div></div></div></div></section>
+<section class="sa7-section sa7-commercial" id="pilot"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Product validation</p><h2>A governed-event integration, tested.</h2></div><p>A bounded pilot with OASSE evaluated Signal Audit’s ability to interpret governed activity without altering the underlying authority.</p></div><article class="sa7-pilot-layout"><div class="sa7-pilot-copy"><p class="sa7-label">OASSE × Signal Audit / Vanguard Pilot</p><h3>From authority to actionable intelligence.</h3><p>Gatekeeper retained decision authority while Signal Audit provided operational context and executive-facing interpretation.</p><a class="sa7-button sa7-primary" href="/case-studies/oasse-vanguard-pilot" data-cta="cases_oasse">Read the pilot case study <span aria-hidden="true">→</span></a></div><div class="sa7-pilot-proof"><div class="sa7-pilot-route"><div class="sa7-pilot-node"><strong>Gatekeeper</strong><span>Authoritative governance decision</span></div><b aria-hidden="true">→</b><div class="sa7-pilot-node"><strong>Signal Audit</strong><span>Independent interpretation</span></div></div><div class="sa7-pilot-stats"><div class="sa7-pilot-stat"><strong>1,000 / 1,000</strong><small>Receipts recovered after API restart</small></div><div class="sa7-pilot-stat"><strong>4 live cases</strong><small>Separate semantic panel reviewed</small></div></div><p class="sa7-pilot-note">Controlled, no-fee pilot. Results are limited to the tested scope; they do not establish production-scale performance, certification or financial return.</p></div></article></div></section>
+<section class="sa7-section sa7-evidence" id="engineering-studies"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Engineering case studies</p><h2>The experience behind the product.</h2></div><p>Six investigations and engineering perspectives on interpreting complex operational behavior. These are distinct from commercial deployments of Signal Audit.</p></div><div class="sa7-study-grid"><article class="sa7-study"><div class="sa7-study-art"><svg viewBox="0 0 300 130" aria-hidden="true"><path opacity=".15" d="M10 20H290M10 50H290M10 80H290M10 110H290M50 5V125M100 5V125M150 5V125M200 5V125M250 5V125"/><circle cx="49.7" cy="58.4" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="96.6" cy="46.0" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="77.3" cy="27.9" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="60.7" cy="53.5" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="76.5" cy="47.8" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="90.8" cy="47.4" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="41.0" cy="57.8" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="63.4" cy="33.8" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="72.3" cy="54.7" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="89.7" cy="47.9" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="67.0" cy="51.8" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="79.7" cy="36.9" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="94.7" cy="38.7" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="53.0" cy="36.9" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="72.4" cy="52.6" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="59.9" cy="31.5" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="60.6" cy="47.4" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="49.0" cy="54.6" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="77.8" cy="49.0" r="2.1" fill="#8398a6" stroke="none" opacity=".82"/><circle cx="131.4" cy="82.5" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="107.4" cy="72.5" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="152.4" cy="64.5" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="158.1" cy="77.3" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="145.8" cy="84.6" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="115.5" cy="73.4" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="169.1" cy="80.3" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="115.4" cy="62.6" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="127.7" cy="57.0" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="156.8" cy="73.6" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="104.4" cy="74.5" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="109.2" cy="71.7" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="131.7" cy="79.9" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="168.3" cy="60.0" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="110.3" cy="72.0" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="161.5" cy="81.5" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="146.9" cy="85.1" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="133.9" cy="83.4" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="154.5" cy="64.9" r="2.1" fill="#67e4ec" stroke="none" opacity=".82"/><circle cx="207.6" cy="31.9" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="197.0" cy="35.4" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="195.5" cy="34.8" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="207.2" cy="40.3" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="210.8" cy="24.5" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="215.9" cy="25.9" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="241.1" cy="34.9" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="235.8" cy="37.3" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="204.0" cy="25.8" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="242.5" cy="26.5" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="207.6" cy="30.6" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="208.1" cy="35.3" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="239.4" cy="41.5" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="212.4" cy="27.1" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="221.7" cy="21.7" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="213.6" cy="48.6" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="237.4" cy="35.2" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="213.1" cy="46.6" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="222.5" cy="50.8" r="2.1" fill="#e9b486" stroke="none" opacity=".82"/><circle cx="248.9" cy="104.4" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="204.9" cy="101.1" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="231.7" cy="104.2" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="231.0" cy="87.5" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="204.9" cy="93.4" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="215.1" cy="104.3" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="220.6" cy="99.0" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="235.7" cy="96.1" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="259.0" cy="104.8" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="220.3" cy="100.5" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="242.6" cy="95.3" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="228.3" cy="99.5" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="245.8" cy="106.1" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="228.5" cy="94.5" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="233.9" cy="88.6" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="217.3" cy="87.7" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="229.8" cy="99.1" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="260.0" cy="103.2" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><circle cx="245.0" cy="103.3" r="2.1" fill="#a1c8d1" stroke="none" opacity=".82"/><ellipse cx="62" cy="45" rx="38" ry="22" opacity=".65"/><ellipse cx="139" cy="72" rx="45" ry="20" opacity=".65"/><ellipse cx="223" cy="34" rx="31" ry="20" opacity=".65"/><ellipse cx="232" cy="99" rx="35" ry="16" opacity=".65"/></svg></div><div class="sa7-study-content"><p class="sa7-label">Signal classification / ML</p><h3>Splunk MLTK / BIRCH</h3><p>Using behavioral clustering to distinguish routine patterns from potentially significant degradation.</p><a class="sa7-button sa7-secondary" href="/case-studies/splunk-mltk-birch-signal-audit" data-cta="cases_splunk-mltk-birch-signal-audit">Read case study <span aria-hidden="true">→</span></a></div></article><article class="sa7-study"><div class="sa7-study-art"><svg viewBox="0 0 300 130" aria-hidden="true"><path opacity=".15" d="M10 20H290M10 50H290M10 80H290M10 110H290M50 5V125M100 5V125M150 5V125M200 5V125M250 5V125"/><rect x="25" y="22" width="86" height="81" rx="5"/><rect x="189" y="22" width="86" height="81" rx="5"/><path d="M37 43H99M37 61H99M37 80H99M201 43H263M201 61H263M201 80H263M111 42H149L189 62M111 82H149L189 62M177 56L189 62 177 68"/></svg></div><div class="sa7-study-content"><p class="sa7-label">Platform migration</p><h3>OCP migration dark mode testing</h3><p>Evaluating reliability, performance and monitoring coverage in advance of cutover.</p><a class="sa7-button sa7-secondary" href="/case-studies/ocp-migration-dark-mode-testing" data-cta="cases_ocp-migration-dark-mode-testing">Read case study <span aria-hidden="true">→</span></a></div></article><article class="sa7-study"><div class="sa7-study-art"><svg viewBox="0 0 300 130" aria-hidden="true"><path opacity=".15" d="M10 20H290M10 50H290M10 80H290M10 110H290M50 5V125M100 5V125M150 5V125M200 5V125M250 5V125"/><path d="M12 30H65L101 59H147M12 63H147M12 98H65L101 65M147 19V108M147 37H210L236 22H288M147 63H288M147 87H210L236 104H288"/><rect x="133" y="45" width="29" height="36" rx="4" fill="#152d36"/><circle cx="288" cy="22" r="4"/><circle cx="288" cy="63" r="4"/><circle cx="288" cy="104" r="4"/></svg></div><div class="sa7-study-content"><p class="sa7-label">Alert prioritization</p><h3>Alert fatigue reduction through signal classification</h3><p>Using operational significance and persistence to focus engineering attention.</p><a class="sa7-button sa7-secondary" href="/case-studies/alert-fatigue-reduction-through-signal-classification" data-cta="cases_alert-fatigue-reduction-through-signal-classification">Read case study <span aria-hidden="true">→</span></a></div></article><article class="sa7-study"><div class="sa7-study-art"><svg viewBox="0 0 300 130" aria-hidden="true"><path opacity=".15" d="M10 20H290M10 50H290M10 80H290M10 110H290M50 5V125M100 5V125M150 5V125M200 5V125M250 5V125"/><path d="M10 60H290" stroke-dasharray="5 5" opacity=".6"/><path d="M10 99L29 95 48 100 67 86 86 91 105 78 124 84 143 61 162 67 181 39 200 52 219 24 238 41 257 19 290 29" stroke-width="2"/><path d="M10 111L48 108 86 107 124 105 162 91 200 87 238 70 290 64" stroke="#e9b486" opacity=".85"/></svg></div><div class="sa7-study-content"><p class="sa7-label">Production reliability</p><h3>Production throttling detection during OCP migration</h3><p>Investigating subtle performance pressure during a platform migration.</p><a class="sa7-button sa7-secondary" href="/case-studies/production-throttling-detection-during-ocp-migration" data-cta="cases_production-throttling-detection-during-ocp-migration">Read case study <span aria-hidden="true">→</span></a></div></article><article class="sa7-study"><div class="sa7-study-art"><svg viewBox="0 0 300 130" aria-hidden="true"><path opacity=".15" d="M10 20H290M10 50H290M10 80H290M10 110H290M50 5V125M100 5V125M150 5V125M200 5V125M250 5V125"/><circle cx="150" cy="62" r="19"/><circle cx="45" cy="28" r="11"/><circle cx="45" cy="98" r="11"/><circle cx="255" cy="28" r="11"/><circle cx="255" cy="98" r="11"/><path d="M56 28H97L132 56M56 98H97L132 68M168 56L203 28H244M168 68L203 98H244"/><path d="M141 62L148 69 159 55"/></svg></div><div class="sa7-study-content"><p class="sa7-label">Incident management</p><h3>Incident response and operational ownership</h3><p>Connecting signal context to responsibility, escalation and investigation.</p><a class="sa7-button sa7-secondary" href="/case-studies/incident-response-and-operational-ownership" data-cta="cases_incident-response-and-operational-ownership">Read case study <span aria-hidden="true">→</span></a></div></article><article class="sa7-study"><div class="sa7-study-art"><svg viewBox="0 0 300 130" aria-hidden="true"><path opacity=".15" d="M10 20H290M10 50H290M10 80H290M10 110H290M50 5V125M100 5V125M150 5V125M200 5V125M250 5V125"/><rect x="16" y="20" width="106" height="90" rx="6"/><path d="M28 37H105M28 54H90M28 72H101M28 90H78M122 64H178"/><rect x="178" y="20" width="106" height="90" rx="6"/><path d="M199 48L208 57 224 39M199 81L208 90 224 72M232 48H271M232 81H271"/></svg></div><div class="sa7-study-content"><p class="sa7-label">AI reliability</p><h3>AI fails silently: a systems perspective</h3><p>Looking beyond service availability to the quality and grounding of AI output.</p><a class="sa7-button sa7-secondary" href="/case-studies/ai-fails-silently-a-systems-perspective" data-cta="cases_ai-fails-silently-a-systems-perspective">Read case study <span aria-hidden="true">→</span></a></div></article></div></div></section>
+<section class="sa7-section sa7-integrations" id="product-demonstrations"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Product demonstrations</p><h2>See the workflow in action.</h2></div><p>Separate from the engineering studies, these walkthroughs show how the product handles example alerts.</p></div><div class="sa7-demo-grid"><article class="sa7-evidence-card"><div class="sa7-evidence-visual sa7-walkthrough-visual" aria-hidden="true"><div><small>Detection</small><strong>Grafana</strong></div><span>→</span><div class="sa7-engine-node"><small>Interpretation</small><strong>Signal Audit</strong></div><span>→</span><div><small>Delivery</small><strong>Slack</strong></div></div><div class="sa7-evidence-copy"><p class="sa7-label">Product walkthrough 001</p><h3>Grafana to Slack.</h3><p>Follow illustrative production telemetry from detection through interpretation and delivery.</p><a class="sa7-button sa7-secondary" href="/product-walkthrough/grafana-alert-to-slack" data-cta="cases_demo_grafana">View walkthrough <span aria-hidden="true">→</span></a></div></article><article class="sa7-evidence-card"><div class="sa7-evidence-visual sa7-walkthrough-visual" aria-hidden="true"><div><small>Detection</small><strong>Datadog</strong></div><span>→</span><div class="sa7-engine-node"><small>Interpretation</small><strong>Signal Audit</strong></div><span>→</span><div><small>Delivery</small><strong>Slack</strong></div></div><div class="sa7-evidence-copy"><p class="sa7-label">Product walkthrough 002</p><h3>Datadog to Slack.</h3><p>Follow illustrative production telemetry from detection through interpretation and delivery.</p><a class="sa7-button sa7-secondary" href="/product-walkthrough/datadog-monitor-to-slack" data-cta="cases_demo_datadog">View walkthrough <span aria-hidden="true">→</span></a></div></article></div></div></section>
+<section class="sa7-section sa7-close" aria-labelledby="cases-close"><div class="sa7-shell sa7-close-grid"><div><p class="sa7-eyebrow">Signal over noise</p><h2 id="cases-close">Understand what your telemetry is telling you.</h2></div><div class="sa7-close-copy"><p>Explore the product and choose the plan that fits the way your team works.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="/pricing" data-cta="cases_close_pricing">View pricing <span aria-hidden="true">→</span></a><a class="sa7-button sa7-secondary" href="/signal-interpreter" data-cta="cases_close_experience" data-si-modal-open>Experience Signal Audit <span aria-hidden="true">→</span></a></div></div></div></section>
 </main>
 
-<footer class="site-footer">
+<dialog id="signal-interpreter-modal" class="sa7-interpreter-dialog" aria-label="Signal Interpreter">
+  <div class="sa7-interpreter-header"><strong>Signal Interpreter</strong><button type="button" class="sa7-interpreter-close" data-si-modal-close aria-label="Close Signal Interpreter">×</button></div>
+  <iframe class="sa7-interpreter-frame" title="Signal Interpreter" data-src="/signal-interpreter?embed=1"></iframe>
+</dialog>
+
+
+
+<!-- SIGNAL INTERPRETER MODAL -->
+
+
+
+
+
+
+
+  <footer class="site-footer">
   <div class="site-footer__inner">
 
     <div class="site-footer__brand">
@@ -316,11 +173,16 @@
   </div>
 </footer>
 
-<script src="/assets/js/site-header.js"></script>
-<script src="/assets/js/ga4-cta-click-tracking.js"></script>
-<!-- Elfsight AI Chatbot | Signal Audit AI Chatbot -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-420e717d-b80e-4828-9c8f-0255ebc057f0" data-elfsight-app-lazy></div>
 
+
+
+
+
+
+
+
+
+<script src="/assets/js/home-commercial-v4.js"></script>
+<script src="/assets/js/ga4-cta-click-tracking.js"></script><script src="/assets/js/contact-modal-global.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,38 @@
+/* Inside a Signal Audit. Uses the approved homepage V4 design system. */
+.sa7-inside .sa7-signal-window{border:1px solid #42636b;background:#0d141a;border-radius:10px;overflow:hidden;box-shadow:0 20px 65px #0008;transform:perspective(1600px) rotateY(-3deg)}
+.sa7-inside .sa7-signal-plot{padding:clamp(12px,2vw,22px);display:grid;gap:13px}
+.sa7-inside .sa7-signal-plot svg{width:100%;height:auto;display:block;overflow:visible}
+.sa7-inside .sa7-signal-find{border:1px solid #40747b;background:linear-gradient(135deg,#19343d,#131e25);border-radius:6px;padding:clamp(15px,2vw,24px);display:grid;gap:8px}
+.sa7-inside .sa7-signal-find strong{font-size:clamp(1.2rem,2.4vw,1.9rem);letter-spacing:-.035em;color:var(--sa7-accent)}
+.sa7-inside .sa7-signal-find p:not(.sa7-label){color:var(--sa7-muted);font-size:.88rem}
+.sa7-inside .sa7-pattern-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border:1px solid var(--sa7-line);border-radius:8px;overflow:hidden;background:var(--sa7-panel)}
+.sa7-inside .sa7-pattern{padding:clamp(15px,2vw,26px);display:flex;flex-direction:column;gap:11px;min-width:0;border-right:1px solid var(--sa7-line)}
+.sa7-inside .sa7-pattern:last-child{border-right:0}
+.sa7-inside .sa7-pattern h3{font-size:clamp(1.03rem,1.65vw,1.45rem);overflow-wrap:break-word}
+.sa7-inside .sa7-pattern p{font-size:.85rem}
+.sa7-inside .sa7-pattern svg{width:100%;height:auto;display:block;background:#0d141a;border-radius:5px;border:1px solid var(--sa7-line)}
+.sa7-inside .sa7-pattern svg path.trace{fill:none;stroke:#67e4ec;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.sa7-inside .sa7-pattern:nth-child(1) svg path.trace{stroke:#83949e}
+.sa7-inside .sa7-pattern:nth-child(5) svg path.trace{stroke:#edb187}
+.sa7-inside .sa7-pattern-note{margin-top:13px;font-size:.78rem}
+.sa7-inside .sa7-breakdown{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(14px,2.3vw,30px)}
+.sa7-inside .sa7-breakdown>article{display:flex;flex-direction:column;gap:16px;padding:clamp(22px,3vw,36px);border:1px solid var(--sa7-line);background:var(--sa7-panel);border-radius:8px;min-width:0}
+.sa7-inside .sa7-breakdown>article:last-child{background:linear-gradient(135deg,#15242a,#12171d);border-color:#40747b}
+.sa7-inside .sa7-breakdown dl{margin:0;border:1px solid var(--sa7-line);border-radius:5px;background:#0d141a;padding:5px 17px}
+.sa7-inside .sa7-breakdown dl div{padding:12px 0;border-bottom:1px solid var(--sa7-line)}
+.sa7-inside .sa7-breakdown dl div:last-child{border:0}
+.sa7-inside .sa7-breakdown dt{font-size:.75rem;color:var(--sa7-muted);margin-bottom:4px}
+.sa7-inside .sa7-breakdown dd{margin:0;font-size:.91rem;color:var(--sa7-text);line-height:1.45}
+.sa7-inside .sa7-breakdown .sa7-example-result dd:first-letter{text-transform:uppercase}
+.sa7-inside .sa7-breakdown .sa7-example-result div:first-child dd{color:var(--sa7-accent);font-weight:700}
+.sa7-inside .sa7-breakdown article>p:not(.sa7-label){font-size:.91rem}
+.sa7-inside .sa7-evidence-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.sa7-inside .sa7-case-card{display:flex;flex-direction:column;gap:12px;background:var(--sa7-panel);border:1px solid var(--sa7-line);border-radius:8px;padding:clamp(20px,2.6vw,34px);min-width:0}
+.sa7-inside .sa7-case-card h3{font-size:clamp(1.12rem,1.7vw,1.5rem)}
+.sa7-inside .sa7-case-card p:not(.sa7-label){font-size:.88rem;margin-bottom:5px}
+.sa7-inside .sa7-case-card .sa7-button{align-self:flex-start;margin-top:auto}
+.sa7-inside .sa7-walk-link{margin-top:24px;display:flex;gap:18px;flex-wrap:wrap;align-items:center;justify-content:space-between;border:1px solid #40747b;background:linear-gradient(135deg,#15242a,#12171d);padding:clamp(18px,2.5vw,28px);border-radius:8px}
+.sa7-inside .sa7-walk-link h3{font-size:1.3rem;margin:7px 0}
+.sa7-inside .sa7-walk-link .sa7-actions{margin:0}
+@media(max-width:960px){.sa7-inside .sa7-pattern-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.sa7-inside .sa7-pattern:nth-child(3){border-right:0}.sa7-inside .sa7-pattern:nth-child(-n+3){border-bottom:1px solid var(--sa7-line)}.sa7-inside .sa7-evidence-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.sa7-inside .sa7-signal-window{transform:none}.sa7-inside .sa7-pattern-grid,.sa7-inside .sa7-evidence-grid,.sa7-inside .sa7-breakdown{grid-template-columns:1fr}.sa7-inside .sa7-pattern,.sa7-inside .sa7-pattern:nth-child(3){border-right:0;border-bottom:1px solid var(--sa7-line)}.sa7-inside .sa7-pattern:last-child{border-bottom:0}.sa7-inside .sa7-pattern svg{max-height:110px}.sa7-inside .sa7-walk-link .sa7-actions{width:100%}}

@@ -117,87 +117,112 @@
   outline-offset: 4px;
 }
 
-/* Mobile */
+/* Mobile — shared off-canvas navigation */
+.site-header__backdrop { display: none; }
 
 @media (max-width: 860px) {
   .site-header__inner {
     width: min(100% - 32px, 1440px);
     min-height: 76px;
-    flex-wrap: wrap;
+    gap: 12px;
+    flex-wrap: nowrap;
   }
-
-  .site-header__logo {
-    width: 55px;
-    height: 55px;
-  }
-
+  .site-header__logo { width: 55px; height: 55px; }
   .site-header__menu-toggle {
     display: inline-flex;
+    position: relative;
+    z-index: 3;
+    flex: 0 0 44px;
     width: 44px;
     height: 44px;
     padding: 0;
     align-items: center;
     justify-content: center;
-    border: 1px solid rgba(17, 17, 17, 0.14);
-    border-radius: 999px;
-    background: #ffffff;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
     color: #111111;
     cursor: pointer;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
   }
-
-  .site-header__menu-icon,
-  .site-header__menu-icon::before,
-  .site-header__menu-icon::after {
-    display: block;
-    width: 18px;
-    height: 2px;
-    background: currentColor;
-  }
-
   .site-header__menu-icon {
     position: relative;
+    display: block;
+    width: 26px;
+    height: 2px;
+    background: linear-gradient(to left, currentColor 65%, transparent 65%);
   }
-
   .site-header__menu-icon::before,
   .site-header__menu-icon::after {
     position: absolute;
-    left: 0;
-    content: "";
-  }
-
-  .site-header__menu-icon::before {
-    top: -6px;
-  }
-
-  .site-header__menu-icon::after {
-    top: 6px;
-  }
-
-  .site-header__nav {
-    display: none;
+    right: 0;
     width: 100%;
-    padding: 8px 0 24px;
+    height: 2px;
+    background: currentColor;
+    content: "";
+    transition: transform 220ms ease;
+  }
+  .site-header__menu-icon::before { transform: translateY(-7px); }
+  .site-header__menu-icon::after { transform: translateY(7px); }
+  .site-header__menu-toggle[aria-expanded="true"] {
+    position: fixed;
+    top: max(16px, env(safe-area-inset-top));
+    right: max(16px, env(safe-area-inset-right));
+  }
+  .site-header__menu-toggle[aria-expanded="true"] .site-header__menu-icon { background: none; }
+  .site-header__menu-toggle[aria-expanded="true"] .site-header__menu-icon::before { transform: rotate(45deg); }
+  .site-header__menu-toggle[aria-expanded="true"] .site-header__menu-icon::after { transform: rotate(-45deg); }
+  .site-header__backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 1;
+    background: rgba(0, 0, 0, .45);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 240ms ease, visibility 240ms;
+  }
+  .site-header.is-menu-open .site-header__backdrop { opacity: 1; visibility: visible; }
+  .site-header__nav {
+    display: flex;
+    position: fixed;
+    inset: 0 0 0 auto;
+    z-index: 2;
+    box-sizing: border-box;
+    width: min(88vw, 400px);
+    height: 100vh;
+    height: 100dvh;
+    padding: max(88px, calc(env(safe-area-inset-top) + 72px)) max(24px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) 24px;
     flex-direction: column;
     align-items: stretch;
+    justify-content: flex-start;
     gap: 0;
+    background: #fff;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    transform: translateX(100%);
+    visibility: hidden;
+    transition: transform 280ms ease, visibility 280ms;
   }
-
-  .site-header__nav.is-open {
-    display: flex;
+  .site-header__nav.is-open { transform: translateX(0); visibility: visible; }
+  .site-header__nav > a:not(.site-header__cta) {
+    padding: 18px 0;
+    border-bottom: 1px solid rgba(17, 17, 17, .08);
   }
-
-  .site-header__nav > a {
-    padding: 16px 0;
-    border-bottom: 1px solid rgba(17, 17, 17, 0.08);
-  }
-
   .site-header__cta {
+    box-sizing: border-box;
     width: 100% !important;
     max-width: none !important;
     min-height: 54px;
     padding: 0 !important;
     margin-top: 20px;
   }
+  html.sa-nav-locked, html.sa-nav-locked body { overflow: hidden; }
+}
+@media (max-width: 860px) and (prefers-reduced-motion: reduce) {
+  .site-header__nav, .site-header__backdrop,
+  .site-header__menu-icon::before, .site-header__menu-icon::after { transition: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -449,4 +474,19 @@ p {
 h1[class],
 h2[class] {
   letter-spacing: .02em !important;
+}
+
+/* Canonical Signal Audit application brand mark */
+.site-header .site-header__brand .site-header__logo {
+    display: block;
+    width: 33px;
+    height: 33px;
+    min-width: 33px;
+    max-width: none;
+    flex: 0 0 33px;
+    object-fit: contain;
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    background: transparent;
 }

@@ -1,32 +1,37 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q8D3780245"></script>
   <script src="/assets/js/ga4.js"></script>
+  <!-- Google tag (gtag.js) -->
+
+
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Datadog Monitor to Slack | Product Workflow 002</title>
-  <meta name="description" content="See how Signal Audit receives a Datadog monitor alert, analyzes operational significance, preserves signal history, and delivers guidance into Slack.">
-  <link rel="canonical" href="https://signal-audit.com/product-walkthrough/datadog-monitor-to-slack">
 
-  <link rel="stylesheet" href="../../assets/css/site.css">
-  <link rel="stylesheet" href="../../assets/css/datadog-monitor-to-slack.css">
+  <title>Datadog to Slack | Signal Audit Product Walkthrough 002</title>
+  <meta name="description" content="Follow a Datadog monitor event from production detection through Signal Audit interpretation, lifecycle tracking and Slack delivery.">
+
+
+
+
+
+
+<link rel="canonical" href="https://signal-audit.com/product-walkthrough/datadog-monitor-to-slack">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4.css">
+<link rel="stylesheet" href="/assets/css/home-commercial-v4-functional.css">
+<link rel="stylesheet" href="/assets/css/walkthrough-commercial-v1.css">
   <link rel="icon" type="image/png" href="/assets/images/favicon-light-mode.png" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/png" href="/assets/images/favicon-dark-mode.png" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/css/contact-modal-global.css">
 </head>
 <body>
+
 <header class="site-header" data-site-header>
   <div class="site-header__inner">
     <a class="site-header__brand" href="/" aria-label="Signal Audit home">
-      <img
-        class="site-header__logo"
-        src="/assets/images/signal-audit-logo.png"
-        alt=""
-        width="512"
-        height="512"
-        aria-hidden="true"
-      >
+      <img class="site-header__logo" src="/assets/images/signal-audit-app-brand.png" alt="" width="512" height="512" aria-hidden="true">
       <span class="site-header__brand-name">Signal Audit</span>
     </a>
 
@@ -66,495 +71,32 @@
     </nav>
   </div>
 </header>
-
-<main>
-<!-- ======================================================
-     PRODUCT WORKFLOW 002
-======================================================= -->
-
-<main class="pw002-page">
-
-  <header class="pw002-hero">
-
-    <div class="pw002-container">
-
-      <p class="pw002-kicker">
-        Product Workflow 002 / Automated Signal Intake
-      </p>
-
-      <h1>
-        From Datadog Monitor Alert to Operational Decision in Slack
-      </h1>
-
-      <p class="pw002-subhead">
-        How Signal Audit receives a Datadog monitor event, normalizes its
-        telemetry context, interprets operational significance, preserves the
-        signal lifecycle, and delivers decision-ready guidance into Slack.
-      </p>
-
-      <div class="pw002-actions">
-
-        <a
-          class="pw002-button pw002-button--primary"
-          href="/integrations/datadog"
-        >
-          Explore Datadog Integration
-        </a>
-
-        <a
-          class="pw002-button pw002-button--secondary"
-          href="/integrations"
-        >
-          View all integrations
-        </a>
-
-      </div>
-
-      <div class="pw002-meta">
-
-        <div>
-          <strong>Signal Source</strong>
-          <span>Datadog monitor webhook</span>
-        </div>
-
-        <div>
-          <strong>Interpretation Layer</strong>
-          <span>Signal Audit</span>
-        </div>
-
-        <div>
-          <strong>Delivery Workflow</strong>
-          <span>Slack</span>
-        </div>
-
-      </div>
-
-    </div>
-
-  </header>
-
-  <section class="pw002-section">
-    <div class="pw002-container pw002-copy">
-
-      <p class="pw002-eyebrow">Overview</p>
-
-      <h2>
-        Detection creates awareness. Interpretation creates understanding.
-      </h2>
-
-      <p>
-        Datadog monitors notify teams when service behavior crosses a defined
-        threshold. They can identify elevated error rates, latency, failed
-        requests, dependency problems, or resource pressure.
-      </p>
-
-      <p>
-        Product Workflow 002 demonstrates how Signal Audit extends that
-        workflow. A Datadog monitor event enters Signal Audit automatically,
-        becomes a normalized production signal, is evaluated for operational
-        meaning, recorded through its lifecycle, and delivered into Slack with
-        clearer guidance for the responding team.
-      </p>
-
-    </div>
-  </section>
-
-  <section
-    class="pw002-flow"
-    aria-label="Datadog to Signal Audit to Slack product workflow"
-  >
-    <div class="pw002-container">
-
-      <div class="pw002-flow__lane">
-
-        <article class="pw002-flow__node">
-          <span>Detection</span>
-          <strong>Datadog Monitor</strong>
-
-          <ul>
-            <li>HTTP error-rate increase</li>
-            <li>Retry amplification</li>
-            <li>Latency movement</li>
-            <li>Service context</li>
-          </ul>
-        </article>
-
-        <div class="pw002-flow__arrow">→</div>
-
-        <article class="pw002-flow__node pw002-flow__node--dark">
-          <span>Interpretation</span>
-          <strong>Signal Audit</strong>
-
-          <ul>
-            <li>Validate connection</li>
-            <li>Normalize payload</li>
-            <li>Evaluate impact</li>
-            <li>Recommend action</li>
-          </ul>
-        </article>
-
-        <div class="pw002-flow__arrow">→</div>
-
-        <article class="pw002-flow__node">
-          <span>Operational Guidance</span>
-          <strong>Persistent degradation</strong>
-
-          <ul>
-            <li>Risk classification</li>
-            <li>What matters</li>
-            <li>What to ignore</li>
-            <li>Next action</li>
-          </ul>
-        </article>
-
-        <div class="pw002-flow__arrow">→</div>
-
-        <article class="pw002-flow__node">
-          <span>Delivery</span>
-          <strong>Decision-ready context in Slack</strong>
-
-          <ul>
-            <li>Parent alert</li>
-            <li>Threaded analysis</li>
-            <li>Delivery tracking</li>
-            <li>Recovery update</li>
-          </ul>
-        </article>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section class="pw002-section">
-    <div class="pw002-container pw002-copy">
-
-      <p class="pw002-eyebrow">The Observability Gap</p>
-
-      <h2>
-        A monitor alert does not answer the operational question.
-      </h2>
-
-      <p>
-        Datadog can show that error rates crossed a threshold. It can surface
-        affected services, tags, hosts, and surrounding telemetry.
-      </p>
-
-      <p>
-        The interpretation burden still falls on engineers. Someone must decide
-        whether the alert is isolated noise, a dependency failure, a developing
-        degradation pattern, or an incident requiring immediate action.
-      </p>
-
-    </div>
-  </section>
-
-  <aside class="pw002-callout">
-    <div class="pw002-container">
-      <p>
-        Datadog identifies the production condition. Signal Audit explains its
-        operational significance.
-      </p>
-    </div>
-  </aside>
-
-  <section class="pw002-section pw002-section--muted">
-    <div class="pw002-container">
-
-      <header class="pw002-section-header">
-        <p class="pw002-eyebrow">
-          The Automated Workflow
-        </p>
-
-        <h2>
-          A repeatable pipeline from detection to decision.
-        </h2>
-      </header>
-
-      <div class="pw002-steps">
-
-        <article class="pw002-step">
-          <span>01</span>
-          <h3>Receive</h3>
-          <p>
-            Datadog sends the monitor event through a secure, connection-specific
-            webhook.
-          </p>
-        </article>
-
-        <article class="pw002-step">
-          <span>02</span>
-          <h3>Validate</h3>
-          <p>
-            Signal Audit verifies authentication, connection identity, payload
-            structure, and integration type.
-          </p>
-        </article>
-
-        <article class="pw002-step">
-          <span>03</span>
-          <h3>Normalize</h3>
-          <p>
-            Datadog-specific fields become a consistent internal signal model.
-          </p>
-        </article>
-
-        <article class="pw002-step">
-          <span>04</span>
-          <h3>Analyze</h3>
-          <p>
-            AI evaluates urgency, likely impact, operational context, and the
-            recommended next action.
-          </p>
-        </article>
-
-        <article class="pw002-step">
-          <span>05</span>
-          <h3>Deliver</h3>
-          <p>
-            The alert and its interpretation are posted into Slack as a parent
-            message and threaded analysis.
-          </p>
-        </article>
-
-        <article class="pw002-step">
-          <span>06</span>
-          <h3>Recover</h3>
-          <p>
-            A Datadog recovery event updates the original signal lifecycle.
-          </p>
-        </article>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section class="pw002-analysis">
-    <div class="pw002-container pw002-analysis__inner">
-
-      <div class="pw002-analysis__copy">
-
-        <p class="pw002-eyebrow pw002-eyebrow--light">
-          Signal Audit Analysis
-        </p>
-
-        <h2>
-          The alert becomes an operational interpretation.
-        </h2>
-
-        <p>
-          Signal Audit analyzes the event using Datadog-specific context while
-          producing a consistent decision format for the responding team.
-        </p>
-
-      </div>
-
-      <div class="pw002-analysis__panel">
-
-        <div class="pw002-analysis__panel-header">
-          <span></span>
-          <strong>Signal Audit Complete</strong>
-          <small>Datadog</small>
-        </div>
-
-        <div>
-          <small>Classification</small>
-          <strong>Persistent Degradation</strong>
-        </div>
-
-        <div>
-          <small>What Matters</small>
-          <strong>
-            Error rate, retry volume, and downstream latency increased during
-            the same operational window.
-          </strong>
-        </div>
-
-        <div>
-          <small>What To Ignore</small>
-          <strong>
-            Short-lived host-level fluctuations that do not align with the
-            affected service behavior.
-          </strong>
-        </div>
-
-        <div class="pw002-analysis__action">
-          <small>Recommended Action</small>
-          <strong>
-            Review the recent deployment, retry behavior, timeout policy, and
-            downstream dependency health.
-          </strong>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section class="pw002-section">
-    <div class="pw002-container">
-
-      <header class="pw002-section-header">
-        <p class="pw002-eyebrow">
-          Slack Delivery
-        </p>
-
-        <h2>
-          Guidance reaches the team already responding.
-        </h2>
-      </header>
-
-      <div class="pw002-slack">
-
-        <div class="pw002-slack__header">
-          <span></span>
-          <strong>#signal-audit</strong>
-          <small>Production Intelligence</small>
-        </div>
-
-        <div class="pw002-slack__parent">
-          <strong>Datadog monitor alert</strong>
-
-          <p>
-            Elevated HTTP error rate detected in payments-api.
-          </p>
-        </div>
-
-        <div class="pw002-slack__thread">
-          <small>1 reply</small>
-
-          <strong>Signal Audit Complete</strong>
-
-          <p>
-            Persistent degradation detected. Review the latest deployment,
-            retry behavior, timeout configuration, and downstream health.
-          </p>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section class="pw002-history">
-    <div class="pw002-container">
-
-      <header class="pw002-section-header">
-        <p class="pw002-eyebrow">
-          Persistent Signal History
-        </p>
-
-        <h2>
-          The recovery remains connected to the original alert.
-        </h2>
-      </header>
-
-      <div class="pw002-history__track">
-
-        <article>
-          <span>01</span>
-          <strong>Received</strong>
-          <p>Datadog alert recorded.</p>
-        </article>
-
-        <div>→</div>
-
-        <article>
-          <span>02</span>
-          <strong>Analyzed</strong>
-          <p>Operational meaning established.</p>
-        </article>
-
-        <div>→</div>
-
-        <article>
-          <span>03</span>
-          <strong>Delivered</strong>
-          <p>Guidance posted into Slack.</p>
-        </article>
-
-        <div>→</div>
-
-        <article>
-          <span>04</span>
-          <strong>Resolved</strong>
-          <p>Recovery linked to the original signal.</p>
-        </article>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section class="pw002-proof">
-    <div class="pw002-container">
-
-      <p class="pw002-eyebrow pw002-eyebrow--light">
-        What Product Workflow 002 Proves
-      </p>
-
-      <h2>
-        Signal Audit is not tied to one observability vendor.
-      </h2>
-
-      <p>
-        Product Workflow 001 demonstrated the architecture with Grafana.
-        Product Workflow 002 demonstrates that the same intelligence, history,
-        and delivery layers work with Datadog.
-      </p>
-
-      <div class="pw002-proof__comparison">
-
-        <div>
-          <small>Product Workflow 001</small>
-          <strong>Grafana → Signal Audit → Slack</strong>
-        </div>
-
-        <div>
-          <small>Product Workflow 002</small>
-          <strong>Datadog → Signal Audit → Slack</strong>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section class="pw002-cta">
-    <div class="pw002-container">
-
-      <p class="pw002-eyebrow">
-        Datadog + Signal Audit
-      </p>
-
-      <h2>
-        Move from monitor alert to operational understanding.
-      </h2>
-
-      <div class="pw002-actions">
-        <a
-          class="pw002-button pw002-button--primary"
-          href="/integrations/datadog"
-        >
-          Explore Datadog Integration
-        </a>
-
-        <a
-          class="pw002-button pw002-button--secondary"
-          href="https://www.minimalism.agency/#contact"
-         target="_blank" rel="noopener noreferrer">
-          Start a Conversation
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-</main>
+<!-- SIGNAL AUDIT PAGE -->
+<main class="signal-audit-page sa7-page sa7-walk" id="main-content">
+<section class="sa7-hero" aria-labelledby="walk-title"><div class="sa7-shell sa7-hero-grid"><div class="sa7-hero-copy"><p class="sa7-eyebrow">Product walkthrough 002 / Datadog</p><h1 id="walk-title">From monitor alert.<br><span>To decision.</span></h1><p class="sa7-lead">Follow a Datadog monitor event from production detection through Signal Audit interpretation, lifecycle tracking and Slack delivery.</p><p class="sa7-body">One demonstration signal, followed end to end. See how detection becomes guidance the responding team can use.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="#workflow" data-cta="datadog_walkthrough_workflow">Follow the workflow <span aria-hidden="true">→</span></a><a class="sa7-button sa7-secondary" href="/integrations/datadog" data-cta="datadog_walkthrough_integration">Explore Datadog integration <span aria-hidden="true">→</span></a></div></div><div class="sa7-hero-visual"><div class="sa7-demo-window"><div class="sa7-detail-top"><span><i></i> Signal Audit / Workflow 002</span><span>Illustrative example</span></div><div class="sa7-demo-grid"><div class="sa7-demo-card"><div class="sa7-demo-header"><h3>Datadog · Monitor event</h3><p class="sa7-label">Alert active</p></div><p class="sa7-demo-meta">payments-api / production / Elevated HTTP error rate</p><svg class="sa7-demo-chart" viewBox="0 0 420 100" preserveAspectRatio="none" role="img" aria-label="Illustrative rising telemetry trace, not measured data"><path d="M0 25H420M0 50H420M0 75H420M70 0V100M140 0V100M210 0V100M280 0V100M350 0V100" stroke="#273840" fill="none"/><path d="M0 52H420" stroke="#f2b67d" stroke-dasharray="4 5" fill="none" opacity=".8"/><path d="M0 81L20 78 40 84 62 73 84 77 100 79 120 67 140 72 160 62 180 65 200 40 220 48 240 28 260 37 280 19 300 35 320 17 340 28 360 14 380 23 400 13 420 24" stroke="#67e4ec" stroke-width="2" fill="none" vector-effect="non-scaling-stroke"/><path d="M0 95L20 93 40 92 62 95 84 90 100 89 120 86 140 90 160 84 180 78 200 75 220 65 240 73 260 52 280 60 300 44 320 48 340 37 360 46 380 35 400 45 420 31" stroke="#91b4c6" stroke-width="1.3" fill="none" vector-effect="non-scaling-stroke" opacity=".65"/></svg></div><div class="sa7-demo-card sa7-demo-result"><p class="sa7-label">Signal Audit interpretation</p><h3>Persistent degradation</h3><p>The changes in errors, retry activity and dependency latency align within one operational window.</p></div><div class="sa7-demo-route"><span>Datadog</span><b>→</b><span>Signal Audit</span><b>→</b><span>Slack</span></div></div><div class="sa7-detail-bottom"><span>Detect</span><span>→</span><span>Interpret</span><span>→</span><span>Deliver</span></div></div></div></div></section>
+<section class="sa7-section sa7-workflow" id="workflow"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Automated workflow</p><h2>From detection to understanding.</h2></div><p>The monitoring platform detects a change. Signal Audit adds a consistent interpretation and delivery workflow.</p></div><div class="sa7-walk-steps"><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M8 55L24 49 38 54 55 32 65 43 81 15 96 28"/><path opacity=".25" d="M8 65H96M8 35H96M8 5H96"/></svg></div><p class="sa7-label">01 / Receive</p><h3>Receive the signal.</h3><p>Datadog sends the event to the configured connection-specific webhook.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M9 15H35L49 35H76M9 35H49M9 55H35L49 35"/><rect x="76" y="24" width="20" height="22" rx="3"/></svg></div><p class="sa7-label">02 / Validate</p><h3>Validate the signal.</h3><p>Check the connection identity and incoming event before accepting the signal.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M10 12H94M10 35H94M10 58H94"/><rect x="22" y="5" width="28" height="14" rx="2"/><rect x="54" y="28" width="22" height="14" rx="2"/><rect x="32" y="51" width="38" height="14" rx="2"/></svg></div><p class="sa7-label">03 / Normalize</p><h3>Normalize the signal.</h3><p>Convert Datadog-specific fields into the common signal representation.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M10 54L25 41 40 46 56 12 68 37 82 25 96 43"/><circle cx="56" cy="12" r="5"/><circle cx="68" cy="37" r="5"/></svg></div><p class="sa7-label">04 / Analyze</p><h3>Analyze the signal.</h3><p>Interpret the available context and identify the operational significance and next step.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><rect x="8" y="12" width="86" height="42" rx="5"/><path d="M20 25H76M20 36H61M20 46H83M25 54V65L40 54"/></svg></div><p class="sa7-label">05 / Deliver</p><h3>Deliver the signal.</h3><p>Route the structured interpretation into the configured Slack workflow.</p></article><article><div class="sa7-walk-glyph"><svg viewBox="0 0 105 70" aria-hidden="true"><path d="M84 23A33 27 0 1 0 84 50M68 22L84 23 86 8M37 34L49 45 69 25"/></svg></div><p class="sa7-label">06 / Track</p><h3>Track the signal.</h3><p>Connect a subsequent recovery event to the original lifecycle.</p></article></div></div></section>
+<section class="sa7-section sa7-commercial" id="interpretation"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Demonstration signal</p><h2>An alert is not yet an answer.</h2></div><p>This scenario illustrates the product workflow. It is not a customer incident or a measured production result.</p></div><div class="sa7-detail-output"><article class="sa7-detail-panel"><p class="sa7-label">Incoming event / Example</p><h3>Datadog monitor event</h3><dl class="sa7-sample-fields"><div><dt>Source</dt><dd>Datadog</dd></div><div><dt>Service</dt><dd>payments-api</dd></div><div><dt>Environment</dt><dd>production</dd></div><div><dt>Condition</dt><dd>Elevated HTTP error rate</dd></div><div><dt>Observed behavior</dt><dd>Error rate, retries and downstream latency increased.</dd></div></dl><p>Detection provides the evidence; the responding team still needs to establish what it means.</p></article><article class="sa7-detail-panel sa7-detail-analyzed"><p class="sa7-label">Structured interpretation / Example</p><h3>Decision-ready guidance.</h3><div class="sa7-detail-insights"><div><small>Pattern</small><strong>Persistent degradation</strong></div><div><small>What matters</small><strong>The changes in errors, retry activity and dependency latency align within one operational window.</strong></div><div><small>What to ignore</small><strong>Brief host fluctuations that do not coincide with the affected service.</strong></div><div><small>Recommended action</small><strong>Inspect recent deploys, retry behavior, timeout policy and downstream health.</strong></div></div><p>Engineers verify the available evidence and determine the response.</p></article></div></div></section>
+<section class="sa7-section sa7-integrations" id="slack-delivery"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Slack delivery</p><h2>Guidance where the team responds.</h2></div><p>The interpretation arrives alongside the operational context, without requiring the team to reconstruct the alert from scratch.</p></div><div class="sa7-slack-layout"><div class="sa7-detail-visual"><div class="sa7-detail-top"><span>#signal-audit</span><span>Illustrative message</span></div><div class="sa7-detail-slack"><div class="sa7-detail-message"><span class="sa7-detail-avatar">SA</span><div><strong>Signal Audit</strong> <small>APP</small><p>Datadog alert · Elevated HTTP error rate in payments-api.</p><p>Production · Alert active</p></div></div><div class="sa7-detail-thread"><p class="sa7-label">Threaded interpretation</p><h3>Persistent degradation</h3><p>The changes in errors, retry activity and dependency latency align within one operational window.</p><p><strong>Next action:</strong> Inspect recent deploys, retry behavior, timeout policy and downstream health.</p><div class="sa7-detail-thread-status"><span>Signal history</span><span>Analysis complete</span></div></div></div></div><aside><div><h3>Preserve the original context.</h3><p>The source event and affected service remain visible.</p></div><div><h3>Separate the finding from the notification.</h3><p>A structured interpretation gives the responding engineer context and an investigation starting point.</p></div><div><h3>Keep the workflow connected.</h3><p>Delivery is associated with the signal record.</p></div><a class="sa7-button sa7-secondary" href="/signal-audit-slack" data-cta="datadog_walkthrough_slack">Explore Slack integration <span aria-hidden="true">→</span></a></aside></div></div></section>
+<section class="sa7-section sa7-commercial" id="signal-history"><div class="sa7-shell"><div class="sa7-section-heading"><div><p class="sa7-eyebrow">Persistent signal history</p><h2>The workflow does not end at delivery.</h2></div><p>Retain the lifecycle so the team can inspect what happened, not just the notification it received.</p></div><div class="sa7-detail-history"><article><span class="sa7-detail-history-dot"></span><p class="sa7-label">Received</p><h3>Event recorded</h3><p>The incoming event is associated with its configured connection.</p></article><article><span class="sa7-detail-history-dot"></span><p class="sa7-label">Analyzed</p><h3>Interpretation saved</h3><p>The structured analysis is retained with the signal.</p></article><article><span class="sa7-detail-history-dot"></span><p class="sa7-label">Delivered</p><h3>Guidance posted</h3><p>The delivery outcome is retained.</p></article><article><span class="sa7-detail-history-dot"></span><p class="sa7-label">Resolved</p><h3>Recovery correlated</h3><p>A Datadog recovery event updates the original signal.</p></article></div><div class="sa7-branch"><strong>Failure path</strong><span>When analysis or delivery fails, retain the failed state for operational visibility rather than recording a successful delivery.</span></div><div class="sa7-related"><div><p class="sa7-label">Product walkthrough 001</p><h3>Grafana → Signal Audit → Slack</h3></div><a class="sa7-button sa7-secondary" href="/product-walkthrough/grafana-alert-to-slack" data-cta="datadog_walkthrough_other">Explore Grafana walkthrough <span aria-hidden="true">→</span></a></div></div></section>
+<section class="sa7-section sa7-close" aria-labelledby="walk-close"><div class="sa7-shell sa7-close-grid"><div><p class="sa7-eyebrow">Datadog + Signal Audit</p><h2 id="walk-close">Turn detection into a useful decision workflow.</h2></div><div class="sa7-close-copy"><p>Explore how Signal Audit could fit your monitoring environment and operational response process.</p><div class="sa7-actions"><a class="sa7-button sa7-primary" href="https://www.minimalism.agency/#contact" data-cta="datadog_walkthrough_contact" target="_blank" rel="noopener noreferrer">Start a conversation <span aria-hidden="true">↗</span></a><a class="sa7-button sa7-secondary" href="/integrations/datadog" data-cta="datadog_walkthrough_close">Explore Datadog integration <span aria-hidden="true">→</span></a></div></div></div></section>
 </main>
 
-<footer class="site-footer">
+<dialog id="signal-interpreter-modal" class="sa7-interpreter-dialog" aria-label="Signal Interpreter">
+  <div class="sa7-interpreter-header"><strong>Signal Interpreter</strong><button type="button" class="sa7-interpreter-close" data-si-modal-close aria-label="Close Signal Interpreter">×</button></div>
+  <iframe class="sa7-interpreter-frame" title="Signal Interpreter" data-src="/signal-interpreter?embed=1"></iframe>
+</dialog>
+
+
+
+<!-- SIGNAL INTERPRETER MODAL -->
+
+
+
+
+
+
+
+  <footer class="site-footer">
   <div class="site-footer__inner">
 
     <div class="site-footer__brand">
@@ -632,11 +174,16 @@
   </div>
 </footer>
 
-<script src="../../assets/js/site-header.js"></script>
-  <script src="/assets/js/ga4-cta-click-tracking.js"></script>
-<!-- Elfsight AI Chatbot | Signal Audit AI Chatbot -->
-<script src="https://elfsightcdn.com/platform.js" async></script>
-<div class="elfsight-app-420e717d-b80e-4828-9c8f-0255ebc057f0" data-elfsight-app-lazy></div>
 
+
+
+
+
+
+
+
+
+<script src="/assets/js/home-commercial-v4.js"></script>
+<script src="/assets/js/ga4-cta-click-tracking.js"></script><script src="/assets/js/contact-modal-global.js" defer></script>
 </body>
 </html>
