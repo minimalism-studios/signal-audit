@@ -108,7 +108,17 @@
     });
     dialog.querySelector("[data-si-modal-close]").addEventListener("click", function () { dialog.close(); });
     dialog.addEventListener("click", function (e) { if (e.target === dialog) dialog.close(); });
-    dialog.addEventListener("close", function () { if (previousFocus) previousFocus.focus(); });
+    dialog.addEventListener("close", function () {
+      try {
+        const active = frame.contentDocument?.activeElement;
+        if (active && typeof active.blur === "function") {
+          active.blur();
+        }
+      } catch (_) {}
+      if (previousFocus) {
+        previousFocus.focus({ preventScroll: true });
+      }
+    });
   }
   const thumbnail = document.querySelector("[data-sa7-video-play]");
   const player = document.getElementById("signal-audit-demo-player");

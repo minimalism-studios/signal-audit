@@ -1781,3 +1781,13 @@ body.signal-interpreter-embed .site-footer {
   letter-spacing: 0.12em !important;
   text-transform: uppercase;
 }
+
+/* P6 mobile Interpreter input zoom prevention */
+@media (max-width: 980px),
+       (hover: none) and (pointer: coarse) {
+    html body input:not([type="checkbox"]):not([type="radio"]),
+    html body textarea,
+    html body select {
+        font-size: max(16px, 1em) !important;
+    }
+}

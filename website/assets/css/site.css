@@ -490,3 +490,16 @@ h2[class] {
     padding: 0;
     background: transparent;
 }
+
+/* P6 mobile regression: consistent vector icons */
+.sa7-inline-icon {
+    display: inline-block;
+    flex-shrink: 0;
+    vertical-align: -0.125em;
+    color: inherit;
+    pointer-events: none;
+}
+
+.sa7-inline-icon.sa7-play-icon {
+    vertical-align: middle;
+}
