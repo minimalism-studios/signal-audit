@@ -84,7 +84,7 @@ app.use(
           "https://widget-data.service.elfsight.com",
           "https://universe-static.elfsightcdn.com",
           "https://centrifugo.service.elfsight.com",
-          "https://minimalism-studios-signal-interpreter-arak36xeq.vercel.app",
+          "https://minimalism-studios-signal-interpret.vercel.app",
         ],
         "img-src": [
           "'self'",

@@ -260,7 +260,7 @@ async function runInterpretation() {
   button.disabled = true;
 
   try {
-    const res = await fetch("https://minimalism-studios-signal-interpreter-arak36xeq.vercel.app/api/interpret", {
+    const res = await fetch("https://minimalism-studios-signal-interpret.vercel.app/api/interpret", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
