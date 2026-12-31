@@ -122,3 +122,14 @@
     font-size: clamp(2.75em, 11vw, 5em);
   }
 }
+
+/* P7.01 — Homepage business outcomes */
+.sa7-page .sa7-outcomes-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:1px solid var(--sa7-line)}
+.sa7-page .sa7-outcome{display:flex;flex-direction:column;gap:14px;padding:clamp(22px,2.5vw,36px);border-right:1px solid var(--sa7-line);min-width:0}
+.sa7-page .sa7-outcome:first-child{padding-left:0}
+.sa7-page .sa7-outcome:last-child{border-right:0}
+.sa7-page .sa7-outcome>svg{width:36px;height:36px;fill:none;stroke:var(--sa7-accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.sa7-page .sa7-outcome h3{font-size:clamp(1.2rem,1.8vw,1.65rem)}
+.sa7-page .sa7-outcome p{font-size:.96rem}
+@media(max-width:960px){.sa7-page .sa7-outcomes-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.sa7-page .sa7-outcome:nth-child(2){border-right:0}.sa7-page .sa7-outcome:nth-child(-n+2){border-bottom:1px solid var(--sa7-line)}.sa7-page .sa7-outcome:nth-child(3){padding-left:0}}
+@media(max-width:680px){.sa7-page .sa7-outcomes-grid{grid-template-columns:1fr}.sa7-page .sa7-outcome{padding:24px 0;border-right:0;border-bottom:1px solid var(--sa7-line)}.sa7-page .sa7-outcome:last-child{border-bottom:0}}
